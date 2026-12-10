@@ -42,6 +42,46 @@ PULSATORS = (1, 2, 6)
 BINARIES = (4, 5)
 
 
+def check_linear_inputs():
+    """Explain which external source data are required for LINEAR evaluation."""
+    missing = [p for p in (CATALOG, TARBALL) if not os.path.isfile(p)]
+    if missing:
+        raise FileNotFoundError(
+            'Missing LINEAR files (not bundled with the repository): %s. '
+            'Place LINEARattributesFinalApr2013.dat and '
+            'allLINEARfinal_dat.tar.gz in the repository root.'
+            % ', '.join(missing))
+
+
+def split_rows_by_star(rows, seed, test_size=0.3):
+    """Stratified split by unique star ID, keeping all P/P2 scenarios together.
+
+    Never split scenarios independently: two rows generated from the same
+    observed light curve otherwise leak information into the held-out set.
+    """
+    from sklearn.model_selection import train_test_split
+
+    star_types = {}
+    for row in rows:
+        oid = row['oid']
+        kind = row['lctype']
+        if oid in star_types and star_types[oid] != kind:
+            raise ValueError('Conflicting classes for star %s' % oid)
+        star_types[oid] = kind
+    if not star_types:
+        raise ValueError('No stars available for a grouped split')
+
+    ids = sorted(star_types)
+    kinds = [star_types[oid] for oid in ids]
+    train_ids, test_ids = train_test_split(
+        ids, test_size=test_size, random_state=seed, stratify=kinds)
+    train_ids = set(train_ids)
+    train = [row for row in rows if row['oid'] in train_ids]
+    test = [row for row in rows if row['oid'] not in train_ids]
+    assert not ({row['oid'] for row in train} & {row['oid'] for row in test})
+    return train, test
+
+
 def load_catalog():
     """objID (str) -> (lctype int, P_true float)."""
     cat = {}
@@ -148,51 +188,72 @@ def per_type_report(rows, coef, rule, title):
                 recovery=overall_rec, recovery_n=overall_rec_n)
 
 
-def tune(rows, seed):
-    """Fit a logistic-regression decision rule; return runtime coefficients.
+def tune(rows, seed, fp_target=0.02):
+    """Train a candidate rule on stars disjoint from validation and test.
 
-    Standardization is folded into the returned coefficients so no scaler is
-    needed at runtime (score = intercept + sum coef_i * feature_i).
+    The caller supplies ONLY outer training stars. We make an inner, grouped
+    train/validation split and calibrate the threshold on validation pulsators
+    to cap their false-doubling rate. The outer test set is never used here.
+
+    This returns candidate coefficients; the hard-coded runtime coefficients
+    in period_doubling.py are deliberately NOT overwritten.
     """
     from sklearn.linear_model import LogisticRegression
-    from sklearn.model_selection import train_test_split
 
+    if not 0 <= fp_target < 1:
+        raise ValueError('fp_target must be in [0, 1)')
+    inner_train, validation = split_rows_by_star(rows, seed, test_size=0.25)
     names = list(pdbl._TUNED_FEATURES)
-    X = np.array([[r['feats'][n] for n in names] for r in rows], dtype=float)
-    y = np.array([1 if r['should_double'] else 0 for r in rows])
 
-    X_tr, X_te, y_tr, y_te = train_test_split(
-        X, y, test_size=0.3, random_state=seed, stratify=y)
+    def xy(sample):
+        return (np.array([[r['feats'][n] for n in names] for r in sample],
+                         dtype=float),
+                np.array([int(r['should_double']) for r in sample], dtype=int))
 
+    X_tr, y_tr = xy(inner_train)
+    X_val, y_val = xy(validation)
     mu = X_tr.mean(axis=0)
     sd = X_tr.std(axis=0)
     sd[sd == 0] = 1.0
-    clf = LogisticRegression(class_weight='balanced', max_iter=5000, C=1.0)
-    clf.fit((X_tr - mu) / sd, y_tr)
 
+    clf = LogisticRegression(class_weight='balanced', max_iter=5000,
+                             C=1.0, random_state=seed)
+    clf.fit((X_tr - mu) / sd, y_tr)
+    scores_val = clf.decision_function((X_val - mu) / sd)
+    pulsator_at_p = np.array([
+        r['lctype'] in PULSATORS and r['scenario'] == 'atP'
+        for r in validation], dtype=bool)
+    neg_scores = np.sort(scores_val[pulsator_at_p])[::-1]
+    if not len(neg_scores):
+        raise ValueError('No validation pulsators for threshold calibration')
+    # The decision is strictly score > threshold; ties remain negative.
+    n_allowed = int(np.floor(fp_target * len(neg_scores)))
+    threshold = float(neg_scores[n_allowed]) if n_allowed < len(
+        neg_scores) else float('-inf')
+    fp_val = float(np.mean(scores_val[pulsator_at_p] > threshold))
+
+    # Un-standardize coefficients and absorb threshold into the intercept.
     w_std = clf.coef_[0]
     b_std = float(clf.intercept_[0])
-    # Unstandardize: s = b_std + sum w_std * (x - mu) / sd
     w = w_std / sd
-    b = b_std - float(np.sum(w_std * mu / sd))
-
+    b = b_std - float(np.sum(w_std * mu / sd)) - threshold
     coef = {'intercept': b}
-    for n, wi in zip(names, w):
-        coef[n] = float(wi)
+    for name, wi in zip(names, w):
+        coef[name] = float(wi)
 
-    train_acc = clf.score((X_tr - mu) / sd, y_tr)
-    test_acc = clf.score((X_te - mu) / sd, y_te)
-    print('\n== Tuned logistic-regression decision rule ==')
-    print('train acc %.3f   held-out test acc %.3f   (n=%d, pos=%d)'
-          % (train_acc, test_acc, len(y), int(y.sum())))
-    print('feature weights (standardized |w|, larger = more influential):')
-    for n, wi in sorted(zip(names, w_std), key=lambda t: -abs(t[1])):
-        print('   %-14s % .3f' % (n, wi))
-    print('\nRuntime coefficients (paste into period_doubling._TUNED_COEF):')
+    print('\n== Candidate rule (star-grouped training/validation) ==')
+    print('Train: %d stars; validation: %d stars' % (
+        len({r['oid'] for r in inner_train}),
+        len({r['oid'] for r in validation})))
+    print('Validation accuracy: %.3f; pulsator false doubling: %.2f%% '
+          '(target <= %.2f%%)' % (
+              np.mean((scores_val > threshold) == y_val),
+              fp_val * 100, fp_target * 100))
+    print('Candidate coefficients (NOT automatically deployed):')
     print('_TUNED_COEF = {')
     print("    'intercept': %.6g," % coef['intercept'])
-    for n in names:
-        print("    '%s': %.6g," % (n, coef[n]))
+    for name in names:
+        print("    '%s': %.6g," % (name, coef[name]))
     print('}')
     return coef
 
@@ -259,29 +320,54 @@ def main():
     ap.add_argument('--e2e-rule', choices=('tuned', 'bic'), default='tuned',
                     help='doubling rule to use in the end-to-end pipeline')
     ap.add_argument('--no-tune', action='store_true')
+    ap.add_argument('--compare-classification', action='store_true',
+                    help='held-out original vs corrected UPSILoN confusion matrices')
+    ap.add_argument('--comparison-csv',
+                    default='diagnostics/classification_comparison.csv',
+                    help='per-star classification comparison output')
+
     args = ap.parse_args()
 
+    if args.compare_classification:
+        from upsilon.test.compare_classification import run_comparison
+        run_comparison(args.per_type, args.seed, args.comparison_csv)
+        return
     if args.endtoend:
+        check_linear_inputs()
         run_endtoend(args.endtoend, args.seed, rule=args.e2e_rule)
         return
 
-    print('Building decision scenarios (%d per type, seed %d)...'
+    check_linear_inputs()
+    print('Building decision scenarios (%d stars per type, seed %d)...'
           % (args.per_type, args.seed))
     rows = build_scenarios(args.per_type, args.seed)
     print('%d scenarios (%d should-double).'
           % (len(rows), sum(r['should_double'] for r in rows)))
+    if args.no_tune:
+        per_type_report(rows, pdbl._TUNED_COEF, 'bic', 'Legacy BIC (all scenarios)')
+        per_type_report(rows, pdbl._TUNED_COEF, 'tuned',
+                        'Shipped coefficients (descriptive; not held out)')
+        return
 
-    base = per_type_report(rows, pdbl._TUNED_COEF, 'bic',
-                           'BASELINE: legacy BIC(2P) < BIC(P) rule')
-    if not args.no_tune:
-        coef = tune(rows, args.seed)
-        tuned = per_type_report(rows, coef, 'tuned',
-                                'TUNED: morphology decision rule')
-        os.makedirs(DIAG_DIR, exist_ok=True)
-        with open(os.path.join(DIAG_DIR, 'doubling_eval.json'), 'w') as f:
-            json.dump(dict(per_type=args.per_type, seed=args.seed,
-                           baseline=base, tuned=tuned, coef=coef), f, indent=2)
-        print('\nWrote diagnostics/doubling_eval.json')
+    train_rows, test_rows = split_rows_by_star(rows, seed=args.seed)
+    print('Train stars: %d; held-out test stars: %d' % (
+        len({r['oid'] for r in train_rows}),
+        len({r['oid'] for r in test_rows})))
+    coef = tune(train_rows, seed=args.seed + 1)
+    base = per_type_report(test_rows, coef, 'bic',
+                           'TEST: legacy BIC (unseen stars)')
+    tuned = per_type_report(test_rows, coef, 'tuned',
+                            'TEST: candidate grouped rule (unseen stars)')
+    os.makedirs(DIAG_DIR, exist_ok=True)
+    with open(os.path.join(DIAG_DIR, 'doubling_eval.json'), 'w') as f:
+        json.dump(dict(per_type=args.per_type, seed=args.seed,
+                       split='by_star', train_stars=len({r['oid'] for r in train_rows}),
+                       test_stars=len({r['oid'] for r in test_rows}),
+                       baseline=base, grouped_tuned=tuned, candidate_coef=coef),
+                  f, indent=2)
+    print('\nWrote diagnostics/doubling_eval.json')
+    print('NOTE: candidate coefficients are not yet deployed to the '
+          'default ExtractFeatures runtime.')
 
 
 if __name__ == '__main__':

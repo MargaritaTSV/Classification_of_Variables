@@ -77,6 +77,34 @@ python -m upsilon.test.evaluate_doubling                 # report + tune
 python -m upsilon.test.evaluate_doubling --endtoend 30   # full real-LS pipeline
 ```
 
+**Research validation (star-grouped holdout).** The evaluator now keeps all
+period scenarios for a star in the same split, tunes its candidate score on a
+grouped train/validation set, and evaluates it on unseen test stars. It leaves
+the shipped runtime coefficients and the Random Forest unchanged.
+
+To compare *original* UPSILoN, the original LS period with P-folding, BIC,
+the newly calibrated rule, and the shipped `final-fixes` rule **on exactly
+the same held-out LINEAR stars**, run:
+
+```bash
+python -m upsilon.test.evaluate_doubling --compare-classification --per-type 150 --seed 0
+python -m unittest upsilon.test.test_research_validation
+```
+
+The comparison writes `diagnostics/classification_comparison.csv` with
+per-star predictions and prints confusion tables, EB → DSCT counts, and
+DSCT precision/recall/F1. Unlike the new group-trained rule, the historical
+shipped coefficients may have seen some of these stars during tuning:
+**do not treat that result as an independent test**. The first comparison
+variant reproduces the original UPSILoN behavior of folding phase features
+at `2 * raw_LS_period`, which is different from the fork's P-folding.
+
+**Required external files** (not included in this repository): place
+`allLINEARfinal_dat.tar.gz` and `LINEARattributesFinalApr2013.dat` in
+the repository root before running LINEAR evaluations. The results in the
+table above are historical reported results and are not recalculated by
+these commands until you run them with the data.
+
 The rest of this README is the original UPSILoN documentation.
 
 
