@@ -11,3 +11,7 @@ diagnostics/*
 
 dist/*
 .DS_Store
+cache/
+.venv/
+*.bundle
+*.zip
