@@ -1,0 +1,96 @@
+Run summary. Initial attempts excluded below. Only validated predictions are distributed.
+First pass excluded six curves below 40 observations and calculated them separately. Final pass includes all matched IDs together.
+First shortened FFT invalidated by 42/201 peak differences. A trial ndarray subclass then failed JSON serialization. Both discarded. Final run restores full FFT scaling and uses ordinary arrays for statistics.
+Four stock validation unit tests passed. Original full FFT reference and catalog training scenarios do not use the shortened transform.
+2026-12-15T15:23:54+03:00 reference full FFT sample 201 fadb0e8bc4863915c1ecba88cd295edfc650c6e3c770416adcddc0b2dad07dc0
+2026-12-15T15:24:49+03:00 fold 1 train val test 3122 1041 1041 threshold 2.2030451312441897 FP 12 611
+2026-12-15T15:24:49+03:00 fold 2 train val test 3122 1041 1041 threshold 2.2060053095011005 FP 12 611
+2026-12-15T15:24:49+03:00 fold 3 train val test 3122 1041 1041 threshold 2.00733978054304 FP 12 611
+2026-12-15T15:24:49+03:00 fold 4 train val test 3122 1041 1041 threshold 2.078138657404897 FP 12 611
+2026-12-15T15:24:49+03:00 fold 5 train val test 3123 1041 1040 threshold 2.0658256454993555 FP 12 611
+2026-12-15T15:26:12+03:00 full FFT sample finished
+2026-12-15T15:33:25+03:00 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)] ['extract.py', '~\\Downloads', '6'] d6bb9bfddda6a7ac7b5631557115ecfca617af2370884ce4d8c56ea452ef66c9
+2026-12-15T15:33:27+03:00 {'n_catalog': 6146, 'n_files': 7010, 'matched': 5204, 'unmatched_files': 1806, 'catalog_counts': Counter({'RRab': 2612, 'EW': 2246, 'RRc': 864, 'EA': 342, 'DSCT': 82}), 'missing': Counter({'EW': 386, 'RRab': 378, 'RRc': 115, 'EA': 51, 'DSCT': 12}), 'matched_counts': Counter({'RRab': 2234, 'EW': 1860, 'RRc': 749, 'EA': 291, 'DSCT': 70}), 'nobs_mismatch': 0, 'input_sha256': {'LINEARattributesFinalApr2013.dat.gz': 'a4f71e2b3f7d3a86f5ecc60852c95e8f783e2e58a57a40b4e9ad6474d4612f47', 'allLINEARfinal_dat.tar.gz': '732c7d861c9b24f11b679f744e80f92940c2e654e9307b0a09ba55a7d7823304'}}
+2026-12-15T15:33:28+03:00 pending 5204
+2026-12-15T15:33:32+03:00 processed 1
+2026-12-15T15:33:33+03:00 processed 10
+2026-12-15T15:33:35+03:00 processed 30
+2026-12-15T15:33:43+03:00 processed 100
+2026-12-15T15:33:54+03:00 processed 200
+2026-12-15T15:34:06+03:00 processed 300
+2026-12-15T15:34:19+03:00 processed 400
+2026-12-15T15:34:33+03:00 processed 500
+2026-12-15T15:34:46+03:00 processed 600
+2026-12-15T15:35:00+03:00 processed 700
+2026-12-15T15:35:13+03:00 processed 800
+2026-12-15T15:35:26+03:00 processed 900
+2026-12-15T15:35:39+03:00 processed 1000
+2026-12-15T15:35:52+03:00 processed 1100
+2026-12-15T15:36:06+03:00 processed 1200
+2026-12-15T15:36:19+03:00 processed 1300
+2026-12-15T15:36:33+03:00 processed 1400
+2026-12-15T15:36:43+03:00 independent rFFT check 201 of 201 identical peak indices; max SNR difference 4.973799150320701e-14
+2026-12-15T15:36:47+03:00 processed 1500
+2026-12-15T15:36:59+03:00 processed 1600
+2026-12-15T15:37:10+03:00 processed 1700
+2026-12-15T15:37:21+03:00 processed 1800
+2026-12-15T15:37:33+03:00 processed 1900
+2026-12-15T15:37:44+03:00 processed 2000
+2026-12-15T15:37:56+03:00 processed 2100
+2026-12-15T15:38:07+03:00 processed 2200
+2026-12-15T15:38:19+03:00 processed 2300
+2026-12-15T15:38:30+03:00 processed 2400
+2026-12-15T15:38:41+03:00 processed 2500
+2026-12-15T15:38:52+03:00 processed 2600
+2026-12-15T15:39:03+03:00 processed 2700
+2026-12-15T15:39:15+03:00 processed 2800
+2026-12-15T15:39:26+03:00 processed 2900
+2026-12-15T15:39:37+03:00 processed 3000
+2026-12-15T15:39:48+03:00 processed 3100
+2026-12-15T15:39:59+03:00 processed 3200
+2026-12-15T15:40:10+03:00 processed 3300
+2026-12-15T15:40:22+03:00 processed 3400
+2026-12-15T15:40:33+03:00 processed 3500
+2026-12-15T15:40:44+03:00 processed 3600
+2026-12-15T15:40:56+03:00 processed 3700
+2026-12-15T15:41:07+03:00 processed 3800
+2026-12-15T15:41:18+03:00 processed 3900
+2026-12-15T15:41:29+03:00 processed 4000
+2026-12-15T15:41:41+03:00 processed 4100
+2026-12-15T15:41:52+03:00 processed 4200
+2026-12-15T15:42:03+03:00 processed 4300
+2026-12-15T15:42:14+03:00 processed 4400
+2026-12-15T15:42:26+03:00 processed 4500
+2026-12-15T15:42:37+03:00 processed 4600
+2026-12-15T15:42:48+03:00 processed 4700
+2026-12-15T15:42:59+03:00 processed 4800
+2026-12-15T15:43:11+03:00 processed 4900
+2026-12-15T15:43:22+03:00 processed 5000
+2026-12-15T15:43:33+03:00 processed 5100
+2026-12-15T15:43:44+03:00 processed 5200
+2026-12-15T15:43:44+03:00 processed 5204
+2026-12-15T15:43:45+03:00 all checkpoints complete
+2026-12-15T15:43:47+03:00 forest 0.24.1 100 ['CEPH_1O', 'CEPH_F', 'CEPH_Other', 'DSCT', 'EB_EC', 'EB_ED', 'EB_ESD', 'LPV_Mira_AGB_C', 'LPV_Mira_AGB_O', 'LPV_OSARG_AGB', 'LPV_OSARG_RGB', 'LPV_SRV_AGB_C', 'LPV_SRV_AGB_O', 'NonVar', 'RRL_ab', 'RRL_c', 'RRL_d', 'RRL_e', 'T2CEPH']
+2026-12-15T15:43:48+03:00 EROS original 4.190440528455285 CEPH_1O 0.96 0
+2026-12-15T15:43:49+03:00 direct / sklearn equal leaf indices 1561200
+2026-12-15T15:43:50+03:00 NumPy full FFT matched 201 max SNR diff 4.973799150320701e-14
+2026-12-15T15:43:50+03:00 CSV agreements 804 {'agree_raw_ls_period': 804, 'agree_final_period': 804, 'agree_predicted_label': 804, 'agree_flag': 804, 'agree_probability': 804}
+2026-12-15T15:43:52+03:00 original N correct period/class 2681 4493 acc macro-F1 0.86337 0.76896 EB->DSCT / reverse 141 3
+2026-12-15T15:43:52+03:00 raw_Pfold N correct period/class 2681 4469 acc macro-F1 0.85876 0.76489 EB->DSCT / reverse 152 2
+2026-12-15T15:43:52+03:00 BIC N correct period/class 3031 4224 acc macro-F1 0.81168 0.74583 EB->DSCT / reverse 137 2
+2026-12-15T15:43:52+03:00 final-fixes N correct period/class 3205 4420 acc macro-F1 0.84935 0.76215 EB->DSCT / reverse 143 2
+2026-12-15T15:43:53+03:00 grouped_CV N correct period/class 3584 4448 acc macro-F1 0.85473 0.75796 EB->DSCT / reverse 139 2
+2026-12-15T15:45:05+03:00 extension validation thresholds [0.6979871448273214, 0.5, 0.5, 0.5, 0.5]
+2026-12-15T15:45:08+03:00 original N correct period/class 2681 4493 acc macro-F1 0.86337 0.76896 EB->DSCT / reverse 141 3
+2026-12-15T15:45:08+03:00 raw_Pfold N correct period/class 2681 4469 acc macro-F1 0.85876 0.76489 EB->DSCT / reverse 152 2
+2026-12-15T15:45:08+03:00 BIC N correct period/class 3031 4224 acc macro-F1 0.81168 0.74583 EB->DSCT / reverse 137 2
+2026-12-15T15:45:09+03:00 final-fixes N correct period/class 3205 4420 acc macro-F1 0.84935 0.76215 EB->DSCT / reverse 143 2
+2026-12-15T15:45:09+03:00 grouped_CV N correct period/class 3584 4448 acc macro-F1 0.85473 0.75796 EB->DSCT / reverse 139 2
+2026-12-15T15:45:09+03:00 weighted_CV N correct period/class 4483 4495 acc macro-F1 0.86376 0.83482 EB->DSCT / reverse 27 2
+2026-12-15T15:45:09+03:00 hybrid_CV N correct period/class 4483 4493 acc macro-F1 0.86337 0.83275 EB->DSCT / reverse 27 3
+2026-12-15T15:45:09+03:00 gated_CV N correct period/class 4483 4523 acc macro-F1 0.86914 0.78335 EB->DSCT / reverse 111 3
+2026-12-15T15:46:09+03:00 forest 0.24.1 100 ['CEPH_1O', 'CEPH_F', 'CEPH_Other', 'DSCT', 'EB_EC', 'EB_ED', 'EB_ESD', 'LPV_Mira_AGB_C', 'LPV_Mira_AGB_O', 'LPV_OSARG_AGB', 'LPV_OSARG_RGB', 'LPV_SRV_AGB_C', 'LPV_SRV_AGB_O', 'NonVar', 'RRL_ab', 'RRL_c', 'RRL_d', 'RRL_e', 'T2CEPH']
+2026-12-15T15:46:12+03:00 mh3 correct 2916 pulsator actions 203
+2026-12-15T15:46:12+03:00 pdm20 correct 2900 pulsator actions 621
+2026-12-15T15:47:15+03:00 saved figures and LaTeX tables
+2026-12-15T15:47:21+03:00 validated 41632 rows 8 methods 8 figures 1d49c9efed0363e94d693e0c39a752778cd2c2524c95a2749eeb50a186d49c68
