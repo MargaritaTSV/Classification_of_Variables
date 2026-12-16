@@ -1,0 +1,44 @@
+{
+  "columns": [
+    "raw_ls_period",
+    "period_SNR",
+    "n_points",
+    "delta_bic",
+    "snr_odd",
+    "r_odd",
+    "amp",
+    "r21",
+    "r31",
+    "phi21",
+    "skew",
+    "hl_amp_ratio",
+    "w_bic",
+    "w_odd",
+    "w_depth",
+    "w_r21",
+    "w_r31",
+    "w_sin",
+    "w_cos",
+    "w_quality",
+    "w_gain"
+  ],
+  "thresholds": [
+    0.6979871448273214,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "params": {
+    "max_iter": 100,
+    "max_leaf_nodes": 12,
+    "learning_rate": 0.07,
+    "l2_regularization": 2.0,
+    "early_stopping": false,
+    "random_state": 20261215
+  },
+  "rule": "score > max(0.5, per pulsator type validation threshold at 1% actions)",
+  "frequency_offsets": "j/(12*baseline), j=-4..4",
+  "weights": "1/err^2",
+  "gate": "Original unless doubled, original label DSCT, and D label starts with EB_"
+}

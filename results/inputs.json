@@ -1,0 +1,32 @@
+{
+  "n_catalog": 6146,
+  "n_files": 7010,
+  "matched": 5204,
+  "unmatched_files": 1806,
+  "catalog_counts": {
+    "RRab": 2612,
+    "RRc": 864,
+    "EW": 2246,
+    "EA": 342,
+    "DSCT": 82
+  },
+  "missing": {
+    "RRc": 115,
+    "RRab": 378,
+    "EW": 386,
+    "EA": 51,
+    "DSCT": 12
+  },
+  "matched_counts": {
+    "EW": 1860,
+    "EA": 291,
+    "RRab": 2234,
+    "RRc": 749,
+    "DSCT": 70
+  },
+  "nobs_mismatch": 0,
+  "input_sha256": {
+    "LINEARattributesFinalApr2013.dat.gz": "a4f71e2b3f7d3a86f5ecc60852c95e8f783e2e58a57a40b4e9ad6474d4612f47",
+    "allLINEARfinal_dat.tar.gz": "732c7d861c9b24f11b679f744e80f92940c2e654e9307b0a09ba55a7d7823304"
+  }
+}
