@@ -1,4 +1,4 @@
-# Halved periods of eclipsing binaries and variable-star classification in UPSILoN
+# Half-period errors in eclipsing binaries and variable-star classification with UPSILoN
 
 Code, tables and figures for the paper *Half-Period Errors in Eclipsing Binaries and Variable-Star Classification with UPSILoN* (D. Borodin, D. Dudchenko, M. Rebrikova, L. Golovatsky, M. Tsvetkova).
 
@@ -68,10 +68,10 @@ python -m upsilon.test.period_doubling_demo
 
 ## Reproduce the study
 
-Step-by-step instructions are in [`SCIENCE.md`](SCIENCE.md) (in Russian). In short:
+Step-by-step instructions are in [`SCIENCE.md`](SCIENCE.md) (in English and Russian). In short:
 
 1. Create an environment and install the pinned versions: `pip install -r requirements-science.txt`. The study was run on CPython 3.13.2 on Windows. Other versions or systems may give slightly different numbers.
-2. Download the LINEAR data separately (they are not included in this repository): `allLINEARfinal_dat.tar.gz` and `LINEARattributesFinalApr2013.dat.gz`. File hashes are checked before the run.
+2. Download the LINEAR data separately (they are not included in this repository): [`allLINEARfinal_dat.tar.gz`](https://github.com/astroML/astroML-data/raw/main/datasets/allLINEARfinal_dat.tar.gz) and [`LINEARattributesFinalApr2013.dat.gz`](https://github.com/astroML/astroML-data/raw/main/datasets/LINEARattributesFinalApr2013.dat.gz). File hashes are checked before the run.
 3. Run `python run_science.py <data directory> <number of LS processes>`.
 
 The full run takes a long time and a lot of memory. If memory runs out, reduce the number of processes to 2. The period-correction module can be reused on its own light curves for feature extraction, but see the known limitation above for classification.
