@@ -1,6 +1,6 @@
 # Halved periods of eclipsing binaries and variable-star classification in UPSILoN
 
-Code, tables and figures for the paper *Halved Periods of Eclipsing Binaries and the Classification of Variable Stars in UPSILoN* (D. Borodin, D. Dudchenko, M. Rebrikova, L. Golovatsky, M. Tsvetkova).
+Code, tables and figures for the paper *Half-Period Errors in Eclipsing Binaries and Variable-Star Classification with UPSILoN* (D. Borodin, D. Dudchenko, M. Rebrikova, L. Golovatsky, M. Tsvetkova).
 
 This repository is a fork of [UPSILoN](https://github.com/dwkim78/upsilon) by Dae-Won Kim. UPSILoN classifies periodic variable stars from light-curve features with a Random Forest. Please cite the original work if you use it: Kim & Bailer-Jones 2016, A&A 587, A18, [doi:10.1051/0004-6361/201527188](https://doi.org/10.1051/0004-6361/201527188), [arXiv:1512.01611](https://arxiv.org/abs/1512.01611). The original README is kept in [README_upsilon.md](README_upsilon.md).
 
