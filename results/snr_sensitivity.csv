@@ -1,3 +1,3 @@
 method,n,doubled,correct,period_accuracy,halved_EB,recovered_EB,correct_pulsators,false_double_pulsators,false_double_EB,EB_to_DSCT
-grouped_CV,5204,1189,3584,0.6887009992313605,1883,981,2670,74,4,139
-grouped_CV_log_snr,5204,1233,3634,0.6983089930822445,1883,1026,2670,69,4,138
+Linear-CV,5204,1189,3584,0.6887009992313605,1883,981,2670,74,4,139
+Linear-CV with log SNR_odd,5204,1233,3634,0.6983089930822445,1883,1026,2670,69,4,138

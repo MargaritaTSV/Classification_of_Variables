@@ -1,1936 +1,1936 @@
 method,level,true,predicted,count,row_percent
-original,primary,RRab,CEPH_1O,4,0.17905102954341987
-original,primary,RRab,CEPH_F,47,2.1038495971351834
-original,primary,RRab,CEPH_Other,40,1.7905102954341987
-original,primary,RRab,DSCT,4,0.17905102954341987
-original,primary,RRab,EB,51,2.2829006266786034
-original,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-original,primary,RRab,LPV_SRV_AGB_C,0,0.0
-original,primary,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
-original,primary,RRab,NonVar,22,0.9847806624888094
-original,primary,RRab,RRL_d,17,0.7609668755595345
-original,primary,RRab,RRL_e,5,0.22381378692927484
-original,primary,RRab,RRab,1952,87.3769024171889
-original,primary,RRab,RRc,29,1.298119964189794
-original,primary,RRab,T2CEPH,59,2.641002685765443
-original,primary,RRc,CEPH_1O,6,0.8010680907877169
-original,primary,RRc,CEPH_F,0,0.0
-original,primary,RRc,CEPH_Other,29,3.871829105473965
-original,primary,RRc,DSCT,10,1.335113484646195
-original,primary,RRc,EB,76,10.146862483311082
-original,primary,RRc,LPV_Mira_AGB_C,0,0.0
-original,primary,RRc,LPV_SRV_AGB_C,0,0.0
-original,primary,RRc,LPV_SRV_AGB_O,0,0.0
-original,primary,RRc,NonVar,16,2.1361815754339117
-original,primary,RRc,RRL_d,52,6.942590120160213
-original,primary,RRc,RRL_e,16,2.1361815754339117
-original,primary,RRc,RRab,18,2.403204272363151
-original,primary,RRc,RRc,524,69.95994659546061
-original,primary,RRc,T2CEPH,2,0.26702269692923897
-original,primary,EB,CEPH_1O,1,0.046490004649000466
-original,primary,EB,CEPH_F,0,0.0
-original,primary,EB,CEPH_Other,0,0.0
-original,primary,EB,DSCT,141,6.5550906555090656
-original,primary,EB,EB,1956,90.93444909344491
-original,primary,EB,LPV_Mira_AGB_C,0,0.0
-original,primary,EB,LPV_SRV_AGB_C,1,0.046490004649000466
-original,primary,EB,LPV_SRV_AGB_O,0,0.0
-original,primary,EB,NonVar,34,1.5806601580660158
-original,primary,EB,RRL_d,0,0.0
-original,primary,EB,RRL_e,4,0.18596001859600186
-original,primary,EB,RRab,1,0.046490004649000466
-original,primary,EB,RRc,12,0.5578800557880056
-original,primary,EB,T2CEPH,1,0.046490004649000466
-original,primary,DSCT,CEPH_1O,0,0.0
-original,primary,DSCT,CEPH_F,0,0.0
-original,primary,DSCT,CEPH_Other,0,0.0
-original,primary,DSCT,DSCT,61,87.14285714285714
-original,primary,DSCT,EB,3,4.285714285714286
-original,primary,DSCT,LPV_Mira_AGB_C,0,0.0
-original,primary,DSCT,LPV_SRV_AGB_C,0,0.0
-original,primary,DSCT,LPV_SRV_AGB_O,0,0.0
-original,primary,DSCT,NonVar,6,8.571428571428571
-original,primary,DSCT,RRL_d,0,0.0
-original,primary,DSCT,RRL_e,0,0.0
-original,primary,DSCT,RRab,0,0.0
-original,primary,DSCT,RRc,0,0.0
-original,primary,DSCT,T2CEPH,0,0.0
-original,super,RRL,CEPH_1O,10,0.3352329869259135
-original,super,RRL,CEPH_F,47,1.5755950385517934
-original,super,RRL,CEPH_Other,69,2.313107609788803
-original,super,RRL,DSCT,14,0.46932618169627893
-original,super,RRL,EB,127,4.257458933959102
-original,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
-original,super,RRL,LPV_SRV_AGB_C,0,0.0
-original,super,RRL,LPV_SRV_AGB_O,3,0.10056989607777406
-original,super,RRL,NonVar,38,1.2738853503184713
-original,super,RRL,RRL,2613,87.5963794837412
-original,super,RRL,T2CEPH,61,2.044921220248072
-original,super,EB,CEPH_1O,1,0.046490004649000466
-original,super,EB,CEPH_F,0,0.0
-original,super,EB,CEPH_Other,0,0.0
-original,super,EB,DSCT,141,6.5550906555090656
-original,super,EB,EB,1956,90.93444909344491
-original,super,EB,LPV_Mira_AGB_C,0,0.0
-original,super,EB,LPV_SRV_AGB_C,1,0.046490004649000466
-original,super,EB,LPV_SRV_AGB_O,0,0.0
-original,super,EB,NonVar,34,1.5806601580660158
-original,super,EB,RRL,17,0.7903300790330079
-original,super,EB,T2CEPH,1,0.046490004649000466
-original,super,DSCT,CEPH_1O,0,0.0
-original,super,DSCT,CEPH_F,0,0.0
-original,super,DSCT,CEPH_Other,0,0.0
-original,super,DSCT,DSCT,61,87.14285714285714
-original,super,DSCT,EB,3,4.285714285714286
-original,super,DSCT,LPV_Mira_AGB_C,0,0.0
-original,super,DSCT,LPV_SRV_AGB_C,0,0.0
-original,super,DSCT,LPV_SRV_AGB_O,0,0.0
-original,super,DSCT,NonVar,6,8.571428571428571
-original,super,DSCT,RRL,0,0.0
-original,super,DSCT,T2CEPH,0,0.0
-original,proxy5,RRab,CEPH_1O,4,0.17905102954341987
-original,proxy5,RRab,CEPH_F,47,2.1038495971351834
-original,proxy5,RRab,CEPH_Other,40,1.7905102954341987
-original,proxy5,RRab,DSCT,4,0.17905102954341987
-original,proxy5,RRab,EA,43,1.9247985675917636
-original,proxy5,RRab,EW,8,0.35810205908683973
-original,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-original,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
-original,proxy5,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
-original,proxy5,RRab,NonVar,22,0.9847806624888094
-original,proxy5,RRab,RRL_d,17,0.7609668755595345
-original,proxy5,RRab,RRL_e,5,0.22381378692927484
-original,proxy5,RRab,RRab,1952,87.3769024171889
-original,proxy5,RRab,RRc,29,1.298119964189794
-original,proxy5,RRab,T2CEPH,59,2.641002685765443
-original,proxy5,RRc,CEPH_1O,6,0.8010680907877169
-original,proxy5,RRc,CEPH_F,0,0.0
-original,proxy5,RRc,CEPH_Other,29,3.871829105473965
-original,proxy5,RRc,DSCT,10,1.335113484646195
-original,proxy5,RRc,EA,24,3.2042723631508676
-original,proxy5,RRc,EW,52,6.942590120160213
-original,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
-original,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
-original,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
-original,proxy5,RRc,NonVar,16,2.1361815754339117
-original,proxy5,RRc,RRL_d,52,6.942590120160213
-original,proxy5,RRc,RRL_e,16,2.1361815754339117
-original,proxy5,RRc,RRab,18,2.403204272363151
-original,proxy5,RRc,RRc,524,69.95994659546061
-original,proxy5,RRc,T2CEPH,2,0.26702269692923897
-original,proxy5,EA,CEPH_1O,1,0.3436426116838488
-original,proxy5,EA,CEPH_F,0,0.0
-original,proxy5,EA,CEPH_Other,0,0.0
-original,proxy5,EA,DSCT,0,0.0
-original,proxy5,EA,EA,290,99.65635738831615
-original,proxy5,EA,EW,0,0.0
-original,proxy5,EA,LPV_Mira_AGB_C,0,0.0
-original,proxy5,EA,LPV_SRV_AGB_C,0,0.0
-original,proxy5,EA,LPV_SRV_AGB_O,0,0.0
-original,proxy5,EA,NonVar,0,0.0
-original,proxy5,EA,RRL_d,0,0.0
-original,proxy5,EA,RRL_e,0,0.0
-original,proxy5,EA,RRab,0,0.0
-original,proxy5,EA,RRc,0,0.0
-original,proxy5,EA,T2CEPH,0,0.0
-original,proxy5,EW,CEPH_1O,0,0.0
-original,proxy5,EW,CEPH_F,0,0.0
-original,proxy5,EW,CEPH_Other,0,0.0
-original,proxy5,EW,DSCT,141,7.580645161290323
-original,proxy5,EW,EA,409,21.989247311827956
-original,proxy5,EW,EW,1257,67.58064516129032
-original,proxy5,EW,LPV_Mira_AGB_C,0,0.0
-original,proxy5,EW,LPV_SRV_AGB_C,1,0.053763440860215055
-original,proxy5,EW,LPV_SRV_AGB_O,0,0.0
-original,proxy5,EW,NonVar,34,1.8279569892473118
-original,proxy5,EW,RRL_d,0,0.0
-original,proxy5,EW,RRL_e,4,0.21505376344086022
-original,proxy5,EW,RRab,1,0.053763440860215055
-original,proxy5,EW,RRc,12,0.6451612903225806
-original,proxy5,EW,T2CEPH,1,0.053763440860215055
-original,proxy5,DSCT,CEPH_1O,0,0.0
-original,proxy5,DSCT,CEPH_F,0,0.0
-original,proxy5,DSCT,CEPH_Other,0,0.0
-original,proxy5,DSCT,DSCT,61,87.14285714285714
-original,proxy5,DSCT,EA,3,4.285714285714286
-original,proxy5,DSCT,EW,0,0.0
-original,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
-original,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
-original,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
-original,proxy5,DSCT,NonVar,6,8.571428571428571
-original,proxy5,DSCT,RRL_d,0,0.0
-original,proxy5,DSCT,RRL_e,0,0.0
-original,proxy5,DSCT,RRab,0,0.0
-original,proxy5,DSCT,RRc,0,0.0
-original,proxy5,DSCT,T2CEPH,0,0.0
-original,raw,RRab,CEPH_1O,4,0.17905102954341987
-original,raw,RRab,CEPH_F,47,2.1038495971351834
-original,raw,RRab,CEPH_Other,40,1.7905102954341987
-original,raw,RRab,DSCT,4,0.17905102954341987
-original,raw,RRab,EB_EC,8,0.35810205908683973
-original,raw,RRab,EB_ED,18,0.8057296329453895
-original,raw,RRab,EB_ESD,25,1.1190689346463742
-original,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-original,raw,RRab,LPV_SRV_AGB_C,0,0.0
-original,raw,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
-original,raw,RRab,NonVar,22,0.9847806624888094
-original,raw,RRab,RRL_ab,1952,87.3769024171889
-original,raw,RRab,RRL_c,29,1.298119964189794
-original,raw,RRab,RRL_d,17,0.7609668755595345
-original,raw,RRab,RRL_e,5,0.22381378692927484
-original,raw,RRab,T2CEPH,59,2.641002685765443
-original,raw,RRc,CEPH_1O,6,0.8010680907877169
-original,raw,RRc,CEPH_F,0,0.0
-original,raw,RRc,CEPH_Other,29,3.871829105473965
-original,raw,RRc,DSCT,10,1.335113484646195
-original,raw,RRc,EB_EC,52,6.942590120160213
-original,raw,RRc,EB_ED,14,1.8691588785046729
-original,raw,RRc,EB_ESD,10,1.335113484646195
-original,raw,RRc,LPV_Mira_AGB_C,0,0.0
-original,raw,RRc,LPV_SRV_AGB_C,0,0.0
-original,raw,RRc,LPV_SRV_AGB_O,0,0.0
-original,raw,RRc,NonVar,16,2.1361815754339117
-original,raw,RRc,RRL_ab,18,2.403204272363151
-original,raw,RRc,RRL_c,524,69.95994659546061
-original,raw,RRc,RRL_d,52,6.942590120160213
-original,raw,RRc,RRL_e,16,2.1361815754339117
-original,raw,RRc,T2CEPH,2,0.26702269692923897
-original,raw,EA,CEPH_1O,1,0.3436426116838488
-original,raw,EA,CEPH_F,0,0.0
-original,raw,EA,CEPH_Other,0,0.0
-original,raw,EA,DSCT,0,0.0
-original,raw,EA,EB_EC,0,0.0
-original,raw,EA,EB_ED,277,95.18900343642612
-original,raw,EA,EB_ESD,13,4.4673539518900345
-original,raw,EA,LPV_Mira_AGB_C,0,0.0
-original,raw,EA,LPV_SRV_AGB_C,0,0.0
-original,raw,EA,LPV_SRV_AGB_O,0,0.0
-original,raw,EA,NonVar,0,0.0
-original,raw,EA,RRL_ab,0,0.0
-original,raw,EA,RRL_c,0,0.0
-original,raw,EA,RRL_d,0,0.0
-original,raw,EA,RRL_e,0,0.0
-original,raw,EA,T2CEPH,0,0.0
-original,raw,EW,CEPH_1O,0,0.0
-original,raw,EW,CEPH_F,0,0.0
-original,raw,EW,CEPH_Other,0,0.0
-original,raw,EW,DSCT,141,7.580645161290323
-original,raw,EW,EB_EC,1257,67.58064516129032
-original,raw,EW,EB_ED,154,8.279569892473118
-original,raw,EW,EB_ESD,255,13.709677419354838
-original,raw,EW,LPV_Mira_AGB_C,0,0.0
-original,raw,EW,LPV_SRV_AGB_C,1,0.053763440860215055
-original,raw,EW,LPV_SRV_AGB_O,0,0.0
-original,raw,EW,NonVar,34,1.8279569892473118
-original,raw,EW,RRL_ab,1,0.053763440860215055
-original,raw,EW,RRL_c,12,0.6451612903225806
-original,raw,EW,RRL_d,0,0.0
-original,raw,EW,RRL_e,4,0.21505376344086022
-original,raw,EW,T2CEPH,1,0.053763440860215055
-original,raw,DSCT,CEPH_1O,0,0.0
-original,raw,DSCT,CEPH_F,0,0.0
-original,raw,DSCT,CEPH_Other,0,0.0
-original,raw,DSCT,DSCT,61,87.14285714285714
-original,raw,DSCT,EB_EC,0,0.0
-original,raw,DSCT,EB_ED,3,4.285714285714286
-original,raw,DSCT,EB_ESD,0,0.0
-original,raw,DSCT,LPV_Mira_AGB_C,0,0.0
-original,raw,DSCT,LPV_SRV_AGB_C,0,0.0
-original,raw,DSCT,LPV_SRV_AGB_O,0,0.0
-original,raw,DSCT,NonVar,6,8.571428571428571
-original,raw,DSCT,RRL_ab,0,0.0
-original,raw,DSCT,RRL_c,0,0.0
-original,raw,DSCT,RRL_d,0,0.0
-original,raw,DSCT,RRL_e,0,0.0
-original,raw,DSCT,T2CEPH,0,0.0
-raw_Pfold,primary,RRab,CEPH_1O,2,0.08952551477170993
-raw_Pfold,primary,RRab,CEPH_F,21,0.9400179051029544
-raw_Pfold,primary,RRab,CEPH_Other,34,1.521933751119069
-raw_Pfold,primary,RRab,DSCT,4,0.17905102954341987
-raw_Pfold,primary,RRab,EB,47,2.1038495971351834
-raw_Pfold,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-raw_Pfold,primary,RRab,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,primary,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-raw_Pfold,primary,RRab,NonVar,26,1.1638316920322291
-raw_Pfold,primary,RRab,RRL_d,16,0.7162041181736795
-raw_Pfold,primary,RRab,RRL_e,4,0.17905102954341987
-raw_Pfold,primary,RRab,RRab,1961,87.77976723366159
-raw_Pfold,primary,RRab,RRc,32,1.432408236347359
-raw_Pfold,primary,RRab,T2CEPH,85,3.8048343777976723
-raw_Pfold,primary,RRc,CEPH_1O,3,0.40053404539385845
-raw_Pfold,primary,RRc,CEPH_F,0,0.0
-raw_Pfold,primary,RRc,CEPH_Other,27,3.6048064085447264
-raw_Pfold,primary,RRc,DSCT,10,1.335113484646195
-raw_Pfold,primary,RRc,EB,75,10.013351134846461
-raw_Pfold,primary,RRc,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,primary,RRc,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,primary,RRc,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,primary,RRc,NonVar,17,2.2696929238985315
-raw_Pfold,primary,RRc,RRL_d,54,7.209612817089453
-raw_Pfold,primary,RRc,RRL_e,20,2.67022696929239
-raw_Pfold,primary,RRc,RRab,16,2.1361815754339117
-raw_Pfold,primary,RRc,RRc,525,70.09345794392523
-raw_Pfold,primary,RRc,T2CEPH,2,0.26702269692923897
-raw_Pfold,primary,EB,CEPH_1O,1,0.046490004649000466
-raw_Pfold,primary,EB,CEPH_F,0,0.0
-raw_Pfold,primary,EB,CEPH_Other,1,0.046490004649000466
-raw_Pfold,primary,EB,DSCT,152,7.066480706648071
-raw_Pfold,primary,EB,EB,1921,89.3072989307299
-raw_Pfold,primary,EB,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,primary,EB,LPV_SRV_AGB_C,2,0.09298000929800093
-raw_Pfold,primary,EB,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,primary,EB,NonVar,56,2.603440260344026
-raw_Pfold,primary,EB,RRL_d,0,0.0
-raw_Pfold,primary,EB,RRL_e,4,0.18596001859600186
-raw_Pfold,primary,EB,RRab,1,0.046490004649000466
-raw_Pfold,primary,EB,RRc,12,0.5578800557880056
-raw_Pfold,primary,EB,T2CEPH,1,0.046490004649000466
-raw_Pfold,primary,DSCT,CEPH_1O,0,0.0
-raw_Pfold,primary,DSCT,CEPH_F,0,0.0
-raw_Pfold,primary,DSCT,CEPH_Other,0,0.0
-raw_Pfold,primary,DSCT,DSCT,62,88.57142857142857
-raw_Pfold,primary,DSCT,EB,2,2.857142857142857
-raw_Pfold,primary,DSCT,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,primary,DSCT,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,primary,DSCT,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,primary,DSCT,NonVar,6,8.571428571428571
-raw_Pfold,primary,DSCT,RRL_d,0,0.0
-raw_Pfold,primary,DSCT,RRL_e,0,0.0
-raw_Pfold,primary,DSCT,RRab,0,0.0
-raw_Pfold,primary,DSCT,RRc,0,0.0
-raw_Pfold,primary,DSCT,T2CEPH,0,0.0
-raw_Pfold,super,RRL,CEPH_1O,5,0.16761649346295676
-raw_Pfold,super,RRL,CEPH_F,21,0.7039892725444183
-raw_Pfold,super,RRL,CEPH_Other,61,2.044921220248072
-raw_Pfold,super,RRL,DSCT,14,0.46932618169627893
-raw_Pfold,super,RRL,EB,122,4.089842440496144
-raw_Pfold,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
-raw_Pfold,super,RRL,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,super,RRL,LPV_SRV_AGB_O,1,0.03352329869259135
-raw_Pfold,super,RRL,NonVar,43,1.441501843781428
-raw_Pfold,super,RRL,RRL,2628,88.09922896413008
-raw_Pfold,super,RRL,T2CEPH,87,2.9165269862554477
-raw_Pfold,super,EB,CEPH_1O,1,0.046490004649000466
-raw_Pfold,super,EB,CEPH_F,0,0.0
-raw_Pfold,super,EB,CEPH_Other,1,0.046490004649000466
-raw_Pfold,super,EB,DSCT,152,7.066480706648071
-raw_Pfold,super,EB,EB,1921,89.3072989307299
-raw_Pfold,super,EB,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,super,EB,LPV_SRV_AGB_C,2,0.09298000929800093
-raw_Pfold,super,EB,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,super,EB,NonVar,56,2.603440260344026
-raw_Pfold,super,EB,RRL,17,0.7903300790330079
-raw_Pfold,super,EB,T2CEPH,1,0.046490004649000466
-raw_Pfold,super,DSCT,CEPH_1O,0,0.0
-raw_Pfold,super,DSCT,CEPH_F,0,0.0
-raw_Pfold,super,DSCT,CEPH_Other,0,0.0
-raw_Pfold,super,DSCT,DSCT,62,88.57142857142857
-raw_Pfold,super,DSCT,EB,2,2.857142857142857
-raw_Pfold,super,DSCT,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,super,DSCT,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,super,DSCT,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,super,DSCT,NonVar,6,8.571428571428571
-raw_Pfold,super,DSCT,RRL,0,0.0
-raw_Pfold,super,DSCT,T2CEPH,0,0.0
-raw_Pfold,proxy5,RRab,CEPH_1O,2,0.08952551477170993
-raw_Pfold,proxy5,RRab,CEPH_F,21,0.9400179051029544
-raw_Pfold,proxy5,RRab,CEPH_Other,34,1.521933751119069
-raw_Pfold,proxy5,RRab,DSCT,4,0.17905102954341987
-raw_Pfold,proxy5,RRab,EA,39,1.7457475380483438
-raw_Pfold,proxy5,RRab,EW,8,0.35810205908683973
-raw_Pfold,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-raw_Pfold,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,proxy5,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-raw_Pfold,proxy5,RRab,NonVar,26,1.1638316920322291
-raw_Pfold,proxy5,RRab,RRL_d,16,0.7162041181736795
-raw_Pfold,proxy5,RRab,RRL_e,4,0.17905102954341987
-raw_Pfold,proxy5,RRab,RRab,1961,87.77976723366159
-raw_Pfold,proxy5,RRab,RRc,32,1.432408236347359
-raw_Pfold,proxy5,RRab,T2CEPH,85,3.8048343777976723
-raw_Pfold,proxy5,RRc,CEPH_1O,3,0.40053404539385845
-raw_Pfold,proxy5,RRc,CEPH_F,0,0.0
-raw_Pfold,proxy5,RRc,CEPH_Other,27,3.6048064085447264
-raw_Pfold,proxy5,RRc,DSCT,10,1.335113484646195
-raw_Pfold,proxy5,RRc,EA,23,3.0707610146862483
-raw_Pfold,proxy5,RRc,EW,52,6.942590120160213
-raw_Pfold,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,proxy5,RRc,NonVar,17,2.2696929238985315
-raw_Pfold,proxy5,RRc,RRL_d,54,7.209612817089453
-raw_Pfold,proxy5,RRc,RRL_e,20,2.67022696929239
-raw_Pfold,proxy5,RRc,RRab,16,2.1361815754339117
-raw_Pfold,proxy5,RRc,RRc,525,70.09345794392523
-raw_Pfold,proxy5,RRc,T2CEPH,2,0.26702269692923897
-raw_Pfold,proxy5,EA,CEPH_1O,1,0.3436426116838488
-raw_Pfold,proxy5,EA,CEPH_F,0,0.0
-raw_Pfold,proxy5,EA,CEPH_Other,0,0.0
-raw_Pfold,proxy5,EA,DSCT,0,0.0
-raw_Pfold,proxy5,EA,EA,289,99.3127147766323
-raw_Pfold,proxy5,EA,EW,0,0.0
-raw_Pfold,proxy5,EA,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,proxy5,EA,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,proxy5,EA,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,proxy5,EA,NonVar,1,0.3436426116838488
-raw_Pfold,proxy5,EA,RRL_d,0,0.0
-raw_Pfold,proxy5,EA,RRL_e,0,0.0
-raw_Pfold,proxy5,EA,RRab,0,0.0
-raw_Pfold,proxy5,EA,RRc,0,0.0
-raw_Pfold,proxy5,EA,T2CEPH,0,0.0
-raw_Pfold,proxy5,EW,CEPH_1O,0,0.0
-raw_Pfold,proxy5,EW,CEPH_F,0,0.0
-raw_Pfold,proxy5,EW,CEPH_Other,1,0.053763440860215055
-raw_Pfold,proxy5,EW,DSCT,152,8.172043010752688
-raw_Pfold,proxy5,EW,EA,402,21.612903225806452
-raw_Pfold,proxy5,EW,EW,1230,66.12903225806451
-raw_Pfold,proxy5,EW,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,proxy5,EW,LPV_SRV_AGB_C,2,0.10752688172043011
-raw_Pfold,proxy5,EW,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,proxy5,EW,NonVar,55,2.956989247311828
-raw_Pfold,proxy5,EW,RRL_d,0,0.0
-raw_Pfold,proxy5,EW,RRL_e,4,0.21505376344086022
-raw_Pfold,proxy5,EW,RRab,1,0.053763440860215055
-raw_Pfold,proxy5,EW,RRc,12,0.6451612903225806
-raw_Pfold,proxy5,EW,T2CEPH,1,0.053763440860215055
-raw_Pfold,proxy5,DSCT,CEPH_1O,0,0.0
-raw_Pfold,proxy5,DSCT,CEPH_F,0,0.0
-raw_Pfold,proxy5,DSCT,CEPH_Other,0,0.0
-raw_Pfold,proxy5,DSCT,DSCT,62,88.57142857142857
-raw_Pfold,proxy5,DSCT,EA,2,2.857142857142857
-raw_Pfold,proxy5,DSCT,EW,0,0.0
-raw_Pfold,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,proxy5,DSCT,NonVar,6,8.571428571428571
-raw_Pfold,proxy5,DSCT,RRL_d,0,0.0
-raw_Pfold,proxy5,DSCT,RRL_e,0,0.0
-raw_Pfold,proxy5,DSCT,RRab,0,0.0
-raw_Pfold,proxy5,DSCT,RRc,0,0.0
-raw_Pfold,proxy5,DSCT,T2CEPH,0,0.0
-raw_Pfold,raw,RRab,CEPH_1O,2,0.08952551477170993
-raw_Pfold,raw,RRab,CEPH_F,21,0.9400179051029544
-raw_Pfold,raw,RRab,CEPH_Other,34,1.521933751119069
-raw_Pfold,raw,RRab,DSCT,4,0.17905102954341987
-raw_Pfold,raw,RRab,EB_EC,8,0.35810205908683973
-raw_Pfold,raw,RRab,EB_ED,15,0.6714413607878246
-raw_Pfold,raw,RRab,EB_ESD,24,1.0743061772605194
-raw_Pfold,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-raw_Pfold,raw,RRab,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,raw,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-raw_Pfold,raw,RRab,NonVar,26,1.1638316920322291
-raw_Pfold,raw,RRab,RRL_ab,1961,87.77976723366159
-raw_Pfold,raw,RRab,RRL_c,32,1.432408236347359
-raw_Pfold,raw,RRab,RRL_d,16,0.7162041181736795
-raw_Pfold,raw,RRab,RRL_e,4,0.17905102954341987
-raw_Pfold,raw,RRab,T2CEPH,85,3.8048343777976723
-raw_Pfold,raw,RRc,CEPH_1O,3,0.40053404539385845
-raw_Pfold,raw,RRc,CEPH_F,0,0.0
-raw_Pfold,raw,RRc,CEPH_Other,27,3.6048064085447264
-raw_Pfold,raw,RRc,DSCT,10,1.335113484646195
-raw_Pfold,raw,RRc,EB_EC,52,6.942590120160213
-raw_Pfold,raw,RRc,EB_ED,12,1.6021361815754338
-raw_Pfold,raw,RRc,EB_ESD,11,1.4686248331108145
-raw_Pfold,raw,RRc,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,raw,RRc,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,raw,RRc,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,raw,RRc,NonVar,17,2.2696929238985315
-raw_Pfold,raw,RRc,RRL_ab,16,2.1361815754339117
-raw_Pfold,raw,RRc,RRL_c,525,70.09345794392523
-raw_Pfold,raw,RRc,RRL_d,54,7.209612817089453
-raw_Pfold,raw,RRc,RRL_e,20,2.67022696929239
-raw_Pfold,raw,RRc,T2CEPH,2,0.26702269692923897
-raw_Pfold,raw,EA,CEPH_1O,1,0.3436426116838488
-raw_Pfold,raw,EA,CEPH_F,0,0.0
-raw_Pfold,raw,EA,CEPH_Other,0,0.0
-raw_Pfold,raw,EA,DSCT,0,0.0
-raw_Pfold,raw,EA,EB_EC,0,0.0
-raw_Pfold,raw,EA,EB_ED,283,97.2508591065292
-raw_Pfold,raw,EA,EB_ESD,6,2.0618556701030926
-raw_Pfold,raw,EA,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,raw,EA,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,raw,EA,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,raw,EA,NonVar,1,0.3436426116838488
-raw_Pfold,raw,EA,RRL_ab,0,0.0
-raw_Pfold,raw,EA,RRL_c,0,0.0
-raw_Pfold,raw,EA,RRL_d,0,0.0
-raw_Pfold,raw,EA,RRL_e,0,0.0
-raw_Pfold,raw,EA,T2CEPH,0,0.0
-raw_Pfold,raw,EW,CEPH_1O,0,0.0
-raw_Pfold,raw,EW,CEPH_F,0,0.0
-raw_Pfold,raw,EW,CEPH_Other,1,0.053763440860215055
-raw_Pfold,raw,EW,DSCT,152,8.172043010752688
-raw_Pfold,raw,EW,EB_EC,1230,66.12903225806451
-raw_Pfold,raw,EW,EB_ED,145,7.795698924731183
-raw_Pfold,raw,EW,EB_ESD,257,13.817204301075268
-raw_Pfold,raw,EW,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,raw,EW,LPV_SRV_AGB_C,2,0.10752688172043011
-raw_Pfold,raw,EW,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,raw,EW,NonVar,55,2.956989247311828
-raw_Pfold,raw,EW,RRL_ab,1,0.053763440860215055
-raw_Pfold,raw,EW,RRL_c,12,0.6451612903225806
-raw_Pfold,raw,EW,RRL_d,0,0.0
-raw_Pfold,raw,EW,RRL_e,4,0.21505376344086022
-raw_Pfold,raw,EW,T2CEPH,1,0.053763440860215055
-raw_Pfold,raw,DSCT,CEPH_1O,0,0.0
-raw_Pfold,raw,DSCT,CEPH_F,0,0.0
-raw_Pfold,raw,DSCT,CEPH_Other,0,0.0
-raw_Pfold,raw,DSCT,DSCT,62,88.57142857142857
-raw_Pfold,raw,DSCT,EB_EC,0,0.0
-raw_Pfold,raw,DSCT,EB_ED,2,2.857142857142857
-raw_Pfold,raw,DSCT,EB_ESD,0,0.0
-raw_Pfold,raw,DSCT,LPV_Mira_AGB_C,0,0.0
-raw_Pfold,raw,DSCT,LPV_SRV_AGB_C,0,0.0
-raw_Pfold,raw,DSCT,LPV_SRV_AGB_O,0,0.0
-raw_Pfold,raw,DSCT,NonVar,6,8.571428571428571
-raw_Pfold,raw,DSCT,RRL_ab,0,0.0
-raw_Pfold,raw,DSCT,RRL_c,0,0.0
-raw_Pfold,raw,DSCT,RRL_d,0,0.0
-raw_Pfold,raw,DSCT,RRL_e,0,0.0
-raw_Pfold,raw,DSCT,T2CEPH,0,0.0
-BIC,primary,RRab,CEPH_1O,2,0.08952551477170993
-BIC,primary,RRab,CEPH_F,163,7.2963294538943595
-BIC,primary,RRab,CEPH_Other,27,1.2085944494180842
-BIC,primary,RRab,DSCT,4,0.17905102954341987
-BIC,primary,RRab,EB,84,3.7600716204118174
-BIC,primary,RRab,LPV_SRV_AGB_C,1,0.044762757385854966
-BIC,primary,RRab,LPV_SRV_AGB_O,2,0.08952551477170993
-BIC,primary,RRab,NonVar,25,1.1190689346463742
-BIC,primary,RRab,RRL_d,15,0.6714413607878246
-BIC,primary,RRab,RRL_e,4,0.17905102954341987
-BIC,primary,RRab,RRab,1740,77.88719785138764
-BIC,primary,RRab,RRc,31,1.387645478961504
-BIC,primary,RRab,T2CEPH,136,6.087735004476276
-BIC,primary,RRc,CEPH_1O,3,0.40053404539385845
-BIC,primary,RRc,CEPH_F,0,0.0
-BIC,primary,RRc,CEPH_Other,26,3.4712950600801067
-BIC,primary,RRc,DSCT,10,1.335113484646195
-BIC,primary,RRc,EB,79,10.54739652870494
-BIC,primary,RRc,LPV_SRV_AGB_C,0,0.0
-BIC,primary,RRc,LPV_SRV_AGB_O,0,0.0
-BIC,primary,RRc,NonVar,16,2.1361815754339117
-BIC,primary,RRc,RRL_d,47,6.275033377837116
-BIC,primary,RRc,RRL_e,20,2.67022696929239
-BIC,primary,RRc,RRab,42,5.607476635514018
-BIC,primary,RRc,RRc,503,67.1562082777036
-BIC,primary,RRc,T2CEPH,3,0.40053404539385845
-BIC,primary,EB,CEPH_1O,1,0.046490004649000466
-BIC,primary,EB,CEPH_F,0,0.0
-BIC,primary,EB,CEPH_Other,1,0.046490004649000466
-BIC,primary,EB,DSCT,137,6.369130636913064
-BIC,primary,EB,EB,1919,89.2143189214319
-BIC,primary,EB,LPV_SRV_AGB_C,2,0.09298000929800093
-BIC,primary,EB,LPV_SRV_AGB_O,0,0.0
-BIC,primary,EB,NonVar,53,2.4639702463970248
-BIC,primary,EB,RRL_d,0,0.0
-BIC,primary,EB,RRL_e,6,0.2789400278940028
-BIC,primary,EB,RRab,18,0.8368200836820083
-BIC,primary,EB,RRc,13,0.604370060437006
-BIC,primary,EB,T2CEPH,1,0.046490004649000466
-BIC,primary,DSCT,CEPH_1O,0,0.0
-BIC,primary,DSCT,CEPH_F,0,0.0
-BIC,primary,DSCT,CEPH_Other,0,0.0
-BIC,primary,DSCT,DSCT,62,88.57142857142857
-BIC,primary,DSCT,EB,2,2.857142857142857
-BIC,primary,DSCT,LPV_SRV_AGB_C,0,0.0
-BIC,primary,DSCT,LPV_SRV_AGB_O,0,0.0
-BIC,primary,DSCT,NonVar,6,8.571428571428571
-BIC,primary,DSCT,RRL_d,0,0.0
-BIC,primary,DSCT,RRL_e,0,0.0
-BIC,primary,DSCT,RRab,0,0.0
-BIC,primary,DSCT,RRc,0,0.0
-BIC,primary,DSCT,T2CEPH,0,0.0
-BIC,super,RRL,CEPH_1O,5,0.16761649346295676
-BIC,super,RRL,CEPH_F,163,5.46429768689239
-BIC,super,RRL,CEPH_Other,53,1.7767348307073416
-BIC,super,RRL,DSCT,14,0.46932618169627893
-BIC,super,RRL,EB,163,5.46429768689239
-BIC,super,RRL,LPV_SRV_AGB_C,1,0.03352329869259135
-BIC,super,RRL,LPV_SRV_AGB_O,2,0.0670465973851827
-BIC,super,RRL,NonVar,41,1.3744552463962454
-BIC,super,RRL,RRL,2402,80.52296345960443
-BIC,super,RRL,T2CEPH,139,4.659738518270197
-BIC,super,EB,CEPH_1O,1,0.046490004649000466
-BIC,super,EB,CEPH_F,0,0.0
-BIC,super,EB,CEPH_Other,1,0.046490004649000466
-BIC,super,EB,DSCT,137,6.369130636913064
-BIC,super,EB,EB,1919,89.2143189214319
-BIC,super,EB,LPV_SRV_AGB_C,2,0.09298000929800093
-BIC,super,EB,LPV_SRV_AGB_O,0,0.0
-BIC,super,EB,NonVar,53,2.4639702463970248
-BIC,super,EB,RRL,37,1.720130172013017
-BIC,super,EB,T2CEPH,1,0.046490004649000466
-BIC,super,DSCT,CEPH_1O,0,0.0
-BIC,super,DSCT,CEPH_F,0,0.0
-BIC,super,DSCT,CEPH_Other,0,0.0
-BIC,super,DSCT,DSCT,62,88.57142857142857
-BIC,super,DSCT,EB,2,2.857142857142857
-BIC,super,DSCT,LPV_SRV_AGB_C,0,0.0
-BIC,super,DSCT,LPV_SRV_AGB_O,0,0.0
-BIC,super,DSCT,NonVar,6,8.571428571428571
-BIC,super,DSCT,RRL,0,0.0
-BIC,super,DSCT,T2CEPH,0,0.0
-BIC,proxy5,RRab,CEPH_1O,2,0.08952551477170993
-BIC,proxy5,RRab,CEPH_F,163,7.2963294538943595
-BIC,proxy5,RRab,CEPH_Other,27,1.2085944494180842
-BIC,proxy5,RRab,DSCT,4,0.17905102954341987
-BIC,proxy5,RRab,EA,77,3.4467323187108327
-BIC,proxy5,RRab,EW,7,0.3133393017009848
-BIC,proxy5,RRab,LPV_SRV_AGB_C,1,0.044762757385854966
-BIC,proxy5,RRab,LPV_SRV_AGB_O,2,0.08952551477170993
-BIC,proxy5,RRab,NonVar,25,1.1190689346463742
-BIC,proxy5,RRab,RRL_d,15,0.6714413607878246
-BIC,proxy5,RRab,RRL_e,4,0.17905102954341987
-BIC,proxy5,RRab,RRab,1740,77.88719785138764
-BIC,proxy5,RRab,RRc,31,1.387645478961504
-BIC,proxy5,RRab,T2CEPH,136,6.087735004476276
-BIC,proxy5,RRc,CEPH_1O,3,0.40053404539385845
-BIC,proxy5,RRc,CEPH_F,0,0.0
-BIC,proxy5,RRc,CEPH_Other,26,3.4712950600801067
-BIC,proxy5,RRc,DSCT,10,1.335113484646195
-BIC,proxy5,RRc,EA,28,3.7383177570093458
-BIC,proxy5,RRc,EW,51,6.809078771695594
-BIC,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
-BIC,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
-BIC,proxy5,RRc,NonVar,16,2.1361815754339117
-BIC,proxy5,RRc,RRL_d,47,6.275033377837116
-BIC,proxy5,RRc,RRL_e,20,2.67022696929239
-BIC,proxy5,RRc,RRab,42,5.607476635514018
-BIC,proxy5,RRc,RRc,503,67.1562082777036
-BIC,proxy5,RRc,T2CEPH,3,0.40053404539385845
-BIC,proxy5,EA,CEPH_1O,1,0.3436426116838488
-BIC,proxy5,EA,CEPH_F,0,0.0
-BIC,proxy5,EA,CEPH_Other,0,0.0
-BIC,proxy5,EA,DSCT,0,0.0
-BIC,proxy5,EA,EA,289,99.3127147766323
-BIC,proxy5,EA,EW,0,0.0
-BIC,proxy5,EA,LPV_SRV_AGB_C,0,0.0
-BIC,proxy5,EA,LPV_SRV_AGB_O,0,0.0
-BIC,proxy5,EA,NonVar,1,0.3436426116838488
-BIC,proxy5,EA,RRL_d,0,0.0
-BIC,proxy5,EA,RRL_e,0,0.0
-BIC,proxy5,EA,RRab,0,0.0
-BIC,proxy5,EA,RRc,0,0.0
-BIC,proxy5,EA,T2CEPH,0,0.0
-BIC,proxy5,EW,CEPH_1O,0,0.0
-BIC,proxy5,EW,CEPH_F,0,0.0
-BIC,proxy5,EW,CEPH_Other,1,0.053763440860215055
-BIC,proxy5,EW,DSCT,137,7.365591397849462
-BIC,proxy5,EW,EA,729,39.193548387096776
-BIC,proxy5,EW,EW,901,48.44086021505376
-BIC,proxy5,EW,LPV_SRV_AGB_C,2,0.10752688172043011
-BIC,proxy5,EW,LPV_SRV_AGB_O,0,0.0
-BIC,proxy5,EW,NonVar,52,2.795698924731183
-BIC,proxy5,EW,RRL_d,0,0.0
-BIC,proxy5,EW,RRL_e,6,0.3225806451612903
-BIC,proxy5,EW,RRab,18,0.967741935483871
-BIC,proxy5,EW,RRc,13,0.6989247311827957
-BIC,proxy5,EW,T2CEPH,1,0.053763440860215055
-BIC,proxy5,DSCT,CEPH_1O,0,0.0
-BIC,proxy5,DSCT,CEPH_F,0,0.0
-BIC,proxy5,DSCT,CEPH_Other,0,0.0
-BIC,proxy5,DSCT,DSCT,62,88.57142857142857
-BIC,proxy5,DSCT,EA,2,2.857142857142857
-BIC,proxy5,DSCT,EW,0,0.0
-BIC,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
-BIC,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
-BIC,proxy5,DSCT,NonVar,6,8.571428571428571
-BIC,proxy5,DSCT,RRL_d,0,0.0
-BIC,proxy5,DSCT,RRL_e,0,0.0
-BIC,proxy5,DSCT,RRab,0,0.0
-BIC,proxy5,DSCT,RRc,0,0.0
-BIC,proxy5,DSCT,T2CEPH,0,0.0
-BIC,raw,RRab,CEPH_1O,2,0.08952551477170993
-BIC,raw,RRab,CEPH_F,163,7.2963294538943595
-BIC,raw,RRab,CEPH_Other,27,1.2085944494180842
-BIC,raw,RRab,DSCT,4,0.17905102954341987
-BIC,raw,RRab,EB_EC,7,0.3133393017009848
-BIC,raw,RRab,EB_ED,57,2.551477170993733
-BIC,raw,RRab,EB_ESD,20,0.8952551477170994
-BIC,raw,RRab,LPV_SRV_AGB_C,1,0.044762757385854966
-BIC,raw,RRab,LPV_SRV_AGB_O,2,0.08952551477170993
-BIC,raw,RRab,NonVar,25,1.1190689346463742
-BIC,raw,RRab,RRL_ab,1740,77.88719785138764
-BIC,raw,RRab,RRL_c,31,1.387645478961504
-BIC,raw,RRab,RRL_d,15,0.6714413607878246
-BIC,raw,RRab,RRL_e,4,0.17905102954341987
-BIC,raw,RRab,T2CEPH,136,6.087735004476276
-BIC,raw,RRc,CEPH_1O,3,0.40053404539385845
-BIC,raw,RRc,CEPH_F,0,0.0
-BIC,raw,RRc,CEPH_Other,26,3.4712950600801067
-BIC,raw,RRc,DSCT,10,1.335113484646195
-BIC,raw,RRc,EB_EC,51,6.809078771695594
-BIC,raw,RRc,EB_ED,17,2.2696929238985315
-BIC,raw,RRc,EB_ESD,11,1.4686248331108145
-BIC,raw,RRc,LPV_SRV_AGB_C,0,0.0
-BIC,raw,RRc,LPV_SRV_AGB_O,0,0.0
-BIC,raw,RRc,NonVar,16,2.1361815754339117
-BIC,raw,RRc,RRL_ab,42,5.607476635514018
-BIC,raw,RRc,RRL_c,503,67.1562082777036
-BIC,raw,RRc,RRL_d,47,6.275033377837116
-BIC,raw,RRc,RRL_e,20,2.67022696929239
-BIC,raw,RRc,T2CEPH,3,0.40053404539385845
-BIC,raw,EA,CEPH_1O,1,0.3436426116838488
-BIC,raw,EA,CEPH_F,0,0.0
-BIC,raw,EA,CEPH_Other,0,0.0
-BIC,raw,EA,DSCT,0,0.0
-BIC,raw,EA,EB_EC,0,0.0
-BIC,raw,EA,EB_ED,287,98.62542955326461
-BIC,raw,EA,EB_ESD,2,0.6872852233676976
-BIC,raw,EA,LPV_SRV_AGB_C,0,0.0
-BIC,raw,EA,LPV_SRV_AGB_O,0,0.0
-BIC,raw,EA,NonVar,1,0.3436426116838488
-BIC,raw,EA,RRL_ab,0,0.0
-BIC,raw,EA,RRL_c,0,0.0
-BIC,raw,EA,RRL_d,0,0.0
-BIC,raw,EA,RRL_e,0,0.0
-BIC,raw,EA,T2CEPH,0,0.0
-BIC,raw,EW,CEPH_1O,0,0.0
-BIC,raw,EW,CEPH_F,0,0.0
-BIC,raw,EW,CEPH_Other,1,0.053763440860215055
-BIC,raw,EW,DSCT,137,7.365591397849462
-BIC,raw,EW,EB_EC,901,48.44086021505376
-BIC,raw,EW,EB_ED,345,18.548387096774192
-BIC,raw,EW,EB_ESD,384,20.64516129032258
-BIC,raw,EW,LPV_SRV_AGB_C,2,0.10752688172043011
-BIC,raw,EW,LPV_SRV_AGB_O,0,0.0
-BIC,raw,EW,NonVar,52,2.795698924731183
-BIC,raw,EW,RRL_ab,18,0.967741935483871
-BIC,raw,EW,RRL_c,13,0.6989247311827957
-BIC,raw,EW,RRL_d,0,0.0
-BIC,raw,EW,RRL_e,6,0.3225806451612903
-BIC,raw,EW,T2CEPH,1,0.053763440860215055
-BIC,raw,DSCT,CEPH_1O,0,0.0
-BIC,raw,DSCT,CEPH_F,0,0.0
-BIC,raw,DSCT,CEPH_Other,0,0.0
-BIC,raw,DSCT,DSCT,62,88.57142857142857
-BIC,raw,DSCT,EB_EC,0,0.0
-BIC,raw,DSCT,EB_ED,2,2.857142857142857
-BIC,raw,DSCT,EB_ESD,0,0.0
-BIC,raw,DSCT,LPV_SRV_AGB_C,0,0.0
-BIC,raw,DSCT,LPV_SRV_AGB_O,0,0.0
-BIC,raw,DSCT,NonVar,6,8.571428571428571
-BIC,raw,DSCT,RRL_ab,0,0.0
-BIC,raw,DSCT,RRL_c,0,0.0
-BIC,raw,DSCT,RRL_d,0,0.0
-BIC,raw,DSCT,RRL_e,0,0.0
-BIC,raw,DSCT,T2CEPH,0,0.0
-final-fixes,primary,RRab,CEPH_1O,2,0.08952551477170993
-final-fixes,primary,RRab,CEPH_F,52,2.3276633840644583
-final-fixes,primary,RRab,CEPH_Other,34,1.521933751119069
-final-fixes,primary,RRab,DSCT,4,0.17905102954341987
-final-fixes,primary,RRab,EB,55,2.4619516562220234
-final-fixes,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-final-fixes,primary,RRab,LPV_SRV_AGB_C,0,0.0
-final-fixes,primary,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-final-fixes,primary,RRab,NonVar,23,1.0295434198746642
-final-fixes,primary,RRab,RRL_d,16,0.7162041181736795
-final-fixes,primary,RRab,RRL_e,4,0.17905102954341987
-final-fixes,primary,RRab,RRab,1909,85.45210384959714
-final-fixes,primary,RRab,RRc,32,1.432408236347359
-final-fixes,primary,RRab,T2CEPH,101,4.521038495971352
-final-fixes,primary,RRc,CEPH_1O,3,0.40053404539385845
-final-fixes,primary,RRc,CEPH_F,0,0.0
-final-fixes,primary,RRc,CEPH_Other,27,3.6048064085447264
-final-fixes,primary,RRc,DSCT,10,1.335113484646195
-final-fixes,primary,RRc,EB,81,10.814419225634179
-final-fixes,primary,RRc,LPV_Mira_AGB_C,0,0.0
-final-fixes,primary,RRc,LPV_SRV_AGB_C,0,0.0
-final-fixes,primary,RRc,LPV_SRV_AGB_O,0,0.0
-final-fixes,primary,RRc,NonVar,13,1.7356475300400533
-final-fixes,primary,RRc,RRL_d,53,7.076101468624833
-final-fixes,primary,RRc,RRL_e,20,2.67022696929239
-final-fixes,primary,RRc,RRab,21,2.803738317757009
-final-fixes,primary,RRc,RRc,519,69.29238985313752
-final-fixes,primary,RRc,T2CEPH,2,0.26702269692923897
-final-fixes,primary,EB,CEPH_1O,1,0.046490004649000466
-final-fixes,primary,EB,CEPH_F,0,0.0
-final-fixes,primary,EB,CEPH_Other,1,0.046490004649000466
-final-fixes,primary,EB,DSCT,143,6.648070664807067
-final-fixes,primary,EB,EB,1930,89.7257089725709
-final-fixes,primary,EB,LPV_Mira_AGB_C,0,0.0
-final-fixes,primary,EB,LPV_SRV_AGB_C,1,0.046490004649000466
-final-fixes,primary,EB,LPV_SRV_AGB_O,0,0.0
-final-fixes,primary,EB,NonVar,43,1.99907019990702
-final-fixes,primary,EB,RRL_d,0,0.0
-final-fixes,primary,EB,RRL_e,5,0.23245002324500233
-final-fixes,primary,EB,RRab,13,0.604370060437006
-final-fixes,primary,EB,RRc,13,0.604370060437006
-final-fixes,primary,EB,T2CEPH,1,0.046490004649000466
-final-fixes,primary,DSCT,CEPH_1O,0,0.0
-final-fixes,primary,DSCT,CEPH_F,0,0.0
-final-fixes,primary,DSCT,CEPH_Other,0,0.0
-final-fixes,primary,DSCT,DSCT,62,88.57142857142857
-final-fixes,primary,DSCT,EB,2,2.857142857142857
-final-fixes,primary,DSCT,LPV_Mira_AGB_C,0,0.0
-final-fixes,primary,DSCT,LPV_SRV_AGB_C,0,0.0
-final-fixes,primary,DSCT,LPV_SRV_AGB_O,0,0.0
-final-fixes,primary,DSCT,NonVar,6,8.571428571428571
-final-fixes,primary,DSCT,RRL_d,0,0.0
-final-fixes,primary,DSCT,RRL_e,0,0.0
-final-fixes,primary,DSCT,RRab,0,0.0
-final-fixes,primary,DSCT,RRc,0,0.0
-final-fixes,primary,DSCT,T2CEPH,0,0.0
-final-fixes,super,RRL,CEPH_1O,5,0.16761649346295676
-final-fixes,super,RRL,CEPH_F,52,1.7432115320147503
-final-fixes,super,RRL,CEPH_Other,61,2.044921220248072
-final-fixes,super,RRL,DSCT,14,0.46932618169627893
-final-fixes,super,RRL,EB,136,4.5591686221924235
-final-fixes,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
-final-fixes,super,RRL,LPV_SRV_AGB_C,0,0.0
-final-fixes,super,RRL,LPV_SRV_AGB_O,1,0.03352329869259135
-final-fixes,super,RRL,NonVar,36,1.2068387529332887
-final-fixes,super,RRL,RRL,2574,86.28897083473014
-final-fixes,super,RRL,T2CEPH,103,3.4528997653369093
-final-fixes,super,EB,CEPH_1O,1,0.046490004649000466
-final-fixes,super,EB,CEPH_F,0,0.0
-final-fixes,super,EB,CEPH_Other,1,0.046490004649000466
-final-fixes,super,EB,DSCT,143,6.648070664807067
-final-fixes,super,EB,EB,1930,89.7257089725709
-final-fixes,super,EB,LPV_Mira_AGB_C,0,0.0
-final-fixes,super,EB,LPV_SRV_AGB_C,1,0.046490004649000466
-final-fixes,super,EB,LPV_SRV_AGB_O,0,0.0
-final-fixes,super,EB,NonVar,43,1.99907019990702
-final-fixes,super,EB,RRL,31,1.4411901441190145
-final-fixes,super,EB,T2CEPH,1,0.046490004649000466
-final-fixes,super,DSCT,CEPH_1O,0,0.0
-final-fixes,super,DSCT,CEPH_F,0,0.0
-final-fixes,super,DSCT,CEPH_Other,0,0.0
-final-fixes,super,DSCT,DSCT,62,88.57142857142857
-final-fixes,super,DSCT,EB,2,2.857142857142857
-final-fixes,super,DSCT,LPV_Mira_AGB_C,0,0.0
-final-fixes,super,DSCT,LPV_SRV_AGB_C,0,0.0
-final-fixes,super,DSCT,LPV_SRV_AGB_O,0,0.0
-final-fixes,super,DSCT,NonVar,6,8.571428571428571
-final-fixes,super,DSCT,RRL,0,0.0
-final-fixes,super,DSCT,T2CEPH,0,0.0
-final-fixes,proxy5,RRab,CEPH_1O,2,0.08952551477170993
-final-fixes,proxy5,RRab,CEPH_F,52,2.3276633840644583
-final-fixes,proxy5,RRab,CEPH_Other,34,1.521933751119069
-final-fixes,proxy5,RRab,DSCT,4,0.17905102954341987
-final-fixes,proxy5,RRab,EA,47,2.1038495971351834
-final-fixes,proxy5,RRab,EW,8,0.35810205908683973
-final-fixes,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-final-fixes,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
-final-fixes,proxy5,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-final-fixes,proxy5,RRab,NonVar,23,1.0295434198746642
-final-fixes,proxy5,RRab,RRL_d,16,0.7162041181736795
-final-fixes,proxy5,RRab,RRL_e,4,0.17905102954341987
-final-fixes,proxy5,RRab,RRab,1909,85.45210384959714
-final-fixes,proxy5,RRab,RRc,32,1.432408236347359
-final-fixes,proxy5,RRab,T2CEPH,101,4.521038495971352
-final-fixes,proxy5,RRc,CEPH_1O,3,0.40053404539385845
-final-fixes,proxy5,RRc,CEPH_F,0,0.0
-final-fixes,proxy5,RRc,CEPH_Other,27,3.6048064085447264
-final-fixes,proxy5,RRc,DSCT,10,1.335113484646195
-final-fixes,proxy5,RRc,EA,30,4.005340453938585
-final-fixes,proxy5,RRc,EW,51,6.809078771695594
-final-fixes,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
-final-fixes,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
-final-fixes,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
-final-fixes,proxy5,RRc,NonVar,13,1.7356475300400533
-final-fixes,proxy5,RRc,RRL_d,53,7.076101468624833
-final-fixes,proxy5,RRc,RRL_e,20,2.67022696929239
-final-fixes,proxy5,RRc,RRab,21,2.803738317757009
-final-fixes,proxy5,RRc,RRc,519,69.29238985313752
-final-fixes,proxy5,RRc,T2CEPH,2,0.26702269692923897
-final-fixes,proxy5,EA,CEPH_1O,1,0.3436426116838488
-final-fixes,proxy5,EA,CEPH_F,0,0.0
-final-fixes,proxy5,EA,CEPH_Other,0,0.0
-final-fixes,proxy5,EA,DSCT,0,0.0
-final-fixes,proxy5,EA,EA,290,99.65635738831615
-final-fixes,proxy5,EA,EW,0,0.0
-final-fixes,proxy5,EA,LPV_Mira_AGB_C,0,0.0
-final-fixes,proxy5,EA,LPV_SRV_AGB_C,0,0.0
-final-fixes,proxy5,EA,LPV_SRV_AGB_O,0,0.0
-final-fixes,proxy5,EA,NonVar,0,0.0
-final-fixes,proxy5,EA,RRL_d,0,0.0
-final-fixes,proxy5,EA,RRL_e,0,0.0
-final-fixes,proxy5,EA,RRab,0,0.0
-final-fixes,proxy5,EA,RRc,0,0.0
-final-fixes,proxy5,EA,T2CEPH,0,0.0
-final-fixes,proxy5,EW,CEPH_1O,0,0.0
-final-fixes,proxy5,EW,CEPH_F,0,0.0
-final-fixes,proxy5,EW,CEPH_Other,1,0.053763440860215055
-final-fixes,proxy5,EW,DSCT,143,7.688172043010753
-final-fixes,proxy5,EW,EA,701,37.68817204301075
-final-fixes,proxy5,EW,EW,939,50.483870967741936
-final-fixes,proxy5,EW,LPV_Mira_AGB_C,0,0.0
-final-fixes,proxy5,EW,LPV_SRV_AGB_C,1,0.053763440860215055
-final-fixes,proxy5,EW,LPV_SRV_AGB_O,0,0.0
-final-fixes,proxy5,EW,NonVar,43,2.3118279569892475
-final-fixes,proxy5,EW,RRL_d,0,0.0
-final-fixes,proxy5,EW,RRL_e,5,0.26881720430107525
-final-fixes,proxy5,EW,RRab,13,0.6989247311827957
-final-fixes,proxy5,EW,RRc,13,0.6989247311827957
-final-fixes,proxy5,EW,T2CEPH,1,0.053763440860215055
-final-fixes,proxy5,DSCT,CEPH_1O,0,0.0
-final-fixes,proxy5,DSCT,CEPH_F,0,0.0
-final-fixes,proxy5,DSCT,CEPH_Other,0,0.0
-final-fixes,proxy5,DSCT,DSCT,62,88.57142857142857
-final-fixes,proxy5,DSCT,EA,2,2.857142857142857
-final-fixes,proxy5,DSCT,EW,0,0.0
-final-fixes,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
-final-fixes,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
-final-fixes,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
-final-fixes,proxy5,DSCT,NonVar,6,8.571428571428571
-final-fixes,proxy5,DSCT,RRL_d,0,0.0
-final-fixes,proxy5,DSCT,RRL_e,0,0.0
-final-fixes,proxy5,DSCT,RRab,0,0.0
-final-fixes,proxy5,DSCT,RRc,0,0.0
-final-fixes,proxy5,DSCT,T2CEPH,0,0.0
-final-fixes,raw,RRab,CEPH_1O,2,0.08952551477170993
-final-fixes,raw,RRab,CEPH_F,52,2.3276633840644583
-final-fixes,raw,RRab,CEPH_Other,34,1.521933751119069
-final-fixes,raw,RRab,DSCT,4,0.17905102954341987
-final-fixes,raw,RRab,EB_EC,8,0.35810205908683973
-final-fixes,raw,RRab,EB_ED,23,1.0295434198746642
-final-fixes,raw,RRab,EB_ESD,24,1.0743061772605194
-final-fixes,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-final-fixes,raw,RRab,LPV_SRV_AGB_C,0,0.0
-final-fixes,raw,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-final-fixes,raw,RRab,NonVar,23,1.0295434198746642
-final-fixes,raw,RRab,RRL_ab,1909,85.45210384959714
-final-fixes,raw,RRab,RRL_c,32,1.432408236347359
-final-fixes,raw,RRab,RRL_d,16,0.7162041181736795
-final-fixes,raw,RRab,RRL_e,4,0.17905102954341987
-final-fixes,raw,RRab,T2CEPH,101,4.521038495971352
-final-fixes,raw,RRc,CEPH_1O,3,0.40053404539385845
-final-fixes,raw,RRc,CEPH_F,0,0.0
-final-fixes,raw,RRc,CEPH_Other,27,3.6048064085447264
-final-fixes,raw,RRc,DSCT,10,1.335113484646195
-final-fixes,raw,RRc,EB_EC,51,6.809078771695594
-final-fixes,raw,RRc,EB_ED,19,2.5367156208277706
-final-fixes,raw,RRc,EB_ESD,11,1.4686248331108145
-final-fixes,raw,RRc,LPV_Mira_AGB_C,0,0.0
-final-fixes,raw,RRc,LPV_SRV_AGB_C,0,0.0
-final-fixes,raw,RRc,LPV_SRV_AGB_O,0,0.0
-final-fixes,raw,RRc,NonVar,13,1.7356475300400533
-final-fixes,raw,RRc,RRL_ab,21,2.803738317757009
-final-fixes,raw,RRc,RRL_c,519,69.29238985313752
-final-fixes,raw,RRc,RRL_d,53,7.076101468624833
-final-fixes,raw,RRc,RRL_e,20,2.67022696929239
-final-fixes,raw,RRc,T2CEPH,2,0.26702269692923897
-final-fixes,raw,EA,CEPH_1O,1,0.3436426116838488
-final-fixes,raw,EA,CEPH_F,0,0.0
-final-fixes,raw,EA,CEPH_Other,0,0.0
-final-fixes,raw,EA,DSCT,0,0.0
-final-fixes,raw,EA,EB_EC,0,0.0
-final-fixes,raw,EA,EB_ED,286,98.28178694158076
-final-fixes,raw,EA,EB_ESD,4,1.3745704467353952
-final-fixes,raw,EA,LPV_Mira_AGB_C,0,0.0
-final-fixes,raw,EA,LPV_SRV_AGB_C,0,0.0
-final-fixes,raw,EA,LPV_SRV_AGB_O,0,0.0
-final-fixes,raw,EA,NonVar,0,0.0
-final-fixes,raw,EA,RRL_ab,0,0.0
-final-fixes,raw,EA,RRL_c,0,0.0
-final-fixes,raw,EA,RRL_d,0,0.0
-final-fixes,raw,EA,RRL_e,0,0.0
-final-fixes,raw,EA,T2CEPH,0,0.0
-final-fixes,raw,EW,CEPH_1O,0,0.0
-final-fixes,raw,EW,CEPH_F,0,0.0
-final-fixes,raw,EW,CEPH_Other,1,0.053763440860215055
-final-fixes,raw,EW,DSCT,143,7.688172043010753
-final-fixes,raw,EW,EB_EC,939,50.483870967741936
-final-fixes,raw,EW,EB_ED,347,18.655913978494624
-final-fixes,raw,EW,EB_ESD,354,19.032258064516128
-final-fixes,raw,EW,LPV_Mira_AGB_C,0,0.0
-final-fixes,raw,EW,LPV_SRV_AGB_C,1,0.053763440860215055
-final-fixes,raw,EW,LPV_SRV_AGB_O,0,0.0
-final-fixes,raw,EW,NonVar,43,2.3118279569892475
-final-fixes,raw,EW,RRL_ab,13,0.6989247311827957
-final-fixes,raw,EW,RRL_c,13,0.6989247311827957
-final-fixes,raw,EW,RRL_d,0,0.0
-final-fixes,raw,EW,RRL_e,5,0.26881720430107525
-final-fixes,raw,EW,T2CEPH,1,0.053763440860215055
-final-fixes,raw,DSCT,CEPH_1O,0,0.0
-final-fixes,raw,DSCT,CEPH_F,0,0.0
-final-fixes,raw,DSCT,CEPH_Other,0,0.0
-final-fixes,raw,DSCT,DSCT,62,88.57142857142857
-final-fixes,raw,DSCT,EB_EC,0,0.0
-final-fixes,raw,DSCT,EB_ED,2,2.857142857142857
-final-fixes,raw,DSCT,EB_ESD,0,0.0
-final-fixes,raw,DSCT,LPV_Mira_AGB_C,0,0.0
-final-fixes,raw,DSCT,LPV_SRV_AGB_C,0,0.0
-final-fixes,raw,DSCT,LPV_SRV_AGB_O,0,0.0
-final-fixes,raw,DSCT,NonVar,6,8.571428571428571
-final-fixes,raw,DSCT,RRL_ab,0,0.0
-final-fixes,raw,DSCT,RRL_c,0,0.0
-final-fixes,raw,DSCT,RRL_d,0,0.0
-final-fixes,raw,DSCT,RRL_e,0,0.0
-final-fixes,raw,DSCT,T2CEPH,0,0.0
-grouped_CV,primary,RRab,CEPH_1O,2,0.08952551477170993
-grouped_CV,primary,RRab,CEPH_F,21,0.9400179051029544
-grouped_CV,primary,RRab,CEPH_Other,34,1.521933751119069
-grouped_CV,primary,RRab,DSCT,4,0.17905102954341987
-grouped_CV,primary,RRab,EB,51,2.2829006266786034
-grouped_CV,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-grouped_CV,primary,RRab,LPV_SRV_AGB_C,0,0.0
-grouped_CV,primary,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-grouped_CV,primary,RRab,NonVar,23,1.0295434198746642
-grouped_CV,primary,RRab,RRL_d,16,0.7162041181736795
-grouped_CV,primary,RRab,RRL_e,4,0.17905102954341987
-grouped_CV,primary,RRab,RRab,1957,87.60071620411817
-grouped_CV,primary,RRab,RRc,32,1.432408236347359
-grouped_CV,primary,RRab,T2CEPH,88,3.9391226499552374
-grouped_CV,primary,RRc,CEPH_1O,3,0.40053404539385845
-grouped_CV,primary,RRc,CEPH_F,0,0.0
-grouped_CV,primary,RRc,CEPH_Other,27,3.6048064085447264
-grouped_CV,primary,RRc,DSCT,10,1.335113484646195
-grouped_CV,primary,RRc,EB,86,11.481975967957275
-grouped_CV,primary,RRc,LPV_Mira_AGB_C,0,0.0
-grouped_CV,primary,RRc,LPV_SRV_AGB_C,0,0.0
-grouped_CV,primary,RRc,LPV_SRV_AGB_O,0,0.0
-grouped_CV,primary,RRc,NonVar,14,1.8691588785046729
-grouped_CV,primary,RRc,RRL_d,53,7.076101468624833
-grouped_CV,primary,RRc,RRL_e,20,2.67022696929239
-grouped_CV,primary,RRc,RRab,48,6.408544726301735
-grouped_CV,primary,RRc,RRc,485,64.75300400534046
-grouped_CV,primary,RRc,T2CEPH,3,0.40053404539385845
-grouped_CV,primary,EB,CEPH_1O,1,0.046490004649000466
-grouped_CV,primary,EB,CEPH_F,0,0.0
-grouped_CV,primary,EB,CEPH_Other,1,0.046490004649000466
-grouped_CV,primary,EB,DSCT,139,6.462110646211064
-grouped_CV,primary,EB,EB,1944,90.3765690376569
-grouped_CV,primary,EB,LPV_Mira_AGB_C,0,0.0
-grouped_CV,primary,EB,LPV_SRV_AGB_C,2,0.09298000929800093
-grouped_CV,primary,EB,LPV_SRV_AGB_O,1,0.046490004649000466
-grouped_CV,primary,EB,NonVar,28,1.301720130172013
-grouped_CV,primary,EB,RRL_d,0,0.0
-grouped_CV,primary,EB,RRL_e,6,0.2789400278940028
-grouped_CV,primary,EB,RRab,15,0.697350069735007
-grouped_CV,primary,EB,RRc,13,0.604370060437006
-grouped_CV,primary,EB,T2CEPH,1,0.046490004649000466
-grouped_CV,primary,DSCT,CEPH_1O,0,0.0
-grouped_CV,primary,DSCT,CEPH_F,0,0.0
-grouped_CV,primary,DSCT,CEPH_Other,0,0.0
-grouped_CV,primary,DSCT,DSCT,62,88.57142857142857
-grouped_CV,primary,DSCT,EB,2,2.857142857142857
-grouped_CV,primary,DSCT,LPV_Mira_AGB_C,0,0.0
-grouped_CV,primary,DSCT,LPV_SRV_AGB_C,0,0.0
-grouped_CV,primary,DSCT,LPV_SRV_AGB_O,0,0.0
-grouped_CV,primary,DSCT,NonVar,6,8.571428571428571
-grouped_CV,primary,DSCT,RRL_d,0,0.0
-grouped_CV,primary,DSCT,RRL_e,0,0.0
-grouped_CV,primary,DSCT,RRab,0,0.0
-grouped_CV,primary,DSCT,RRc,0,0.0
-grouped_CV,primary,DSCT,T2CEPH,0,0.0
-grouped_CV,super,RRL,CEPH_1O,5,0.16761649346295676
-grouped_CV,super,RRL,CEPH_F,21,0.7039892725444183
-grouped_CV,super,RRL,CEPH_Other,61,2.044921220248072
-grouped_CV,super,RRL,DSCT,14,0.46932618169627893
-grouped_CV,super,RRL,EB,137,4.592691920885015
-grouped_CV,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
-grouped_CV,super,RRL,LPV_SRV_AGB_C,0,0.0
-grouped_CV,super,RRL,LPV_SRV_AGB_O,1,0.03352329869259135
-grouped_CV,super,RRL,NonVar,37,1.24036205162588
-grouped_CV,super,RRL,RRL,2615,87.66342608112639
-grouped_CV,super,RRL,T2CEPH,91,3.050620181025813
-grouped_CV,super,EB,CEPH_1O,1,0.046490004649000466
-grouped_CV,super,EB,CEPH_F,0,0.0
-grouped_CV,super,EB,CEPH_Other,1,0.046490004649000466
-grouped_CV,super,EB,DSCT,139,6.462110646211064
-grouped_CV,super,EB,EB,1944,90.3765690376569
-grouped_CV,super,EB,LPV_Mira_AGB_C,0,0.0
-grouped_CV,super,EB,LPV_SRV_AGB_C,2,0.09298000929800093
-grouped_CV,super,EB,LPV_SRV_AGB_O,1,0.046490004649000466
-grouped_CV,super,EB,NonVar,28,1.301720130172013
-grouped_CV,super,EB,RRL,34,1.5806601580660158
-grouped_CV,super,EB,T2CEPH,1,0.046490004649000466
-grouped_CV,super,DSCT,CEPH_1O,0,0.0
-grouped_CV,super,DSCT,CEPH_F,0,0.0
-grouped_CV,super,DSCT,CEPH_Other,0,0.0
-grouped_CV,super,DSCT,DSCT,62,88.57142857142857
-grouped_CV,super,DSCT,EB,2,2.857142857142857
-grouped_CV,super,DSCT,LPV_Mira_AGB_C,0,0.0
-grouped_CV,super,DSCT,LPV_SRV_AGB_C,0,0.0
-grouped_CV,super,DSCT,LPV_SRV_AGB_O,0,0.0
-grouped_CV,super,DSCT,NonVar,6,8.571428571428571
-grouped_CV,super,DSCT,RRL,0,0.0
-grouped_CV,super,DSCT,T2CEPH,0,0.0
-grouped_CV,proxy5,RRab,CEPH_1O,2,0.08952551477170993
-grouped_CV,proxy5,RRab,CEPH_F,21,0.9400179051029544
-grouped_CV,proxy5,RRab,CEPH_Other,34,1.521933751119069
-grouped_CV,proxy5,RRab,DSCT,4,0.17905102954341987
-grouped_CV,proxy5,RRab,EA,44,1.9695613249776187
-grouped_CV,proxy5,RRab,EW,7,0.3133393017009848
-grouped_CV,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-grouped_CV,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
-grouped_CV,proxy5,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-grouped_CV,proxy5,RRab,NonVar,23,1.0295434198746642
-grouped_CV,proxy5,RRab,RRL_d,16,0.7162041181736795
-grouped_CV,proxy5,RRab,RRL_e,4,0.17905102954341987
-grouped_CV,proxy5,RRab,RRab,1957,87.60071620411817
-grouped_CV,proxy5,RRab,RRc,32,1.432408236347359
-grouped_CV,proxy5,RRab,T2CEPH,88,3.9391226499552374
-grouped_CV,proxy5,RRc,CEPH_1O,3,0.40053404539385845
-grouped_CV,proxy5,RRc,CEPH_F,0,0.0
-grouped_CV,proxy5,RRc,CEPH_Other,27,3.6048064085447264
-grouped_CV,proxy5,RRc,DSCT,10,1.335113484646195
-grouped_CV,proxy5,RRc,EA,51,6.809078771695594
-grouped_CV,proxy5,RRc,EW,35,4.672897196261682
-grouped_CV,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
-grouped_CV,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
-grouped_CV,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
-grouped_CV,proxy5,RRc,NonVar,14,1.8691588785046729
-grouped_CV,proxy5,RRc,RRL_d,53,7.076101468624833
-grouped_CV,proxy5,RRc,RRL_e,20,2.67022696929239
-grouped_CV,proxy5,RRc,RRab,48,6.408544726301735
-grouped_CV,proxy5,RRc,RRc,485,64.75300400534046
-grouped_CV,proxy5,RRc,T2CEPH,3,0.40053404539385845
-grouped_CV,proxy5,EA,CEPH_1O,1,0.3436426116838488
-grouped_CV,proxy5,EA,CEPH_F,0,0.0
-grouped_CV,proxy5,EA,CEPH_Other,0,0.0
-grouped_CV,proxy5,EA,DSCT,0,0.0
-grouped_CV,proxy5,EA,EA,290,99.65635738831615
-grouped_CV,proxy5,EA,EW,0,0.0
-grouped_CV,proxy5,EA,LPV_Mira_AGB_C,0,0.0
-grouped_CV,proxy5,EA,LPV_SRV_AGB_C,0,0.0
-grouped_CV,proxy5,EA,LPV_SRV_AGB_O,0,0.0
-grouped_CV,proxy5,EA,NonVar,0,0.0
-grouped_CV,proxy5,EA,RRL_d,0,0.0
-grouped_CV,proxy5,EA,RRL_e,0,0.0
-grouped_CV,proxy5,EA,RRab,0,0.0
-grouped_CV,proxy5,EA,RRc,0,0.0
-grouped_CV,proxy5,EA,T2CEPH,0,0.0
-grouped_CV,proxy5,EW,CEPH_1O,0,0.0
-grouped_CV,proxy5,EW,CEPH_F,0,0.0
-grouped_CV,proxy5,EW,CEPH_Other,1,0.053763440860215055
-grouped_CV,proxy5,EW,DSCT,139,7.473118279569892
-grouped_CV,proxy5,EW,EA,1028,55.26881720430107
-grouped_CV,proxy5,EW,EW,626,33.655913978494624
-grouped_CV,proxy5,EW,LPV_Mira_AGB_C,0,0.0
-grouped_CV,proxy5,EW,LPV_SRV_AGB_C,2,0.10752688172043011
-grouped_CV,proxy5,EW,LPV_SRV_AGB_O,1,0.053763440860215055
-grouped_CV,proxy5,EW,NonVar,28,1.5053763440860215
-grouped_CV,proxy5,EW,RRL_d,0,0.0
-grouped_CV,proxy5,EW,RRL_e,6,0.3225806451612903
-grouped_CV,proxy5,EW,RRab,15,0.8064516129032258
-grouped_CV,proxy5,EW,RRc,13,0.6989247311827957
-grouped_CV,proxy5,EW,T2CEPH,1,0.053763440860215055
-grouped_CV,proxy5,DSCT,CEPH_1O,0,0.0
-grouped_CV,proxy5,DSCT,CEPH_F,0,0.0
-grouped_CV,proxy5,DSCT,CEPH_Other,0,0.0
-grouped_CV,proxy5,DSCT,DSCT,62,88.57142857142857
-grouped_CV,proxy5,DSCT,EA,2,2.857142857142857
-grouped_CV,proxy5,DSCT,EW,0,0.0
-grouped_CV,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
-grouped_CV,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
-grouped_CV,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
-grouped_CV,proxy5,DSCT,NonVar,6,8.571428571428571
-grouped_CV,proxy5,DSCT,RRL_d,0,0.0
-grouped_CV,proxy5,DSCT,RRL_e,0,0.0
-grouped_CV,proxy5,DSCT,RRab,0,0.0
-grouped_CV,proxy5,DSCT,RRc,0,0.0
-grouped_CV,proxy5,DSCT,T2CEPH,0,0.0
-grouped_CV,raw,RRab,CEPH_1O,2,0.08952551477170993
-grouped_CV,raw,RRab,CEPH_F,21,0.9400179051029544
-grouped_CV,raw,RRab,CEPH_Other,34,1.521933751119069
-grouped_CV,raw,RRab,DSCT,4,0.17905102954341987
-grouped_CV,raw,RRab,EB_EC,7,0.3133393017009848
-grouped_CV,raw,RRab,EB_ED,21,0.9400179051029544
-grouped_CV,raw,RRab,EB_ESD,23,1.0295434198746642
-grouped_CV,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-grouped_CV,raw,RRab,LPV_SRV_AGB_C,0,0.0
-grouped_CV,raw,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-grouped_CV,raw,RRab,NonVar,23,1.0295434198746642
-grouped_CV,raw,RRab,RRL_ab,1957,87.60071620411817
-grouped_CV,raw,RRab,RRL_c,32,1.432408236347359
-grouped_CV,raw,RRab,RRL_d,16,0.7162041181736795
-grouped_CV,raw,RRab,RRL_e,4,0.17905102954341987
-grouped_CV,raw,RRab,T2CEPH,88,3.9391226499552374
-grouped_CV,raw,RRc,CEPH_1O,3,0.40053404539385845
-grouped_CV,raw,RRc,CEPH_F,0,0.0
-grouped_CV,raw,RRc,CEPH_Other,27,3.6048064085447264
-grouped_CV,raw,RRc,DSCT,10,1.335113484646195
-grouped_CV,raw,RRc,EB_EC,35,4.672897196261682
-grouped_CV,raw,RRc,EB_ED,31,4.138851802403204
-grouped_CV,raw,RRc,EB_ESD,20,2.67022696929239
-grouped_CV,raw,RRc,LPV_Mira_AGB_C,0,0.0
-grouped_CV,raw,RRc,LPV_SRV_AGB_C,0,0.0
-grouped_CV,raw,RRc,LPV_SRV_AGB_O,0,0.0
-grouped_CV,raw,RRc,NonVar,14,1.8691588785046729
-grouped_CV,raw,RRc,RRL_ab,48,6.408544726301735
-grouped_CV,raw,RRc,RRL_c,485,64.75300400534046
-grouped_CV,raw,RRc,RRL_d,53,7.076101468624833
-grouped_CV,raw,RRc,RRL_e,20,2.67022696929239
-grouped_CV,raw,RRc,T2CEPH,3,0.40053404539385845
-grouped_CV,raw,EA,CEPH_1O,1,0.3436426116838488
-grouped_CV,raw,EA,CEPH_F,0,0.0
-grouped_CV,raw,EA,CEPH_Other,0,0.0
-grouped_CV,raw,EA,DSCT,0,0.0
-grouped_CV,raw,EA,EB_EC,0,0.0
-grouped_CV,raw,EA,EB_ED,287,98.62542955326461
-grouped_CV,raw,EA,EB_ESD,3,1.0309278350515463
-grouped_CV,raw,EA,LPV_Mira_AGB_C,0,0.0
-grouped_CV,raw,EA,LPV_SRV_AGB_C,0,0.0
-grouped_CV,raw,EA,LPV_SRV_AGB_O,0,0.0
-grouped_CV,raw,EA,NonVar,0,0.0
-grouped_CV,raw,EA,RRL_ab,0,0.0
-grouped_CV,raw,EA,RRL_c,0,0.0
-grouped_CV,raw,EA,RRL_d,0,0.0
-grouped_CV,raw,EA,RRL_e,0,0.0
-grouped_CV,raw,EA,T2CEPH,0,0.0
-grouped_CV,raw,EW,CEPH_1O,0,0.0
-grouped_CV,raw,EW,CEPH_F,0,0.0
-grouped_CV,raw,EW,CEPH_Other,1,0.053763440860215055
-grouped_CV,raw,EW,DSCT,139,7.473118279569892
-grouped_CV,raw,EW,EB_EC,626,33.655913978494624
-grouped_CV,raw,EW,EB_ED,511,27.473118279569892
-grouped_CV,raw,EW,EB_ESD,517,27.795698924731184
-grouped_CV,raw,EW,LPV_Mira_AGB_C,0,0.0
-grouped_CV,raw,EW,LPV_SRV_AGB_C,2,0.10752688172043011
-grouped_CV,raw,EW,LPV_SRV_AGB_O,1,0.053763440860215055
-grouped_CV,raw,EW,NonVar,28,1.5053763440860215
-grouped_CV,raw,EW,RRL_ab,15,0.8064516129032258
-grouped_CV,raw,EW,RRL_c,13,0.6989247311827957
-grouped_CV,raw,EW,RRL_d,0,0.0
-grouped_CV,raw,EW,RRL_e,6,0.3225806451612903
-grouped_CV,raw,EW,T2CEPH,1,0.053763440860215055
-grouped_CV,raw,DSCT,CEPH_1O,0,0.0
-grouped_CV,raw,DSCT,CEPH_F,0,0.0
-grouped_CV,raw,DSCT,CEPH_Other,0,0.0
-grouped_CV,raw,DSCT,DSCT,62,88.57142857142857
-grouped_CV,raw,DSCT,EB_EC,0,0.0
-grouped_CV,raw,DSCT,EB_ED,2,2.857142857142857
-grouped_CV,raw,DSCT,EB_ESD,0,0.0
-grouped_CV,raw,DSCT,LPV_Mira_AGB_C,0,0.0
-grouped_CV,raw,DSCT,LPV_SRV_AGB_C,0,0.0
-grouped_CV,raw,DSCT,LPV_SRV_AGB_O,0,0.0
-grouped_CV,raw,DSCT,NonVar,6,8.571428571428571
-grouped_CV,raw,DSCT,RRL_ab,0,0.0
-grouped_CV,raw,DSCT,RRL_c,0,0.0
-grouped_CV,raw,DSCT,RRL_d,0,0.0
-grouped_CV,raw,DSCT,RRL_e,0,0.0
-grouped_CV,raw,DSCT,T2CEPH,0,0.0
-weighted_CV,primary,RRab,CEPH_1O,2,0.08952551477170993
-weighted_CV,primary,RRab,CEPH_F,21,0.9400179051029544
-weighted_CV,primary,RRab,CEPH_Other,34,1.521933751119069
-weighted_CV,primary,RRab,DSCT,4,0.17905102954341987
-weighted_CV,primary,RRab,EB,47,2.1038495971351834
-weighted_CV,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-weighted_CV,primary,RRab,LPV_SRV_AGB_C,0,0.0
-weighted_CV,primary,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-weighted_CV,primary,RRab,NonVar,26,1.1638316920322291
-weighted_CV,primary,RRab,RRL_d,16,0.7162041181736795
-weighted_CV,primary,RRab,RRL_e,4,0.17905102954341987
-weighted_CV,primary,RRab,RRab,1961,87.77976723366159
-weighted_CV,primary,RRab,RRc,32,1.432408236347359
-weighted_CV,primary,RRab,T2CEPH,85,3.8048343777976723
-weighted_CV,primary,RRc,CEPH_1O,3,0.40053404539385845
-weighted_CV,primary,RRc,CEPH_F,0,0.0
-weighted_CV,primary,RRc,CEPH_Other,27,3.6048064085447264
-weighted_CV,primary,RRc,DSCT,10,1.335113484646195
-weighted_CV,primary,RRc,EB,75,10.013351134846461
-weighted_CV,primary,RRc,LPV_Mira_AGB_C,0,0.0
-weighted_CV,primary,RRc,LPV_SRV_AGB_C,0,0.0
-weighted_CV,primary,RRc,LPV_SRV_AGB_O,0,0.0
-weighted_CV,primary,RRc,NonVar,17,2.2696929238985315
-weighted_CV,primary,RRc,RRL_d,54,7.209612817089453
-weighted_CV,primary,RRc,RRL_e,20,2.67022696929239
-weighted_CV,primary,RRc,RRab,20,2.67022696929239
-weighted_CV,primary,RRc,RRc,521,69.55941255006675
-weighted_CV,primary,RRc,T2CEPH,2,0.26702269692923897
-weighted_CV,primary,EB,CEPH_1O,1,0.046490004649000466
-weighted_CV,primary,EB,CEPH_F,0,0.0
-weighted_CV,primary,EB,CEPH_Other,1,0.046490004649000466
-weighted_CV,primary,EB,DSCT,27,1.2552301255230125
-weighted_CV,primary,EB,EB,1951,90.7019990701999
-weighted_CV,primary,EB,LPV_Mira_AGB_C,0,0.0
-weighted_CV,primary,EB,LPV_SRV_AGB_C,2,0.09298000929800093
-weighted_CV,primary,EB,LPV_SRV_AGB_O,0,0.0
-weighted_CV,primary,EB,NonVar,25,1.1622501162250116
-weighted_CV,primary,EB,RRL_d,0,0.0
-weighted_CV,primary,EB,RRL_e,31,1.4411901441190145
-weighted_CV,primary,EB,RRab,93,4.323570432357044
-weighted_CV,primary,EB,RRc,19,0.8833100883310089
-weighted_CV,primary,EB,T2CEPH,1,0.046490004649000466
-weighted_CV,primary,DSCT,CEPH_1O,0,0.0
-weighted_CV,primary,DSCT,CEPH_F,0,0.0
-weighted_CV,primary,DSCT,CEPH_Other,0,0.0
-weighted_CV,primary,DSCT,DSCT,62,88.57142857142857
-weighted_CV,primary,DSCT,EB,2,2.857142857142857
-weighted_CV,primary,DSCT,LPV_Mira_AGB_C,0,0.0
-weighted_CV,primary,DSCT,LPV_SRV_AGB_C,0,0.0
-weighted_CV,primary,DSCT,LPV_SRV_AGB_O,0,0.0
-weighted_CV,primary,DSCT,NonVar,6,8.571428571428571
-weighted_CV,primary,DSCT,RRL_d,0,0.0
-weighted_CV,primary,DSCT,RRL_e,0,0.0
-weighted_CV,primary,DSCT,RRab,0,0.0
-weighted_CV,primary,DSCT,RRc,0,0.0
-weighted_CV,primary,DSCT,T2CEPH,0,0.0
-weighted_CV,super,RRL,CEPH_1O,5,0.16761649346295676
-weighted_CV,super,RRL,CEPH_F,21,0.7039892725444183
-weighted_CV,super,RRL,CEPH_Other,61,2.044921220248072
-weighted_CV,super,RRL,DSCT,14,0.46932618169627893
-weighted_CV,super,RRL,EB,122,4.089842440496144
-weighted_CV,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
-weighted_CV,super,RRL,LPV_SRV_AGB_C,0,0.0
-weighted_CV,super,RRL,LPV_SRV_AGB_O,1,0.03352329869259135
-weighted_CV,super,RRL,NonVar,43,1.441501843781428
-weighted_CV,super,RRL,RRL,2628,88.09922896413008
-weighted_CV,super,RRL,T2CEPH,87,2.9165269862554477
-weighted_CV,super,EB,CEPH_1O,1,0.046490004649000466
-weighted_CV,super,EB,CEPH_F,0,0.0
-weighted_CV,super,EB,CEPH_Other,1,0.046490004649000466
-weighted_CV,super,EB,DSCT,27,1.2552301255230125
-weighted_CV,super,EB,EB,1951,90.7019990701999
-weighted_CV,super,EB,LPV_Mira_AGB_C,0,0.0
-weighted_CV,super,EB,LPV_SRV_AGB_C,2,0.09298000929800093
-weighted_CV,super,EB,LPV_SRV_AGB_O,0,0.0
-weighted_CV,super,EB,NonVar,25,1.1622501162250116
-weighted_CV,super,EB,RRL,143,6.648070664807067
-weighted_CV,super,EB,T2CEPH,1,0.046490004649000466
-weighted_CV,super,DSCT,CEPH_1O,0,0.0
-weighted_CV,super,DSCT,CEPH_F,0,0.0
-weighted_CV,super,DSCT,CEPH_Other,0,0.0
-weighted_CV,super,DSCT,DSCT,62,88.57142857142857
-weighted_CV,super,DSCT,EB,2,2.857142857142857
-weighted_CV,super,DSCT,LPV_Mira_AGB_C,0,0.0
-weighted_CV,super,DSCT,LPV_SRV_AGB_C,0,0.0
-weighted_CV,super,DSCT,LPV_SRV_AGB_O,0,0.0
-weighted_CV,super,DSCT,NonVar,6,8.571428571428571
-weighted_CV,super,DSCT,RRL,0,0.0
-weighted_CV,super,DSCT,T2CEPH,0,0.0
-weighted_CV,proxy5,RRab,CEPH_1O,2,0.08952551477170993
-weighted_CV,proxy5,RRab,CEPH_F,21,0.9400179051029544
-weighted_CV,proxy5,RRab,CEPH_Other,34,1.521933751119069
-weighted_CV,proxy5,RRab,DSCT,4,0.17905102954341987
-weighted_CV,proxy5,RRab,EA,39,1.7457475380483438
-weighted_CV,proxy5,RRab,EW,8,0.35810205908683973
-weighted_CV,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-weighted_CV,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
-weighted_CV,proxy5,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-weighted_CV,proxy5,RRab,NonVar,26,1.1638316920322291
-weighted_CV,proxy5,RRab,RRL_d,16,0.7162041181736795
-weighted_CV,proxy5,RRab,RRL_e,4,0.17905102954341987
-weighted_CV,proxy5,RRab,RRab,1961,87.77976723366159
-weighted_CV,proxy5,RRab,RRc,32,1.432408236347359
-weighted_CV,proxy5,RRab,T2CEPH,85,3.8048343777976723
-weighted_CV,proxy5,RRc,CEPH_1O,3,0.40053404539385845
-weighted_CV,proxy5,RRc,CEPH_F,0,0.0
-weighted_CV,proxy5,RRc,CEPH_Other,27,3.6048064085447264
-weighted_CV,proxy5,RRc,DSCT,10,1.335113484646195
-weighted_CV,proxy5,RRc,EA,24,3.2042723631508676
-weighted_CV,proxy5,RRc,EW,51,6.809078771695594
-weighted_CV,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
-weighted_CV,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
-weighted_CV,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
-weighted_CV,proxy5,RRc,NonVar,17,2.2696929238985315
-weighted_CV,proxy5,RRc,RRL_d,54,7.209612817089453
-weighted_CV,proxy5,RRc,RRL_e,20,2.67022696929239
-weighted_CV,proxy5,RRc,RRab,20,2.67022696929239
-weighted_CV,proxy5,RRc,RRc,521,69.55941255006675
-weighted_CV,proxy5,RRc,T2CEPH,2,0.26702269692923897
-weighted_CV,proxy5,EA,CEPH_1O,1,0.3436426116838488
-weighted_CV,proxy5,EA,CEPH_F,0,0.0
-weighted_CV,proxy5,EA,CEPH_Other,0,0.0
-weighted_CV,proxy5,EA,DSCT,0,0.0
-weighted_CV,proxy5,EA,EA,289,99.3127147766323
-weighted_CV,proxy5,EA,EW,0,0.0
-weighted_CV,proxy5,EA,LPV_Mira_AGB_C,0,0.0
-weighted_CV,proxy5,EA,LPV_SRV_AGB_C,0,0.0
-weighted_CV,proxy5,EA,LPV_SRV_AGB_O,0,0.0
-weighted_CV,proxy5,EA,NonVar,1,0.3436426116838488
-weighted_CV,proxy5,EA,RRL_d,0,0.0
-weighted_CV,proxy5,EA,RRL_e,0,0.0
-weighted_CV,proxy5,EA,RRab,0,0.0
-weighted_CV,proxy5,EA,RRc,0,0.0
-weighted_CV,proxy5,EA,T2CEPH,0,0.0
-weighted_CV,proxy5,EW,CEPH_1O,0,0.0
-weighted_CV,proxy5,EW,CEPH_F,0,0.0
-weighted_CV,proxy5,EW,CEPH_Other,1,0.053763440860215055
-weighted_CV,proxy5,EW,DSCT,27,1.4516129032258065
-weighted_CV,proxy5,EW,EA,1634,87.84946236559139
-weighted_CV,proxy5,EW,EW,28,1.5053763440860215
-weighted_CV,proxy5,EW,LPV_Mira_AGB_C,0,0.0
-weighted_CV,proxy5,EW,LPV_SRV_AGB_C,2,0.10752688172043011
-weighted_CV,proxy5,EW,LPV_SRV_AGB_O,0,0.0
-weighted_CV,proxy5,EW,NonVar,24,1.2903225806451613
-weighted_CV,proxy5,EW,RRL_d,0,0.0
-weighted_CV,proxy5,EW,RRL_e,31,1.6666666666666667
-weighted_CV,proxy5,EW,RRab,93,5.0
-weighted_CV,proxy5,EW,RRc,19,1.021505376344086
-weighted_CV,proxy5,EW,T2CEPH,1,0.053763440860215055
-weighted_CV,proxy5,DSCT,CEPH_1O,0,0.0
-weighted_CV,proxy5,DSCT,CEPH_F,0,0.0
-weighted_CV,proxy5,DSCT,CEPH_Other,0,0.0
-weighted_CV,proxy5,DSCT,DSCT,62,88.57142857142857
-weighted_CV,proxy5,DSCT,EA,2,2.857142857142857
-weighted_CV,proxy5,DSCT,EW,0,0.0
-weighted_CV,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
-weighted_CV,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
-weighted_CV,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
-weighted_CV,proxy5,DSCT,NonVar,6,8.571428571428571
-weighted_CV,proxy5,DSCT,RRL_d,0,0.0
-weighted_CV,proxy5,DSCT,RRL_e,0,0.0
-weighted_CV,proxy5,DSCT,RRab,0,0.0
-weighted_CV,proxy5,DSCT,RRc,0,0.0
-weighted_CV,proxy5,DSCT,T2CEPH,0,0.0
-weighted_CV,raw,RRab,CEPH_1O,2,0.08952551477170993
-weighted_CV,raw,RRab,CEPH_F,21,0.9400179051029544
-weighted_CV,raw,RRab,CEPH_Other,34,1.521933751119069
-weighted_CV,raw,RRab,DSCT,4,0.17905102954341987
-weighted_CV,raw,RRab,EB_EC,8,0.35810205908683973
-weighted_CV,raw,RRab,EB_ED,15,0.6714413607878246
-weighted_CV,raw,RRab,EB_ESD,24,1.0743061772605194
-weighted_CV,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-weighted_CV,raw,RRab,LPV_SRV_AGB_C,0,0.0
-weighted_CV,raw,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
-weighted_CV,raw,RRab,NonVar,26,1.1638316920322291
-weighted_CV,raw,RRab,RRL_ab,1961,87.77976723366159
-weighted_CV,raw,RRab,RRL_c,32,1.432408236347359
-weighted_CV,raw,RRab,RRL_d,16,0.7162041181736795
-weighted_CV,raw,RRab,RRL_e,4,0.17905102954341987
-weighted_CV,raw,RRab,T2CEPH,85,3.8048343777976723
-weighted_CV,raw,RRc,CEPH_1O,3,0.40053404539385845
-weighted_CV,raw,RRc,CEPH_F,0,0.0
-weighted_CV,raw,RRc,CEPH_Other,27,3.6048064085447264
-weighted_CV,raw,RRc,DSCT,10,1.335113484646195
-weighted_CV,raw,RRc,EB_EC,51,6.809078771695594
-weighted_CV,raw,RRc,EB_ED,13,1.7356475300400533
-weighted_CV,raw,RRc,EB_ESD,11,1.4686248331108145
-weighted_CV,raw,RRc,LPV_Mira_AGB_C,0,0.0
-weighted_CV,raw,RRc,LPV_SRV_AGB_C,0,0.0
-weighted_CV,raw,RRc,LPV_SRV_AGB_O,0,0.0
-weighted_CV,raw,RRc,NonVar,17,2.2696929238985315
-weighted_CV,raw,RRc,RRL_ab,20,2.67022696929239
-weighted_CV,raw,RRc,RRL_c,521,69.55941255006675
-weighted_CV,raw,RRc,RRL_d,54,7.209612817089453
-weighted_CV,raw,RRc,RRL_e,20,2.67022696929239
-weighted_CV,raw,RRc,T2CEPH,2,0.26702269692923897
-weighted_CV,raw,EA,CEPH_1O,1,0.3436426116838488
-weighted_CV,raw,EA,CEPH_F,0,0.0
-weighted_CV,raw,EA,CEPH_Other,0,0.0
-weighted_CV,raw,EA,DSCT,0,0.0
-weighted_CV,raw,EA,EB_EC,0,0.0
-weighted_CV,raw,EA,EB_ED,286,98.28178694158076
-weighted_CV,raw,EA,EB_ESD,3,1.0309278350515463
-weighted_CV,raw,EA,LPV_Mira_AGB_C,0,0.0
-weighted_CV,raw,EA,LPV_SRV_AGB_C,0,0.0
-weighted_CV,raw,EA,LPV_SRV_AGB_O,0,0.0
-weighted_CV,raw,EA,NonVar,1,0.3436426116838488
-weighted_CV,raw,EA,RRL_ab,0,0.0
-weighted_CV,raw,EA,RRL_c,0,0.0
-weighted_CV,raw,EA,RRL_d,0,0.0
-weighted_CV,raw,EA,RRL_e,0,0.0
-weighted_CV,raw,EA,T2CEPH,0,0.0
-weighted_CV,raw,EW,CEPH_1O,0,0.0
-weighted_CV,raw,EW,CEPH_F,0,0.0
-weighted_CV,raw,EW,CEPH_Other,1,0.053763440860215055
-weighted_CV,raw,EW,DSCT,27,1.4516129032258065
-weighted_CV,raw,EW,EB_EC,28,1.5053763440860215
-weighted_CV,raw,EW,EB_ED,699,37.58064516129032
-weighted_CV,raw,EW,EB_ESD,935,50.26881720430107
-weighted_CV,raw,EW,LPV_Mira_AGB_C,0,0.0
-weighted_CV,raw,EW,LPV_SRV_AGB_C,2,0.10752688172043011
-weighted_CV,raw,EW,LPV_SRV_AGB_O,0,0.0
-weighted_CV,raw,EW,NonVar,24,1.2903225806451613
-weighted_CV,raw,EW,RRL_ab,93,5.0
-weighted_CV,raw,EW,RRL_c,19,1.021505376344086
-weighted_CV,raw,EW,RRL_d,0,0.0
-weighted_CV,raw,EW,RRL_e,31,1.6666666666666667
-weighted_CV,raw,EW,T2CEPH,1,0.053763440860215055
-weighted_CV,raw,DSCT,CEPH_1O,0,0.0
-weighted_CV,raw,DSCT,CEPH_F,0,0.0
-weighted_CV,raw,DSCT,CEPH_Other,0,0.0
-weighted_CV,raw,DSCT,DSCT,62,88.57142857142857
-weighted_CV,raw,DSCT,EB_EC,0,0.0
-weighted_CV,raw,DSCT,EB_ED,2,2.857142857142857
-weighted_CV,raw,DSCT,EB_ESD,0,0.0
-weighted_CV,raw,DSCT,LPV_Mira_AGB_C,0,0.0
-weighted_CV,raw,DSCT,LPV_SRV_AGB_C,0,0.0
-weighted_CV,raw,DSCT,LPV_SRV_AGB_O,0,0.0
-weighted_CV,raw,DSCT,NonVar,6,8.571428571428571
-weighted_CV,raw,DSCT,RRL_ab,0,0.0
-weighted_CV,raw,DSCT,RRL_c,0,0.0
-weighted_CV,raw,DSCT,RRL_d,0,0.0
-weighted_CV,raw,DSCT,RRL_e,0,0.0
-weighted_CV,raw,DSCT,T2CEPH,0,0.0
-hybrid_CV,primary,RRab,CEPH_1O,4,0.17905102954341987
-hybrid_CV,primary,RRab,CEPH_F,47,2.1038495971351834
-hybrid_CV,primary,RRab,CEPH_Other,40,1.7905102954341987
-hybrid_CV,primary,RRab,DSCT,4,0.17905102954341987
-hybrid_CV,primary,RRab,EB,51,2.2829006266786034
-hybrid_CV,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-hybrid_CV,primary,RRab,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,primary,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
-hybrid_CV,primary,RRab,NonVar,22,0.9847806624888094
-hybrid_CV,primary,RRab,RRL_d,17,0.7609668755595345
-hybrid_CV,primary,RRab,RRL_e,5,0.22381378692927484
-hybrid_CV,primary,RRab,RRab,1952,87.3769024171889
-hybrid_CV,primary,RRab,RRc,29,1.298119964189794
-hybrid_CV,primary,RRab,T2CEPH,59,2.641002685765443
-hybrid_CV,primary,RRc,CEPH_1O,6,0.8010680907877169
-hybrid_CV,primary,RRc,CEPH_F,0,0.0
-hybrid_CV,primary,RRc,CEPH_Other,29,3.871829105473965
-hybrid_CV,primary,RRc,DSCT,10,1.335113484646195
-hybrid_CV,primary,RRc,EB,76,10.146862483311082
-hybrid_CV,primary,RRc,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,primary,RRc,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,primary,RRc,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,primary,RRc,NonVar,16,2.1361815754339117
-hybrid_CV,primary,RRc,RRL_d,52,6.942590120160213
-hybrid_CV,primary,RRc,RRL_e,16,2.1361815754339117
-hybrid_CV,primary,RRc,RRab,22,2.937249666221629
-hybrid_CV,primary,RRc,RRc,520,69.42590120160213
-hybrid_CV,primary,RRc,T2CEPH,2,0.26702269692923897
-hybrid_CV,primary,EB,CEPH_1O,1,0.046490004649000466
-hybrid_CV,primary,EB,CEPH_F,0,0.0
-hybrid_CV,primary,EB,CEPH_Other,0,0.0
-hybrid_CV,primary,EB,DSCT,27,1.2552301255230125
-hybrid_CV,primary,EB,EB,1960,91.12040911204092
-hybrid_CV,primary,EB,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,primary,EB,LPV_SRV_AGB_C,1,0.046490004649000466
-hybrid_CV,primary,EB,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,primary,EB,NonVar,18,0.8368200836820083
-hybrid_CV,primary,EB,RRL_d,0,0.0
-hybrid_CV,primary,EB,RRL_e,31,1.4411901441190145
-hybrid_CV,primary,EB,RRab,93,4.323570432357044
-hybrid_CV,primary,EB,RRc,19,0.8833100883310089
-hybrid_CV,primary,EB,T2CEPH,1,0.046490004649000466
-hybrid_CV,primary,DSCT,CEPH_1O,0,0.0
-hybrid_CV,primary,DSCT,CEPH_F,0,0.0
-hybrid_CV,primary,DSCT,CEPH_Other,0,0.0
-hybrid_CV,primary,DSCT,DSCT,61,87.14285714285714
-hybrid_CV,primary,DSCT,EB,3,4.285714285714286
-hybrid_CV,primary,DSCT,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,primary,DSCT,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,primary,DSCT,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,primary,DSCT,NonVar,6,8.571428571428571
-hybrid_CV,primary,DSCT,RRL_d,0,0.0
-hybrid_CV,primary,DSCT,RRL_e,0,0.0
-hybrid_CV,primary,DSCT,RRab,0,0.0
-hybrid_CV,primary,DSCT,RRc,0,0.0
-hybrid_CV,primary,DSCT,T2CEPH,0,0.0
-hybrid_CV,super,RRL,CEPH_1O,10,0.3352329869259135
-hybrid_CV,super,RRL,CEPH_F,47,1.5755950385517934
-hybrid_CV,super,RRL,CEPH_Other,69,2.313107609788803
-hybrid_CV,super,RRL,DSCT,14,0.46932618169627893
-hybrid_CV,super,RRL,EB,127,4.257458933959102
-hybrid_CV,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
-hybrid_CV,super,RRL,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,super,RRL,LPV_SRV_AGB_O,3,0.10056989607777406
-hybrid_CV,super,RRL,NonVar,38,1.2738853503184713
-hybrid_CV,super,RRL,RRL,2613,87.5963794837412
-hybrid_CV,super,RRL,T2CEPH,61,2.044921220248072
-hybrid_CV,super,EB,CEPH_1O,1,0.046490004649000466
-hybrid_CV,super,EB,CEPH_F,0,0.0
-hybrid_CV,super,EB,CEPH_Other,0,0.0
-hybrid_CV,super,EB,DSCT,27,1.2552301255230125
-hybrid_CV,super,EB,EB,1960,91.12040911204092
-hybrid_CV,super,EB,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,super,EB,LPV_SRV_AGB_C,1,0.046490004649000466
-hybrid_CV,super,EB,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,super,EB,NonVar,18,0.8368200836820083
-hybrid_CV,super,EB,RRL,143,6.648070664807067
-hybrid_CV,super,EB,T2CEPH,1,0.046490004649000466
-hybrid_CV,super,DSCT,CEPH_1O,0,0.0
-hybrid_CV,super,DSCT,CEPH_F,0,0.0
-hybrid_CV,super,DSCT,CEPH_Other,0,0.0
-hybrid_CV,super,DSCT,DSCT,61,87.14285714285714
-hybrid_CV,super,DSCT,EB,3,4.285714285714286
-hybrid_CV,super,DSCT,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,super,DSCT,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,super,DSCT,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,super,DSCT,NonVar,6,8.571428571428571
-hybrid_CV,super,DSCT,RRL,0,0.0
-hybrid_CV,super,DSCT,T2CEPH,0,0.0
-hybrid_CV,proxy5,RRab,CEPH_1O,4,0.17905102954341987
-hybrid_CV,proxy5,RRab,CEPH_F,47,2.1038495971351834
-hybrid_CV,proxy5,RRab,CEPH_Other,40,1.7905102954341987
-hybrid_CV,proxy5,RRab,DSCT,4,0.17905102954341987
-hybrid_CV,proxy5,RRab,EA,43,1.9247985675917636
-hybrid_CV,proxy5,RRab,EW,8,0.35810205908683973
-hybrid_CV,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-hybrid_CV,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,proxy5,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
-hybrid_CV,proxy5,RRab,NonVar,22,0.9847806624888094
-hybrid_CV,proxy5,RRab,RRL_d,17,0.7609668755595345
-hybrid_CV,proxy5,RRab,RRL_e,5,0.22381378692927484
-hybrid_CV,proxy5,RRab,RRab,1952,87.3769024171889
-hybrid_CV,proxy5,RRab,RRc,29,1.298119964189794
-hybrid_CV,proxy5,RRab,T2CEPH,59,2.641002685765443
-hybrid_CV,proxy5,RRc,CEPH_1O,6,0.8010680907877169
-hybrid_CV,proxy5,RRc,CEPH_F,0,0.0
-hybrid_CV,proxy5,RRc,CEPH_Other,29,3.871829105473965
-hybrid_CV,proxy5,RRc,DSCT,10,1.335113484646195
-hybrid_CV,proxy5,RRc,EA,25,3.3377837116154874
-hybrid_CV,proxy5,RRc,EW,51,6.809078771695594
-hybrid_CV,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,proxy5,RRc,NonVar,16,2.1361815754339117
-hybrid_CV,proxy5,RRc,RRL_d,52,6.942590120160213
-hybrid_CV,proxy5,RRc,RRL_e,16,2.1361815754339117
-hybrid_CV,proxy5,RRc,RRab,22,2.937249666221629
-hybrid_CV,proxy5,RRc,RRc,520,69.42590120160213
-hybrid_CV,proxy5,RRc,T2CEPH,2,0.26702269692923897
-hybrid_CV,proxy5,EA,CEPH_1O,1,0.3436426116838488
-hybrid_CV,proxy5,EA,CEPH_F,0,0.0
-hybrid_CV,proxy5,EA,CEPH_Other,0,0.0
-hybrid_CV,proxy5,EA,DSCT,0,0.0
-hybrid_CV,proxy5,EA,EA,290,99.65635738831615
-hybrid_CV,proxy5,EA,EW,0,0.0
-hybrid_CV,proxy5,EA,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,proxy5,EA,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,proxy5,EA,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,proxy5,EA,NonVar,0,0.0
-hybrid_CV,proxy5,EA,RRL_d,0,0.0
-hybrid_CV,proxy5,EA,RRL_e,0,0.0
-hybrid_CV,proxy5,EA,RRab,0,0.0
-hybrid_CV,proxy5,EA,RRc,0,0.0
-hybrid_CV,proxy5,EA,T2CEPH,0,0.0
-hybrid_CV,proxy5,EW,CEPH_1O,0,0.0
-hybrid_CV,proxy5,EW,CEPH_F,0,0.0
-hybrid_CV,proxy5,EW,CEPH_Other,0,0.0
-hybrid_CV,proxy5,EW,DSCT,27,1.4516129032258065
-hybrid_CV,proxy5,EW,EA,1640,88.17204301075269
-hybrid_CV,proxy5,EW,EW,30,1.6129032258064515
-hybrid_CV,proxy5,EW,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,proxy5,EW,LPV_SRV_AGB_C,1,0.053763440860215055
-hybrid_CV,proxy5,EW,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,proxy5,EW,NonVar,18,0.967741935483871
-hybrid_CV,proxy5,EW,RRL_d,0,0.0
-hybrid_CV,proxy5,EW,RRL_e,31,1.6666666666666667
-hybrid_CV,proxy5,EW,RRab,93,5.0
-hybrid_CV,proxy5,EW,RRc,19,1.021505376344086
-hybrid_CV,proxy5,EW,T2CEPH,1,0.053763440860215055
-hybrid_CV,proxy5,DSCT,CEPH_1O,0,0.0
-hybrid_CV,proxy5,DSCT,CEPH_F,0,0.0
-hybrid_CV,proxy5,DSCT,CEPH_Other,0,0.0
-hybrid_CV,proxy5,DSCT,DSCT,61,87.14285714285714
-hybrid_CV,proxy5,DSCT,EA,3,4.285714285714286
-hybrid_CV,proxy5,DSCT,EW,0,0.0
-hybrid_CV,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,proxy5,DSCT,NonVar,6,8.571428571428571
-hybrid_CV,proxy5,DSCT,RRL_d,0,0.0
-hybrid_CV,proxy5,DSCT,RRL_e,0,0.0
-hybrid_CV,proxy5,DSCT,RRab,0,0.0
-hybrid_CV,proxy5,DSCT,RRc,0,0.0
-hybrid_CV,proxy5,DSCT,T2CEPH,0,0.0
-hybrid_CV,raw,RRab,CEPH_1O,4,0.17905102954341987
-hybrid_CV,raw,RRab,CEPH_F,47,2.1038495971351834
-hybrid_CV,raw,RRab,CEPH_Other,40,1.7905102954341987
-hybrid_CV,raw,RRab,DSCT,4,0.17905102954341987
-hybrid_CV,raw,RRab,EB_EC,8,0.35810205908683973
-hybrid_CV,raw,RRab,EB_ED,18,0.8057296329453895
-hybrid_CV,raw,RRab,EB_ESD,25,1.1190689346463742
-hybrid_CV,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-hybrid_CV,raw,RRab,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,raw,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
-hybrid_CV,raw,RRab,NonVar,22,0.9847806624888094
-hybrid_CV,raw,RRab,RRL_ab,1952,87.3769024171889
-hybrid_CV,raw,RRab,RRL_c,29,1.298119964189794
-hybrid_CV,raw,RRab,RRL_d,17,0.7609668755595345
-hybrid_CV,raw,RRab,RRL_e,5,0.22381378692927484
-hybrid_CV,raw,RRab,T2CEPH,59,2.641002685765443
-hybrid_CV,raw,RRc,CEPH_1O,6,0.8010680907877169
-hybrid_CV,raw,RRc,CEPH_F,0,0.0
-hybrid_CV,raw,RRc,CEPH_Other,29,3.871829105473965
-hybrid_CV,raw,RRc,DSCT,10,1.335113484646195
-hybrid_CV,raw,RRc,EB_EC,51,6.809078771695594
-hybrid_CV,raw,RRc,EB_ED,15,2.0026702269692924
-hybrid_CV,raw,RRc,EB_ESD,10,1.335113484646195
-hybrid_CV,raw,RRc,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,raw,RRc,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,raw,RRc,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,raw,RRc,NonVar,16,2.1361815754339117
-hybrid_CV,raw,RRc,RRL_ab,22,2.937249666221629
-hybrid_CV,raw,RRc,RRL_c,520,69.42590120160213
-hybrid_CV,raw,RRc,RRL_d,52,6.942590120160213
-hybrid_CV,raw,RRc,RRL_e,16,2.1361815754339117
-hybrid_CV,raw,RRc,T2CEPH,2,0.26702269692923897
-hybrid_CV,raw,EA,CEPH_1O,1,0.3436426116838488
-hybrid_CV,raw,EA,CEPH_F,0,0.0
-hybrid_CV,raw,EA,CEPH_Other,0,0.0
-hybrid_CV,raw,EA,DSCT,0,0.0
-hybrid_CV,raw,EA,EB_EC,0,0.0
-hybrid_CV,raw,EA,EB_ED,283,97.2508591065292
-hybrid_CV,raw,EA,EB_ESD,7,2.4054982817869415
-hybrid_CV,raw,EA,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,raw,EA,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,raw,EA,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,raw,EA,NonVar,0,0.0
-hybrid_CV,raw,EA,RRL_ab,0,0.0
-hybrid_CV,raw,EA,RRL_c,0,0.0
-hybrid_CV,raw,EA,RRL_d,0,0.0
-hybrid_CV,raw,EA,RRL_e,0,0.0
-hybrid_CV,raw,EA,T2CEPH,0,0.0
-hybrid_CV,raw,EW,CEPH_1O,0,0.0
-hybrid_CV,raw,EW,CEPH_F,0,0.0
-hybrid_CV,raw,EW,CEPH_Other,0,0.0
-hybrid_CV,raw,EW,DSCT,27,1.4516129032258065
-hybrid_CV,raw,EW,EB_EC,30,1.6129032258064515
-hybrid_CV,raw,EW,EB_ED,704,37.8494623655914
-hybrid_CV,raw,EW,EB_ESD,936,50.32258064516129
-hybrid_CV,raw,EW,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,raw,EW,LPV_SRV_AGB_C,1,0.053763440860215055
-hybrid_CV,raw,EW,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,raw,EW,NonVar,18,0.967741935483871
-hybrid_CV,raw,EW,RRL_ab,93,5.0
-hybrid_CV,raw,EW,RRL_c,19,1.021505376344086
-hybrid_CV,raw,EW,RRL_d,0,0.0
-hybrid_CV,raw,EW,RRL_e,31,1.6666666666666667
-hybrid_CV,raw,EW,T2CEPH,1,0.053763440860215055
-hybrid_CV,raw,DSCT,CEPH_1O,0,0.0
-hybrid_CV,raw,DSCT,CEPH_F,0,0.0
-hybrid_CV,raw,DSCT,CEPH_Other,0,0.0
-hybrid_CV,raw,DSCT,DSCT,61,87.14285714285714
-hybrid_CV,raw,DSCT,EB_EC,0,0.0
-hybrid_CV,raw,DSCT,EB_ED,3,4.285714285714286
-hybrid_CV,raw,DSCT,EB_ESD,0,0.0
-hybrid_CV,raw,DSCT,LPV_Mira_AGB_C,0,0.0
-hybrid_CV,raw,DSCT,LPV_SRV_AGB_C,0,0.0
-hybrid_CV,raw,DSCT,LPV_SRV_AGB_O,0,0.0
-hybrid_CV,raw,DSCT,NonVar,6,8.571428571428571
-hybrid_CV,raw,DSCT,RRL_ab,0,0.0
-hybrid_CV,raw,DSCT,RRL_c,0,0.0
-hybrid_CV,raw,DSCT,RRL_d,0,0.0
-hybrid_CV,raw,DSCT,RRL_e,0,0.0
-hybrid_CV,raw,DSCT,T2CEPH,0,0.0
-gated_CV,primary,RRab,CEPH_1O,4,0.17905102954341987
-gated_CV,primary,RRab,CEPH_F,47,2.1038495971351834
-gated_CV,primary,RRab,CEPH_Other,40,1.7905102954341987
-gated_CV,primary,RRab,DSCT,4,0.17905102954341987
-gated_CV,primary,RRab,EB,51,2.2829006266786034
-gated_CV,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-gated_CV,primary,RRab,LPV_SRV_AGB_C,0,0.0
-gated_CV,primary,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
-gated_CV,primary,RRab,NonVar,22,0.9847806624888094
-gated_CV,primary,RRab,RRL_d,17,0.7609668755595345
-gated_CV,primary,RRab,RRL_e,5,0.22381378692927484
-gated_CV,primary,RRab,RRab,1952,87.3769024171889
-gated_CV,primary,RRab,RRc,29,1.298119964189794
-gated_CV,primary,RRab,T2CEPH,59,2.641002685765443
-gated_CV,primary,RRc,CEPH_1O,6,0.8010680907877169
-gated_CV,primary,RRc,CEPH_F,0,0.0
-gated_CV,primary,RRc,CEPH_Other,29,3.871829105473965
-gated_CV,primary,RRc,DSCT,10,1.335113484646195
-gated_CV,primary,RRc,EB,76,10.146862483311082
-gated_CV,primary,RRc,LPV_Mira_AGB_C,0,0.0
-gated_CV,primary,RRc,LPV_SRV_AGB_C,0,0.0
-gated_CV,primary,RRc,LPV_SRV_AGB_O,0,0.0
-gated_CV,primary,RRc,NonVar,16,2.1361815754339117
-gated_CV,primary,RRc,RRL_d,52,6.942590120160213
-gated_CV,primary,RRc,RRL_e,16,2.1361815754339117
-gated_CV,primary,RRc,RRab,18,2.403204272363151
-gated_CV,primary,RRc,RRc,524,69.95994659546061
-gated_CV,primary,RRc,T2CEPH,2,0.26702269692923897
-gated_CV,primary,EB,CEPH_1O,1,0.046490004649000466
-gated_CV,primary,EB,CEPH_F,0,0.0
-gated_CV,primary,EB,CEPH_Other,0,0.0
-gated_CV,primary,EB,DSCT,111,5.160390516039052
-gated_CV,primary,EB,EB,1986,92.32914923291493
-gated_CV,primary,EB,LPV_Mira_AGB_C,0,0.0
-gated_CV,primary,EB,LPV_SRV_AGB_C,1,0.046490004649000466
-gated_CV,primary,EB,LPV_SRV_AGB_O,0,0.0
-gated_CV,primary,EB,NonVar,34,1.5806601580660158
-gated_CV,primary,EB,RRL_d,0,0.0
-gated_CV,primary,EB,RRL_e,4,0.18596001859600186
-gated_CV,primary,EB,RRab,1,0.046490004649000466
-gated_CV,primary,EB,RRc,12,0.5578800557880056
-gated_CV,primary,EB,T2CEPH,1,0.046490004649000466
-gated_CV,primary,DSCT,CEPH_1O,0,0.0
-gated_CV,primary,DSCT,CEPH_F,0,0.0
-gated_CV,primary,DSCT,CEPH_Other,0,0.0
-gated_CV,primary,DSCT,DSCT,61,87.14285714285714
-gated_CV,primary,DSCT,EB,3,4.285714285714286
-gated_CV,primary,DSCT,LPV_Mira_AGB_C,0,0.0
-gated_CV,primary,DSCT,LPV_SRV_AGB_C,0,0.0
-gated_CV,primary,DSCT,LPV_SRV_AGB_O,0,0.0
-gated_CV,primary,DSCT,NonVar,6,8.571428571428571
-gated_CV,primary,DSCT,RRL_d,0,0.0
-gated_CV,primary,DSCT,RRL_e,0,0.0
-gated_CV,primary,DSCT,RRab,0,0.0
-gated_CV,primary,DSCT,RRc,0,0.0
-gated_CV,primary,DSCT,T2CEPH,0,0.0
-gated_CV,super,RRL,CEPH_1O,10,0.3352329869259135
-gated_CV,super,RRL,CEPH_F,47,1.5755950385517934
-gated_CV,super,RRL,CEPH_Other,69,2.313107609788803
-gated_CV,super,RRL,DSCT,14,0.46932618169627893
-gated_CV,super,RRL,EB,127,4.257458933959102
-gated_CV,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
-gated_CV,super,RRL,LPV_SRV_AGB_C,0,0.0
-gated_CV,super,RRL,LPV_SRV_AGB_O,3,0.10056989607777406
-gated_CV,super,RRL,NonVar,38,1.2738853503184713
-gated_CV,super,RRL,RRL,2613,87.5963794837412
-gated_CV,super,RRL,T2CEPH,61,2.044921220248072
-gated_CV,super,EB,CEPH_1O,1,0.046490004649000466
-gated_CV,super,EB,CEPH_F,0,0.0
-gated_CV,super,EB,CEPH_Other,0,0.0
-gated_CV,super,EB,DSCT,111,5.160390516039052
-gated_CV,super,EB,EB,1986,92.32914923291493
-gated_CV,super,EB,LPV_Mira_AGB_C,0,0.0
-gated_CV,super,EB,LPV_SRV_AGB_C,1,0.046490004649000466
-gated_CV,super,EB,LPV_SRV_AGB_O,0,0.0
-gated_CV,super,EB,NonVar,34,1.5806601580660158
-gated_CV,super,EB,RRL,17,0.7903300790330079
-gated_CV,super,EB,T2CEPH,1,0.046490004649000466
-gated_CV,super,DSCT,CEPH_1O,0,0.0
-gated_CV,super,DSCT,CEPH_F,0,0.0
-gated_CV,super,DSCT,CEPH_Other,0,0.0
-gated_CV,super,DSCT,DSCT,61,87.14285714285714
-gated_CV,super,DSCT,EB,3,4.285714285714286
-gated_CV,super,DSCT,LPV_Mira_AGB_C,0,0.0
-gated_CV,super,DSCT,LPV_SRV_AGB_C,0,0.0
-gated_CV,super,DSCT,LPV_SRV_AGB_O,0,0.0
-gated_CV,super,DSCT,NonVar,6,8.571428571428571
-gated_CV,super,DSCT,RRL,0,0.0
-gated_CV,super,DSCT,T2CEPH,0,0.0
-gated_CV,proxy5,RRab,CEPH_1O,4,0.17905102954341987
-gated_CV,proxy5,RRab,CEPH_F,47,2.1038495971351834
-gated_CV,proxy5,RRab,CEPH_Other,40,1.7905102954341987
-gated_CV,proxy5,RRab,DSCT,4,0.17905102954341987
-gated_CV,proxy5,RRab,EA,43,1.9247985675917636
-gated_CV,proxy5,RRab,EW,8,0.35810205908683973
-gated_CV,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-gated_CV,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
-gated_CV,proxy5,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
-gated_CV,proxy5,RRab,NonVar,22,0.9847806624888094
-gated_CV,proxy5,RRab,RRL_d,17,0.7609668755595345
-gated_CV,proxy5,RRab,RRL_e,5,0.22381378692927484
-gated_CV,proxy5,RRab,RRab,1952,87.3769024171889
-gated_CV,proxy5,RRab,RRc,29,1.298119964189794
-gated_CV,proxy5,RRab,T2CEPH,59,2.641002685765443
-gated_CV,proxy5,RRc,CEPH_1O,6,0.8010680907877169
-gated_CV,proxy5,RRc,CEPH_F,0,0.0
-gated_CV,proxy5,RRc,CEPH_Other,29,3.871829105473965
-gated_CV,proxy5,RRc,DSCT,10,1.335113484646195
-gated_CV,proxy5,RRc,EA,24,3.2042723631508676
-gated_CV,proxy5,RRc,EW,52,6.942590120160213
-gated_CV,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
-gated_CV,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
-gated_CV,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
-gated_CV,proxy5,RRc,NonVar,16,2.1361815754339117
-gated_CV,proxy5,RRc,RRL_d,52,6.942590120160213
-gated_CV,proxy5,RRc,RRL_e,16,2.1361815754339117
-gated_CV,proxy5,RRc,RRab,18,2.403204272363151
-gated_CV,proxy5,RRc,RRc,524,69.95994659546061
-gated_CV,proxy5,RRc,T2CEPH,2,0.26702269692923897
-gated_CV,proxy5,EA,CEPH_1O,1,0.3436426116838488
-gated_CV,proxy5,EA,CEPH_F,0,0.0
-gated_CV,proxy5,EA,CEPH_Other,0,0.0
-gated_CV,proxy5,EA,DSCT,0,0.0
-gated_CV,proxy5,EA,EA,290,99.65635738831615
-gated_CV,proxy5,EA,EW,0,0.0
-gated_CV,proxy5,EA,LPV_Mira_AGB_C,0,0.0
-gated_CV,proxy5,EA,LPV_SRV_AGB_C,0,0.0
-gated_CV,proxy5,EA,LPV_SRV_AGB_O,0,0.0
-gated_CV,proxy5,EA,NonVar,0,0.0
-gated_CV,proxy5,EA,RRL_d,0,0.0
-gated_CV,proxy5,EA,RRL_e,0,0.0
-gated_CV,proxy5,EA,RRab,0,0.0
-gated_CV,proxy5,EA,RRc,0,0.0
-gated_CV,proxy5,EA,T2CEPH,0,0.0
-gated_CV,proxy5,EW,CEPH_1O,0,0.0
-gated_CV,proxy5,EW,CEPH_F,0,0.0
-gated_CV,proxy5,EW,CEPH_Other,0,0.0
-gated_CV,proxy5,EW,DSCT,111,5.967741935483871
-gated_CV,proxy5,EW,EA,439,23.602150537634408
-gated_CV,proxy5,EW,EW,1257,67.58064516129032
-gated_CV,proxy5,EW,LPV_Mira_AGB_C,0,0.0
-gated_CV,proxy5,EW,LPV_SRV_AGB_C,1,0.053763440860215055
-gated_CV,proxy5,EW,LPV_SRV_AGB_O,0,0.0
-gated_CV,proxy5,EW,NonVar,34,1.8279569892473118
-gated_CV,proxy5,EW,RRL_d,0,0.0
-gated_CV,proxy5,EW,RRL_e,4,0.21505376344086022
-gated_CV,proxy5,EW,RRab,1,0.053763440860215055
-gated_CV,proxy5,EW,RRc,12,0.6451612903225806
-gated_CV,proxy5,EW,T2CEPH,1,0.053763440860215055
-gated_CV,proxy5,DSCT,CEPH_1O,0,0.0
-gated_CV,proxy5,DSCT,CEPH_F,0,0.0
-gated_CV,proxy5,DSCT,CEPH_Other,0,0.0
-gated_CV,proxy5,DSCT,DSCT,61,87.14285714285714
-gated_CV,proxy5,DSCT,EA,3,4.285714285714286
-gated_CV,proxy5,DSCT,EW,0,0.0
-gated_CV,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
-gated_CV,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
-gated_CV,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
-gated_CV,proxy5,DSCT,NonVar,6,8.571428571428571
-gated_CV,proxy5,DSCT,RRL_d,0,0.0
-gated_CV,proxy5,DSCT,RRL_e,0,0.0
-gated_CV,proxy5,DSCT,RRab,0,0.0
-gated_CV,proxy5,DSCT,RRc,0,0.0
-gated_CV,proxy5,DSCT,T2CEPH,0,0.0
-gated_CV,raw,RRab,CEPH_1O,4,0.17905102954341987
-gated_CV,raw,RRab,CEPH_F,47,2.1038495971351834
-gated_CV,raw,RRab,CEPH_Other,40,1.7905102954341987
-gated_CV,raw,RRab,DSCT,4,0.17905102954341987
-gated_CV,raw,RRab,EB_EC,8,0.35810205908683973
-gated_CV,raw,RRab,EB_ED,18,0.8057296329453895
-gated_CV,raw,RRab,EB_ESD,25,1.1190689346463742
-gated_CV,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
-gated_CV,raw,RRab,LPV_SRV_AGB_C,0,0.0
-gated_CV,raw,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
-gated_CV,raw,RRab,NonVar,22,0.9847806624888094
-gated_CV,raw,RRab,RRL_ab,1952,87.3769024171889
-gated_CV,raw,RRab,RRL_c,29,1.298119964189794
-gated_CV,raw,RRab,RRL_d,17,0.7609668755595345
-gated_CV,raw,RRab,RRL_e,5,0.22381378692927484
-gated_CV,raw,RRab,T2CEPH,59,2.641002685765443
-gated_CV,raw,RRc,CEPH_1O,6,0.8010680907877169
-gated_CV,raw,RRc,CEPH_F,0,0.0
-gated_CV,raw,RRc,CEPH_Other,29,3.871829105473965
-gated_CV,raw,RRc,DSCT,10,1.335113484646195
-gated_CV,raw,RRc,EB_EC,52,6.942590120160213
-gated_CV,raw,RRc,EB_ED,14,1.8691588785046729
-gated_CV,raw,RRc,EB_ESD,10,1.335113484646195
-gated_CV,raw,RRc,LPV_Mira_AGB_C,0,0.0
-gated_CV,raw,RRc,LPV_SRV_AGB_C,0,0.0
-gated_CV,raw,RRc,LPV_SRV_AGB_O,0,0.0
-gated_CV,raw,RRc,NonVar,16,2.1361815754339117
-gated_CV,raw,RRc,RRL_ab,18,2.403204272363151
-gated_CV,raw,RRc,RRL_c,524,69.95994659546061
-gated_CV,raw,RRc,RRL_d,52,6.942590120160213
-gated_CV,raw,RRc,RRL_e,16,2.1361815754339117
-gated_CV,raw,RRc,T2CEPH,2,0.26702269692923897
-gated_CV,raw,EA,CEPH_1O,1,0.3436426116838488
-gated_CV,raw,EA,CEPH_F,0,0.0
-gated_CV,raw,EA,CEPH_Other,0,0.0
-gated_CV,raw,EA,DSCT,0,0.0
-gated_CV,raw,EA,EB_EC,0,0.0
-gated_CV,raw,EA,EB_ED,277,95.18900343642612
-gated_CV,raw,EA,EB_ESD,13,4.4673539518900345
-gated_CV,raw,EA,LPV_Mira_AGB_C,0,0.0
-gated_CV,raw,EA,LPV_SRV_AGB_C,0,0.0
-gated_CV,raw,EA,LPV_SRV_AGB_O,0,0.0
-gated_CV,raw,EA,NonVar,0,0.0
-gated_CV,raw,EA,RRL_ab,0,0.0
-gated_CV,raw,EA,RRL_c,0,0.0
-gated_CV,raw,EA,RRL_d,0,0.0
-gated_CV,raw,EA,RRL_e,0,0.0
-gated_CV,raw,EA,T2CEPH,0,0.0
-gated_CV,raw,EW,CEPH_1O,0,0.0
-gated_CV,raw,EW,CEPH_F,0,0.0
-gated_CV,raw,EW,CEPH_Other,0,0.0
-gated_CV,raw,EW,DSCT,111,5.967741935483871
-gated_CV,raw,EW,EB_EC,1257,67.58064516129032
-gated_CV,raw,EW,EB_ED,166,8.924731182795698
-gated_CV,raw,EW,EB_ESD,273,14.67741935483871
-gated_CV,raw,EW,LPV_Mira_AGB_C,0,0.0
-gated_CV,raw,EW,LPV_SRV_AGB_C,1,0.053763440860215055
-gated_CV,raw,EW,LPV_SRV_AGB_O,0,0.0
-gated_CV,raw,EW,NonVar,34,1.8279569892473118
-gated_CV,raw,EW,RRL_ab,1,0.053763440860215055
-gated_CV,raw,EW,RRL_c,12,0.6451612903225806
-gated_CV,raw,EW,RRL_d,0,0.0
-gated_CV,raw,EW,RRL_e,4,0.21505376344086022
-gated_CV,raw,EW,T2CEPH,1,0.053763440860215055
-gated_CV,raw,DSCT,CEPH_1O,0,0.0
-gated_CV,raw,DSCT,CEPH_F,0,0.0
-gated_CV,raw,DSCT,CEPH_Other,0,0.0
-gated_CV,raw,DSCT,DSCT,61,87.14285714285714
-gated_CV,raw,DSCT,EB_EC,0,0.0
-gated_CV,raw,DSCT,EB_ED,3,4.285714285714286
-gated_CV,raw,DSCT,EB_ESD,0,0.0
-gated_CV,raw,DSCT,LPV_Mira_AGB_C,0,0.0
-gated_CV,raw,DSCT,LPV_SRV_AGB_C,0,0.0
-gated_CV,raw,DSCT,LPV_SRV_AGB_O,0,0.0
-gated_CV,raw,DSCT,NonVar,6,8.571428571428571
-gated_CV,raw,DSCT,RRL_ab,0,0.0
-gated_CV,raw,DSCT,RRL_c,0,0.0
-gated_CV,raw,DSCT,RRL_d,0,0.0
-gated_CV,raw,DSCT,RRL_e,0,0.0
-gated_CV,raw,DSCT,T2CEPH,0,0.0
+UPSILoN,primary,RRab,CEPH_1O,4,0.17905102954341987
+UPSILoN,primary,RRab,CEPH_F,47,2.1038495971351834
+UPSILoN,primary,RRab,CEPH_Other,40,1.7905102954341987
+UPSILoN,primary,RRab,DSCT,4,0.17905102954341987
+UPSILoN,primary,RRab,EB,51,2.2829006266786034
+UPSILoN,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+UPSILoN,primary,RRab,LPV_SRV_AGB_C,0,0.0
+UPSILoN,primary,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
+UPSILoN,primary,RRab,NonVar,22,0.9847806624888094
+UPSILoN,primary,RRab,RRL_d,17,0.7609668755595345
+UPSILoN,primary,RRab,RRL_e,5,0.22381378692927484
+UPSILoN,primary,RRab,RRab,1952,87.3769024171889
+UPSILoN,primary,RRab,RRc,29,1.298119964189794
+UPSILoN,primary,RRab,T2CEPH,59,2.641002685765443
+UPSILoN,primary,RRc,CEPH_1O,6,0.8010680907877169
+UPSILoN,primary,RRc,CEPH_F,0,0.0
+UPSILoN,primary,RRc,CEPH_Other,29,3.871829105473965
+UPSILoN,primary,RRc,DSCT,10,1.335113484646195
+UPSILoN,primary,RRc,EB,76,10.146862483311082
+UPSILoN,primary,RRc,LPV_Mira_AGB_C,0,0.0
+UPSILoN,primary,RRc,LPV_SRV_AGB_C,0,0.0
+UPSILoN,primary,RRc,LPV_SRV_AGB_O,0,0.0
+UPSILoN,primary,RRc,NonVar,16,2.1361815754339117
+UPSILoN,primary,RRc,RRL_d,52,6.942590120160213
+UPSILoN,primary,RRc,RRL_e,16,2.1361815754339117
+UPSILoN,primary,RRc,RRab,18,2.403204272363151
+UPSILoN,primary,RRc,RRc,524,69.95994659546061
+UPSILoN,primary,RRc,T2CEPH,2,0.26702269692923897
+UPSILoN,primary,EB,CEPH_1O,1,0.046490004649000466
+UPSILoN,primary,EB,CEPH_F,0,0.0
+UPSILoN,primary,EB,CEPH_Other,0,0.0
+UPSILoN,primary,EB,DSCT,141,6.5550906555090656
+UPSILoN,primary,EB,EB,1956,90.93444909344491
+UPSILoN,primary,EB,LPV_Mira_AGB_C,0,0.0
+UPSILoN,primary,EB,LPV_SRV_AGB_C,1,0.046490004649000466
+UPSILoN,primary,EB,LPV_SRV_AGB_O,0,0.0
+UPSILoN,primary,EB,NonVar,34,1.5806601580660158
+UPSILoN,primary,EB,RRL_d,0,0.0
+UPSILoN,primary,EB,RRL_e,4,0.18596001859600186
+UPSILoN,primary,EB,RRab,1,0.046490004649000466
+UPSILoN,primary,EB,RRc,12,0.5578800557880056
+UPSILoN,primary,EB,T2CEPH,1,0.046490004649000466
+UPSILoN,primary,DSCT,CEPH_1O,0,0.0
+UPSILoN,primary,DSCT,CEPH_F,0,0.0
+UPSILoN,primary,DSCT,CEPH_Other,0,0.0
+UPSILoN,primary,DSCT,DSCT,61,87.14285714285714
+UPSILoN,primary,DSCT,EB,3,4.285714285714286
+UPSILoN,primary,DSCT,LPV_Mira_AGB_C,0,0.0
+UPSILoN,primary,DSCT,LPV_SRV_AGB_C,0,0.0
+UPSILoN,primary,DSCT,LPV_SRV_AGB_O,0,0.0
+UPSILoN,primary,DSCT,NonVar,6,8.571428571428571
+UPSILoN,primary,DSCT,RRL_d,0,0.0
+UPSILoN,primary,DSCT,RRL_e,0,0.0
+UPSILoN,primary,DSCT,RRab,0,0.0
+UPSILoN,primary,DSCT,RRc,0,0.0
+UPSILoN,primary,DSCT,T2CEPH,0,0.0
+UPSILoN,super,RRL,CEPH_1O,10,0.3352329869259135
+UPSILoN,super,RRL,CEPH_F,47,1.5755950385517934
+UPSILoN,super,RRL,CEPH_Other,69,2.313107609788803
+UPSILoN,super,RRL,DSCT,14,0.46932618169627893
+UPSILoN,super,RRL,EB,127,4.257458933959102
+UPSILoN,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
+UPSILoN,super,RRL,LPV_SRV_AGB_C,0,0.0
+UPSILoN,super,RRL,LPV_SRV_AGB_O,3,0.10056989607777406
+UPSILoN,super,RRL,NonVar,38,1.2738853503184713
+UPSILoN,super,RRL,RRL,2613,87.5963794837412
+UPSILoN,super,RRL,T2CEPH,61,2.044921220248072
+UPSILoN,super,EB,CEPH_1O,1,0.046490004649000466
+UPSILoN,super,EB,CEPH_F,0,0.0
+UPSILoN,super,EB,CEPH_Other,0,0.0
+UPSILoN,super,EB,DSCT,141,6.5550906555090656
+UPSILoN,super,EB,EB,1956,90.93444909344491
+UPSILoN,super,EB,LPV_Mira_AGB_C,0,0.0
+UPSILoN,super,EB,LPV_SRV_AGB_C,1,0.046490004649000466
+UPSILoN,super,EB,LPV_SRV_AGB_O,0,0.0
+UPSILoN,super,EB,NonVar,34,1.5806601580660158
+UPSILoN,super,EB,RRL,17,0.7903300790330079
+UPSILoN,super,EB,T2CEPH,1,0.046490004649000466
+UPSILoN,super,DSCT,CEPH_1O,0,0.0
+UPSILoN,super,DSCT,CEPH_F,0,0.0
+UPSILoN,super,DSCT,CEPH_Other,0,0.0
+UPSILoN,super,DSCT,DSCT,61,87.14285714285714
+UPSILoN,super,DSCT,EB,3,4.285714285714286
+UPSILoN,super,DSCT,LPV_Mira_AGB_C,0,0.0
+UPSILoN,super,DSCT,LPV_SRV_AGB_C,0,0.0
+UPSILoN,super,DSCT,LPV_SRV_AGB_O,0,0.0
+UPSILoN,super,DSCT,NonVar,6,8.571428571428571
+UPSILoN,super,DSCT,RRL,0,0.0
+UPSILoN,super,DSCT,T2CEPH,0,0.0
+UPSILoN,proxy5,RRab,CEPH_1O,4,0.17905102954341987
+UPSILoN,proxy5,RRab,CEPH_F,47,2.1038495971351834
+UPSILoN,proxy5,RRab,CEPH_Other,40,1.7905102954341987
+UPSILoN,proxy5,RRab,DSCT,4,0.17905102954341987
+UPSILoN,proxy5,RRab,EA,43,1.9247985675917636
+UPSILoN,proxy5,RRab,EW,8,0.35810205908683973
+UPSILoN,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+UPSILoN,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
+UPSILoN,proxy5,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
+UPSILoN,proxy5,RRab,NonVar,22,0.9847806624888094
+UPSILoN,proxy5,RRab,RRL_d,17,0.7609668755595345
+UPSILoN,proxy5,RRab,RRL_e,5,0.22381378692927484
+UPSILoN,proxy5,RRab,RRab,1952,87.3769024171889
+UPSILoN,proxy5,RRab,RRc,29,1.298119964189794
+UPSILoN,proxy5,RRab,T2CEPH,59,2.641002685765443
+UPSILoN,proxy5,RRc,CEPH_1O,6,0.8010680907877169
+UPSILoN,proxy5,RRc,CEPH_F,0,0.0
+UPSILoN,proxy5,RRc,CEPH_Other,29,3.871829105473965
+UPSILoN,proxy5,RRc,DSCT,10,1.335113484646195
+UPSILoN,proxy5,RRc,EA,24,3.2042723631508676
+UPSILoN,proxy5,RRc,EW,52,6.942590120160213
+UPSILoN,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
+UPSILoN,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
+UPSILoN,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
+UPSILoN,proxy5,RRc,NonVar,16,2.1361815754339117
+UPSILoN,proxy5,RRc,RRL_d,52,6.942590120160213
+UPSILoN,proxy5,RRc,RRL_e,16,2.1361815754339117
+UPSILoN,proxy5,RRc,RRab,18,2.403204272363151
+UPSILoN,proxy5,RRc,RRc,524,69.95994659546061
+UPSILoN,proxy5,RRc,T2CEPH,2,0.26702269692923897
+UPSILoN,proxy5,EA,CEPH_1O,1,0.3436426116838488
+UPSILoN,proxy5,EA,CEPH_F,0,0.0
+UPSILoN,proxy5,EA,CEPH_Other,0,0.0
+UPSILoN,proxy5,EA,DSCT,0,0.0
+UPSILoN,proxy5,EA,EA,290,99.65635738831615
+UPSILoN,proxy5,EA,EW,0,0.0
+UPSILoN,proxy5,EA,LPV_Mira_AGB_C,0,0.0
+UPSILoN,proxy5,EA,LPV_SRV_AGB_C,0,0.0
+UPSILoN,proxy5,EA,LPV_SRV_AGB_O,0,0.0
+UPSILoN,proxy5,EA,NonVar,0,0.0
+UPSILoN,proxy5,EA,RRL_d,0,0.0
+UPSILoN,proxy5,EA,RRL_e,0,0.0
+UPSILoN,proxy5,EA,RRab,0,0.0
+UPSILoN,proxy5,EA,RRc,0,0.0
+UPSILoN,proxy5,EA,T2CEPH,0,0.0
+UPSILoN,proxy5,EW,CEPH_1O,0,0.0
+UPSILoN,proxy5,EW,CEPH_F,0,0.0
+UPSILoN,proxy5,EW,CEPH_Other,0,0.0
+UPSILoN,proxy5,EW,DSCT,141,7.580645161290323
+UPSILoN,proxy5,EW,EA,409,21.989247311827956
+UPSILoN,proxy5,EW,EW,1257,67.58064516129032
+UPSILoN,proxy5,EW,LPV_Mira_AGB_C,0,0.0
+UPSILoN,proxy5,EW,LPV_SRV_AGB_C,1,0.053763440860215055
+UPSILoN,proxy5,EW,LPV_SRV_AGB_O,0,0.0
+UPSILoN,proxy5,EW,NonVar,34,1.8279569892473118
+UPSILoN,proxy5,EW,RRL_d,0,0.0
+UPSILoN,proxy5,EW,RRL_e,4,0.21505376344086022
+UPSILoN,proxy5,EW,RRab,1,0.053763440860215055
+UPSILoN,proxy5,EW,RRc,12,0.6451612903225806
+UPSILoN,proxy5,EW,T2CEPH,1,0.053763440860215055
+UPSILoN,proxy5,DSCT,CEPH_1O,0,0.0
+UPSILoN,proxy5,DSCT,CEPH_F,0,0.0
+UPSILoN,proxy5,DSCT,CEPH_Other,0,0.0
+UPSILoN,proxy5,DSCT,DSCT,61,87.14285714285714
+UPSILoN,proxy5,DSCT,EA,3,4.285714285714286
+UPSILoN,proxy5,DSCT,EW,0,0.0
+UPSILoN,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
+UPSILoN,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
+UPSILoN,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
+UPSILoN,proxy5,DSCT,NonVar,6,8.571428571428571
+UPSILoN,proxy5,DSCT,RRL_d,0,0.0
+UPSILoN,proxy5,DSCT,RRL_e,0,0.0
+UPSILoN,proxy5,DSCT,RRab,0,0.0
+UPSILoN,proxy5,DSCT,RRc,0,0.0
+UPSILoN,proxy5,DSCT,T2CEPH,0,0.0
+UPSILoN,raw,RRab,CEPH_1O,4,0.17905102954341987
+UPSILoN,raw,RRab,CEPH_F,47,2.1038495971351834
+UPSILoN,raw,RRab,CEPH_Other,40,1.7905102954341987
+UPSILoN,raw,RRab,DSCT,4,0.17905102954341987
+UPSILoN,raw,RRab,EB_EC,8,0.35810205908683973
+UPSILoN,raw,RRab,EB_ED,18,0.8057296329453895
+UPSILoN,raw,RRab,EB_ESD,25,1.1190689346463742
+UPSILoN,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+UPSILoN,raw,RRab,LPV_SRV_AGB_C,0,0.0
+UPSILoN,raw,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
+UPSILoN,raw,RRab,NonVar,22,0.9847806624888094
+UPSILoN,raw,RRab,RRL_ab,1952,87.3769024171889
+UPSILoN,raw,RRab,RRL_c,29,1.298119964189794
+UPSILoN,raw,RRab,RRL_d,17,0.7609668755595345
+UPSILoN,raw,RRab,RRL_e,5,0.22381378692927484
+UPSILoN,raw,RRab,T2CEPH,59,2.641002685765443
+UPSILoN,raw,RRc,CEPH_1O,6,0.8010680907877169
+UPSILoN,raw,RRc,CEPH_F,0,0.0
+UPSILoN,raw,RRc,CEPH_Other,29,3.871829105473965
+UPSILoN,raw,RRc,DSCT,10,1.335113484646195
+UPSILoN,raw,RRc,EB_EC,52,6.942590120160213
+UPSILoN,raw,RRc,EB_ED,14,1.8691588785046729
+UPSILoN,raw,RRc,EB_ESD,10,1.335113484646195
+UPSILoN,raw,RRc,LPV_Mira_AGB_C,0,0.0
+UPSILoN,raw,RRc,LPV_SRV_AGB_C,0,0.0
+UPSILoN,raw,RRc,LPV_SRV_AGB_O,0,0.0
+UPSILoN,raw,RRc,NonVar,16,2.1361815754339117
+UPSILoN,raw,RRc,RRL_ab,18,2.403204272363151
+UPSILoN,raw,RRc,RRL_c,524,69.95994659546061
+UPSILoN,raw,RRc,RRL_d,52,6.942590120160213
+UPSILoN,raw,RRc,RRL_e,16,2.1361815754339117
+UPSILoN,raw,RRc,T2CEPH,2,0.26702269692923897
+UPSILoN,raw,EA,CEPH_1O,1,0.3436426116838488
+UPSILoN,raw,EA,CEPH_F,0,0.0
+UPSILoN,raw,EA,CEPH_Other,0,0.0
+UPSILoN,raw,EA,DSCT,0,0.0
+UPSILoN,raw,EA,EB_EC,0,0.0
+UPSILoN,raw,EA,EB_ED,277,95.18900343642612
+UPSILoN,raw,EA,EB_ESD,13,4.4673539518900345
+UPSILoN,raw,EA,LPV_Mira_AGB_C,0,0.0
+UPSILoN,raw,EA,LPV_SRV_AGB_C,0,0.0
+UPSILoN,raw,EA,LPV_SRV_AGB_O,0,0.0
+UPSILoN,raw,EA,NonVar,0,0.0
+UPSILoN,raw,EA,RRL_ab,0,0.0
+UPSILoN,raw,EA,RRL_c,0,0.0
+UPSILoN,raw,EA,RRL_d,0,0.0
+UPSILoN,raw,EA,RRL_e,0,0.0
+UPSILoN,raw,EA,T2CEPH,0,0.0
+UPSILoN,raw,EW,CEPH_1O,0,0.0
+UPSILoN,raw,EW,CEPH_F,0,0.0
+UPSILoN,raw,EW,CEPH_Other,0,0.0
+UPSILoN,raw,EW,DSCT,141,7.580645161290323
+UPSILoN,raw,EW,EB_EC,1257,67.58064516129032
+UPSILoN,raw,EW,EB_ED,154,8.279569892473118
+UPSILoN,raw,EW,EB_ESD,255,13.709677419354838
+UPSILoN,raw,EW,LPV_Mira_AGB_C,0,0.0
+UPSILoN,raw,EW,LPV_SRV_AGB_C,1,0.053763440860215055
+UPSILoN,raw,EW,LPV_SRV_AGB_O,0,0.0
+UPSILoN,raw,EW,NonVar,34,1.8279569892473118
+UPSILoN,raw,EW,RRL_ab,1,0.053763440860215055
+UPSILoN,raw,EW,RRL_c,12,0.6451612903225806
+UPSILoN,raw,EW,RRL_d,0,0.0
+UPSILoN,raw,EW,RRL_e,4,0.21505376344086022
+UPSILoN,raw,EW,T2CEPH,1,0.053763440860215055
+UPSILoN,raw,DSCT,CEPH_1O,0,0.0
+UPSILoN,raw,DSCT,CEPH_F,0,0.0
+UPSILoN,raw,DSCT,CEPH_Other,0,0.0
+UPSILoN,raw,DSCT,DSCT,61,87.14285714285714
+UPSILoN,raw,DSCT,EB_EC,0,0.0
+UPSILoN,raw,DSCT,EB_ED,3,4.285714285714286
+UPSILoN,raw,DSCT,EB_ESD,0,0.0
+UPSILoN,raw,DSCT,LPV_Mira_AGB_C,0,0.0
+UPSILoN,raw,DSCT,LPV_SRV_AGB_C,0,0.0
+UPSILoN,raw,DSCT,LPV_SRV_AGB_O,0,0.0
+UPSILoN,raw,DSCT,NonVar,6,8.571428571428571
+UPSILoN,raw,DSCT,RRL_ab,0,0.0
+UPSILoN,raw,DSCT,RRL_c,0,0.0
+UPSILoN,raw,DSCT,RRL_d,0,0.0
+UPSILoN,raw,DSCT,RRL_e,0,0.0
+UPSILoN,raw,DSCT,T2CEPH,0,0.0
+Folding at P,primary,RRab,CEPH_1O,2,0.08952551477170993
+Folding at P,primary,RRab,CEPH_F,21,0.9400179051029544
+Folding at P,primary,RRab,CEPH_Other,34,1.521933751119069
+Folding at P,primary,RRab,DSCT,4,0.17905102954341987
+Folding at P,primary,RRab,EB,47,2.1038495971351834
+Folding at P,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Folding at P,primary,RRab,LPV_SRV_AGB_C,0,0.0
+Folding at P,primary,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Folding at P,primary,RRab,NonVar,26,1.1638316920322291
+Folding at P,primary,RRab,RRL_d,16,0.7162041181736795
+Folding at P,primary,RRab,RRL_e,4,0.17905102954341987
+Folding at P,primary,RRab,RRab,1961,87.77976723366159
+Folding at P,primary,RRab,RRc,32,1.432408236347359
+Folding at P,primary,RRab,T2CEPH,85,3.8048343777976723
+Folding at P,primary,RRc,CEPH_1O,3,0.40053404539385845
+Folding at P,primary,RRc,CEPH_F,0,0.0
+Folding at P,primary,RRc,CEPH_Other,27,3.6048064085447264
+Folding at P,primary,RRc,DSCT,10,1.335113484646195
+Folding at P,primary,RRc,EB,75,10.013351134846461
+Folding at P,primary,RRc,LPV_Mira_AGB_C,0,0.0
+Folding at P,primary,RRc,LPV_SRV_AGB_C,0,0.0
+Folding at P,primary,RRc,LPV_SRV_AGB_O,0,0.0
+Folding at P,primary,RRc,NonVar,17,2.2696929238985315
+Folding at P,primary,RRc,RRL_d,54,7.209612817089453
+Folding at P,primary,RRc,RRL_e,20,2.67022696929239
+Folding at P,primary,RRc,RRab,16,2.1361815754339117
+Folding at P,primary,RRc,RRc,525,70.09345794392523
+Folding at P,primary,RRc,T2CEPH,2,0.26702269692923897
+Folding at P,primary,EB,CEPH_1O,1,0.046490004649000466
+Folding at P,primary,EB,CEPH_F,0,0.0
+Folding at P,primary,EB,CEPH_Other,1,0.046490004649000466
+Folding at P,primary,EB,DSCT,152,7.066480706648071
+Folding at P,primary,EB,EB,1921,89.3072989307299
+Folding at P,primary,EB,LPV_Mira_AGB_C,0,0.0
+Folding at P,primary,EB,LPV_SRV_AGB_C,2,0.09298000929800093
+Folding at P,primary,EB,LPV_SRV_AGB_O,0,0.0
+Folding at P,primary,EB,NonVar,56,2.603440260344026
+Folding at P,primary,EB,RRL_d,0,0.0
+Folding at P,primary,EB,RRL_e,4,0.18596001859600186
+Folding at P,primary,EB,RRab,1,0.046490004649000466
+Folding at P,primary,EB,RRc,12,0.5578800557880056
+Folding at P,primary,EB,T2CEPH,1,0.046490004649000466
+Folding at P,primary,DSCT,CEPH_1O,0,0.0
+Folding at P,primary,DSCT,CEPH_F,0,0.0
+Folding at P,primary,DSCT,CEPH_Other,0,0.0
+Folding at P,primary,DSCT,DSCT,62,88.57142857142857
+Folding at P,primary,DSCT,EB,2,2.857142857142857
+Folding at P,primary,DSCT,LPV_Mira_AGB_C,0,0.0
+Folding at P,primary,DSCT,LPV_SRV_AGB_C,0,0.0
+Folding at P,primary,DSCT,LPV_SRV_AGB_O,0,0.0
+Folding at P,primary,DSCT,NonVar,6,8.571428571428571
+Folding at P,primary,DSCT,RRL_d,0,0.0
+Folding at P,primary,DSCT,RRL_e,0,0.0
+Folding at P,primary,DSCT,RRab,0,0.0
+Folding at P,primary,DSCT,RRc,0,0.0
+Folding at P,primary,DSCT,T2CEPH,0,0.0
+Folding at P,super,RRL,CEPH_1O,5,0.16761649346295676
+Folding at P,super,RRL,CEPH_F,21,0.7039892725444183
+Folding at P,super,RRL,CEPH_Other,61,2.044921220248072
+Folding at P,super,RRL,DSCT,14,0.46932618169627893
+Folding at P,super,RRL,EB,122,4.089842440496144
+Folding at P,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
+Folding at P,super,RRL,LPV_SRV_AGB_C,0,0.0
+Folding at P,super,RRL,LPV_SRV_AGB_O,1,0.03352329869259135
+Folding at P,super,RRL,NonVar,43,1.441501843781428
+Folding at P,super,RRL,RRL,2628,88.09922896413008
+Folding at P,super,RRL,T2CEPH,87,2.9165269862554477
+Folding at P,super,EB,CEPH_1O,1,0.046490004649000466
+Folding at P,super,EB,CEPH_F,0,0.0
+Folding at P,super,EB,CEPH_Other,1,0.046490004649000466
+Folding at P,super,EB,DSCT,152,7.066480706648071
+Folding at P,super,EB,EB,1921,89.3072989307299
+Folding at P,super,EB,LPV_Mira_AGB_C,0,0.0
+Folding at P,super,EB,LPV_SRV_AGB_C,2,0.09298000929800093
+Folding at P,super,EB,LPV_SRV_AGB_O,0,0.0
+Folding at P,super,EB,NonVar,56,2.603440260344026
+Folding at P,super,EB,RRL,17,0.7903300790330079
+Folding at P,super,EB,T2CEPH,1,0.046490004649000466
+Folding at P,super,DSCT,CEPH_1O,0,0.0
+Folding at P,super,DSCT,CEPH_F,0,0.0
+Folding at P,super,DSCT,CEPH_Other,0,0.0
+Folding at P,super,DSCT,DSCT,62,88.57142857142857
+Folding at P,super,DSCT,EB,2,2.857142857142857
+Folding at P,super,DSCT,LPV_Mira_AGB_C,0,0.0
+Folding at P,super,DSCT,LPV_SRV_AGB_C,0,0.0
+Folding at P,super,DSCT,LPV_SRV_AGB_O,0,0.0
+Folding at P,super,DSCT,NonVar,6,8.571428571428571
+Folding at P,super,DSCT,RRL,0,0.0
+Folding at P,super,DSCT,T2CEPH,0,0.0
+Folding at P,proxy5,RRab,CEPH_1O,2,0.08952551477170993
+Folding at P,proxy5,RRab,CEPH_F,21,0.9400179051029544
+Folding at P,proxy5,RRab,CEPH_Other,34,1.521933751119069
+Folding at P,proxy5,RRab,DSCT,4,0.17905102954341987
+Folding at P,proxy5,RRab,EA,39,1.7457475380483438
+Folding at P,proxy5,RRab,EW,8,0.35810205908683973
+Folding at P,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Folding at P,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
+Folding at P,proxy5,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Folding at P,proxy5,RRab,NonVar,26,1.1638316920322291
+Folding at P,proxy5,RRab,RRL_d,16,0.7162041181736795
+Folding at P,proxy5,RRab,RRL_e,4,0.17905102954341987
+Folding at P,proxy5,RRab,RRab,1961,87.77976723366159
+Folding at P,proxy5,RRab,RRc,32,1.432408236347359
+Folding at P,proxy5,RRab,T2CEPH,85,3.8048343777976723
+Folding at P,proxy5,RRc,CEPH_1O,3,0.40053404539385845
+Folding at P,proxy5,RRc,CEPH_F,0,0.0
+Folding at P,proxy5,RRc,CEPH_Other,27,3.6048064085447264
+Folding at P,proxy5,RRc,DSCT,10,1.335113484646195
+Folding at P,proxy5,RRc,EA,23,3.0707610146862483
+Folding at P,proxy5,RRc,EW,52,6.942590120160213
+Folding at P,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
+Folding at P,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
+Folding at P,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
+Folding at P,proxy5,RRc,NonVar,17,2.2696929238985315
+Folding at P,proxy5,RRc,RRL_d,54,7.209612817089453
+Folding at P,proxy5,RRc,RRL_e,20,2.67022696929239
+Folding at P,proxy5,RRc,RRab,16,2.1361815754339117
+Folding at P,proxy5,RRc,RRc,525,70.09345794392523
+Folding at P,proxy5,RRc,T2CEPH,2,0.26702269692923897
+Folding at P,proxy5,EA,CEPH_1O,1,0.3436426116838488
+Folding at P,proxy5,EA,CEPH_F,0,0.0
+Folding at P,proxy5,EA,CEPH_Other,0,0.0
+Folding at P,proxy5,EA,DSCT,0,0.0
+Folding at P,proxy5,EA,EA,289,99.3127147766323
+Folding at P,proxy5,EA,EW,0,0.0
+Folding at P,proxy5,EA,LPV_Mira_AGB_C,0,0.0
+Folding at P,proxy5,EA,LPV_SRV_AGB_C,0,0.0
+Folding at P,proxy5,EA,LPV_SRV_AGB_O,0,0.0
+Folding at P,proxy5,EA,NonVar,1,0.3436426116838488
+Folding at P,proxy5,EA,RRL_d,0,0.0
+Folding at P,proxy5,EA,RRL_e,0,0.0
+Folding at P,proxy5,EA,RRab,0,0.0
+Folding at P,proxy5,EA,RRc,0,0.0
+Folding at P,proxy5,EA,T2CEPH,0,0.0
+Folding at P,proxy5,EW,CEPH_1O,0,0.0
+Folding at P,proxy5,EW,CEPH_F,0,0.0
+Folding at P,proxy5,EW,CEPH_Other,1,0.053763440860215055
+Folding at P,proxy5,EW,DSCT,152,8.172043010752688
+Folding at P,proxy5,EW,EA,402,21.612903225806452
+Folding at P,proxy5,EW,EW,1230,66.12903225806451
+Folding at P,proxy5,EW,LPV_Mira_AGB_C,0,0.0
+Folding at P,proxy5,EW,LPV_SRV_AGB_C,2,0.10752688172043011
+Folding at P,proxy5,EW,LPV_SRV_AGB_O,0,0.0
+Folding at P,proxy5,EW,NonVar,55,2.956989247311828
+Folding at P,proxy5,EW,RRL_d,0,0.0
+Folding at P,proxy5,EW,RRL_e,4,0.21505376344086022
+Folding at P,proxy5,EW,RRab,1,0.053763440860215055
+Folding at P,proxy5,EW,RRc,12,0.6451612903225806
+Folding at P,proxy5,EW,T2CEPH,1,0.053763440860215055
+Folding at P,proxy5,DSCT,CEPH_1O,0,0.0
+Folding at P,proxy5,DSCT,CEPH_F,0,0.0
+Folding at P,proxy5,DSCT,CEPH_Other,0,0.0
+Folding at P,proxy5,DSCT,DSCT,62,88.57142857142857
+Folding at P,proxy5,DSCT,EA,2,2.857142857142857
+Folding at P,proxy5,DSCT,EW,0,0.0
+Folding at P,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
+Folding at P,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
+Folding at P,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
+Folding at P,proxy5,DSCT,NonVar,6,8.571428571428571
+Folding at P,proxy5,DSCT,RRL_d,0,0.0
+Folding at P,proxy5,DSCT,RRL_e,0,0.0
+Folding at P,proxy5,DSCT,RRab,0,0.0
+Folding at P,proxy5,DSCT,RRc,0,0.0
+Folding at P,proxy5,DSCT,T2CEPH,0,0.0
+Folding at P,raw,RRab,CEPH_1O,2,0.08952551477170993
+Folding at P,raw,RRab,CEPH_F,21,0.9400179051029544
+Folding at P,raw,RRab,CEPH_Other,34,1.521933751119069
+Folding at P,raw,RRab,DSCT,4,0.17905102954341987
+Folding at P,raw,RRab,EB_EC,8,0.35810205908683973
+Folding at P,raw,RRab,EB_ED,15,0.6714413607878246
+Folding at P,raw,RRab,EB_ESD,24,1.0743061772605194
+Folding at P,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Folding at P,raw,RRab,LPV_SRV_AGB_C,0,0.0
+Folding at P,raw,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Folding at P,raw,RRab,NonVar,26,1.1638316920322291
+Folding at P,raw,RRab,RRL_ab,1961,87.77976723366159
+Folding at P,raw,RRab,RRL_c,32,1.432408236347359
+Folding at P,raw,RRab,RRL_d,16,0.7162041181736795
+Folding at P,raw,RRab,RRL_e,4,0.17905102954341987
+Folding at P,raw,RRab,T2CEPH,85,3.8048343777976723
+Folding at P,raw,RRc,CEPH_1O,3,0.40053404539385845
+Folding at P,raw,RRc,CEPH_F,0,0.0
+Folding at P,raw,RRc,CEPH_Other,27,3.6048064085447264
+Folding at P,raw,RRc,DSCT,10,1.335113484646195
+Folding at P,raw,RRc,EB_EC,52,6.942590120160213
+Folding at P,raw,RRc,EB_ED,12,1.6021361815754338
+Folding at P,raw,RRc,EB_ESD,11,1.4686248331108145
+Folding at P,raw,RRc,LPV_Mira_AGB_C,0,0.0
+Folding at P,raw,RRc,LPV_SRV_AGB_C,0,0.0
+Folding at P,raw,RRc,LPV_SRV_AGB_O,0,0.0
+Folding at P,raw,RRc,NonVar,17,2.2696929238985315
+Folding at P,raw,RRc,RRL_ab,16,2.1361815754339117
+Folding at P,raw,RRc,RRL_c,525,70.09345794392523
+Folding at P,raw,RRc,RRL_d,54,7.209612817089453
+Folding at P,raw,RRc,RRL_e,20,2.67022696929239
+Folding at P,raw,RRc,T2CEPH,2,0.26702269692923897
+Folding at P,raw,EA,CEPH_1O,1,0.3436426116838488
+Folding at P,raw,EA,CEPH_F,0,0.0
+Folding at P,raw,EA,CEPH_Other,0,0.0
+Folding at P,raw,EA,DSCT,0,0.0
+Folding at P,raw,EA,EB_EC,0,0.0
+Folding at P,raw,EA,EB_ED,283,97.2508591065292
+Folding at P,raw,EA,EB_ESD,6,2.0618556701030926
+Folding at P,raw,EA,LPV_Mira_AGB_C,0,0.0
+Folding at P,raw,EA,LPV_SRV_AGB_C,0,0.0
+Folding at P,raw,EA,LPV_SRV_AGB_O,0,0.0
+Folding at P,raw,EA,NonVar,1,0.3436426116838488
+Folding at P,raw,EA,RRL_ab,0,0.0
+Folding at P,raw,EA,RRL_c,0,0.0
+Folding at P,raw,EA,RRL_d,0,0.0
+Folding at P,raw,EA,RRL_e,0,0.0
+Folding at P,raw,EA,T2CEPH,0,0.0
+Folding at P,raw,EW,CEPH_1O,0,0.0
+Folding at P,raw,EW,CEPH_F,0,0.0
+Folding at P,raw,EW,CEPH_Other,1,0.053763440860215055
+Folding at P,raw,EW,DSCT,152,8.172043010752688
+Folding at P,raw,EW,EB_EC,1230,66.12903225806451
+Folding at P,raw,EW,EB_ED,145,7.795698924731183
+Folding at P,raw,EW,EB_ESD,257,13.817204301075268
+Folding at P,raw,EW,LPV_Mira_AGB_C,0,0.0
+Folding at P,raw,EW,LPV_SRV_AGB_C,2,0.10752688172043011
+Folding at P,raw,EW,LPV_SRV_AGB_O,0,0.0
+Folding at P,raw,EW,NonVar,55,2.956989247311828
+Folding at P,raw,EW,RRL_ab,1,0.053763440860215055
+Folding at P,raw,EW,RRL_c,12,0.6451612903225806
+Folding at P,raw,EW,RRL_d,0,0.0
+Folding at P,raw,EW,RRL_e,4,0.21505376344086022
+Folding at P,raw,EW,T2CEPH,1,0.053763440860215055
+Folding at P,raw,DSCT,CEPH_1O,0,0.0
+Folding at P,raw,DSCT,CEPH_F,0,0.0
+Folding at P,raw,DSCT,CEPH_Other,0,0.0
+Folding at P,raw,DSCT,DSCT,62,88.57142857142857
+Folding at P,raw,DSCT,EB_EC,0,0.0
+Folding at P,raw,DSCT,EB_ED,2,2.857142857142857
+Folding at P,raw,DSCT,EB_ESD,0,0.0
+Folding at P,raw,DSCT,LPV_Mira_AGB_C,0,0.0
+Folding at P,raw,DSCT,LPV_SRV_AGB_C,0,0.0
+Folding at P,raw,DSCT,LPV_SRV_AGB_O,0,0.0
+Folding at P,raw,DSCT,NonVar,6,8.571428571428571
+Folding at P,raw,DSCT,RRL_ab,0,0.0
+Folding at P,raw,DSCT,RRL_c,0,0.0
+Folding at P,raw,DSCT,RRL_d,0,0.0
+Folding at P,raw,DSCT,RRL_e,0,0.0
+Folding at P,raw,DSCT,T2CEPH,0,0.0
+BIC only,primary,RRab,CEPH_1O,2,0.08952551477170993
+BIC only,primary,RRab,CEPH_F,163,7.2963294538943595
+BIC only,primary,RRab,CEPH_Other,27,1.2085944494180842
+BIC only,primary,RRab,DSCT,4,0.17905102954341987
+BIC only,primary,RRab,EB,84,3.7600716204118174
+BIC only,primary,RRab,LPV_SRV_AGB_C,1,0.044762757385854966
+BIC only,primary,RRab,LPV_SRV_AGB_O,2,0.08952551477170993
+BIC only,primary,RRab,NonVar,25,1.1190689346463742
+BIC only,primary,RRab,RRL_d,15,0.6714413607878246
+BIC only,primary,RRab,RRL_e,4,0.17905102954341987
+BIC only,primary,RRab,RRab,1740,77.88719785138764
+BIC only,primary,RRab,RRc,31,1.387645478961504
+BIC only,primary,RRab,T2CEPH,136,6.087735004476276
+BIC only,primary,RRc,CEPH_1O,3,0.40053404539385845
+BIC only,primary,RRc,CEPH_F,0,0.0
+BIC only,primary,RRc,CEPH_Other,26,3.4712950600801067
+BIC only,primary,RRc,DSCT,10,1.335113484646195
+BIC only,primary,RRc,EB,79,10.54739652870494
+BIC only,primary,RRc,LPV_SRV_AGB_C,0,0.0
+BIC only,primary,RRc,LPV_SRV_AGB_O,0,0.0
+BIC only,primary,RRc,NonVar,16,2.1361815754339117
+BIC only,primary,RRc,RRL_d,47,6.275033377837116
+BIC only,primary,RRc,RRL_e,20,2.67022696929239
+BIC only,primary,RRc,RRab,42,5.607476635514018
+BIC only,primary,RRc,RRc,503,67.1562082777036
+BIC only,primary,RRc,T2CEPH,3,0.40053404539385845
+BIC only,primary,EB,CEPH_1O,1,0.046490004649000466
+BIC only,primary,EB,CEPH_F,0,0.0
+BIC only,primary,EB,CEPH_Other,1,0.046490004649000466
+BIC only,primary,EB,DSCT,137,6.369130636913064
+BIC only,primary,EB,EB,1919,89.2143189214319
+BIC only,primary,EB,LPV_SRV_AGB_C,2,0.09298000929800093
+BIC only,primary,EB,LPV_SRV_AGB_O,0,0.0
+BIC only,primary,EB,NonVar,53,2.4639702463970248
+BIC only,primary,EB,RRL_d,0,0.0
+BIC only,primary,EB,RRL_e,6,0.2789400278940028
+BIC only,primary,EB,RRab,18,0.8368200836820083
+BIC only,primary,EB,RRc,13,0.604370060437006
+BIC only,primary,EB,T2CEPH,1,0.046490004649000466
+BIC only,primary,DSCT,CEPH_1O,0,0.0
+BIC only,primary,DSCT,CEPH_F,0,0.0
+BIC only,primary,DSCT,CEPH_Other,0,0.0
+BIC only,primary,DSCT,DSCT,62,88.57142857142857
+BIC only,primary,DSCT,EB,2,2.857142857142857
+BIC only,primary,DSCT,LPV_SRV_AGB_C,0,0.0
+BIC only,primary,DSCT,LPV_SRV_AGB_O,0,0.0
+BIC only,primary,DSCT,NonVar,6,8.571428571428571
+BIC only,primary,DSCT,RRL_d,0,0.0
+BIC only,primary,DSCT,RRL_e,0,0.0
+BIC only,primary,DSCT,RRab,0,0.0
+BIC only,primary,DSCT,RRc,0,0.0
+BIC only,primary,DSCT,T2CEPH,0,0.0
+BIC only,super,RRL,CEPH_1O,5,0.16761649346295676
+BIC only,super,RRL,CEPH_F,163,5.46429768689239
+BIC only,super,RRL,CEPH_Other,53,1.7767348307073416
+BIC only,super,RRL,DSCT,14,0.46932618169627893
+BIC only,super,RRL,EB,163,5.46429768689239
+BIC only,super,RRL,LPV_SRV_AGB_C,1,0.03352329869259135
+BIC only,super,RRL,LPV_SRV_AGB_O,2,0.0670465973851827
+BIC only,super,RRL,NonVar,41,1.3744552463962454
+BIC only,super,RRL,RRL,2402,80.52296345960443
+BIC only,super,RRL,T2CEPH,139,4.659738518270197
+BIC only,super,EB,CEPH_1O,1,0.046490004649000466
+BIC only,super,EB,CEPH_F,0,0.0
+BIC only,super,EB,CEPH_Other,1,0.046490004649000466
+BIC only,super,EB,DSCT,137,6.369130636913064
+BIC only,super,EB,EB,1919,89.2143189214319
+BIC only,super,EB,LPV_SRV_AGB_C,2,0.09298000929800093
+BIC only,super,EB,LPV_SRV_AGB_O,0,0.0
+BIC only,super,EB,NonVar,53,2.4639702463970248
+BIC only,super,EB,RRL,37,1.720130172013017
+BIC only,super,EB,T2CEPH,1,0.046490004649000466
+BIC only,super,DSCT,CEPH_1O,0,0.0
+BIC only,super,DSCT,CEPH_F,0,0.0
+BIC only,super,DSCT,CEPH_Other,0,0.0
+BIC only,super,DSCT,DSCT,62,88.57142857142857
+BIC only,super,DSCT,EB,2,2.857142857142857
+BIC only,super,DSCT,LPV_SRV_AGB_C,0,0.0
+BIC only,super,DSCT,LPV_SRV_AGB_O,0,0.0
+BIC only,super,DSCT,NonVar,6,8.571428571428571
+BIC only,super,DSCT,RRL,0,0.0
+BIC only,super,DSCT,T2CEPH,0,0.0
+BIC only,proxy5,RRab,CEPH_1O,2,0.08952551477170993
+BIC only,proxy5,RRab,CEPH_F,163,7.2963294538943595
+BIC only,proxy5,RRab,CEPH_Other,27,1.2085944494180842
+BIC only,proxy5,RRab,DSCT,4,0.17905102954341987
+BIC only,proxy5,RRab,EA,77,3.4467323187108327
+BIC only,proxy5,RRab,EW,7,0.3133393017009848
+BIC only,proxy5,RRab,LPV_SRV_AGB_C,1,0.044762757385854966
+BIC only,proxy5,RRab,LPV_SRV_AGB_O,2,0.08952551477170993
+BIC only,proxy5,RRab,NonVar,25,1.1190689346463742
+BIC only,proxy5,RRab,RRL_d,15,0.6714413607878246
+BIC only,proxy5,RRab,RRL_e,4,0.17905102954341987
+BIC only,proxy5,RRab,RRab,1740,77.88719785138764
+BIC only,proxy5,RRab,RRc,31,1.387645478961504
+BIC only,proxy5,RRab,T2CEPH,136,6.087735004476276
+BIC only,proxy5,RRc,CEPH_1O,3,0.40053404539385845
+BIC only,proxy5,RRc,CEPH_F,0,0.0
+BIC only,proxy5,RRc,CEPH_Other,26,3.4712950600801067
+BIC only,proxy5,RRc,DSCT,10,1.335113484646195
+BIC only,proxy5,RRc,EA,28,3.7383177570093458
+BIC only,proxy5,RRc,EW,51,6.809078771695594
+BIC only,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
+BIC only,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
+BIC only,proxy5,RRc,NonVar,16,2.1361815754339117
+BIC only,proxy5,RRc,RRL_d,47,6.275033377837116
+BIC only,proxy5,RRc,RRL_e,20,2.67022696929239
+BIC only,proxy5,RRc,RRab,42,5.607476635514018
+BIC only,proxy5,RRc,RRc,503,67.1562082777036
+BIC only,proxy5,RRc,T2CEPH,3,0.40053404539385845
+BIC only,proxy5,EA,CEPH_1O,1,0.3436426116838488
+BIC only,proxy5,EA,CEPH_F,0,0.0
+BIC only,proxy5,EA,CEPH_Other,0,0.0
+BIC only,proxy5,EA,DSCT,0,0.0
+BIC only,proxy5,EA,EA,289,99.3127147766323
+BIC only,proxy5,EA,EW,0,0.0
+BIC only,proxy5,EA,LPV_SRV_AGB_C,0,0.0
+BIC only,proxy5,EA,LPV_SRV_AGB_O,0,0.0
+BIC only,proxy5,EA,NonVar,1,0.3436426116838488
+BIC only,proxy5,EA,RRL_d,0,0.0
+BIC only,proxy5,EA,RRL_e,0,0.0
+BIC only,proxy5,EA,RRab,0,0.0
+BIC only,proxy5,EA,RRc,0,0.0
+BIC only,proxy5,EA,T2CEPH,0,0.0
+BIC only,proxy5,EW,CEPH_1O,0,0.0
+BIC only,proxy5,EW,CEPH_F,0,0.0
+BIC only,proxy5,EW,CEPH_Other,1,0.053763440860215055
+BIC only,proxy5,EW,DSCT,137,7.365591397849462
+BIC only,proxy5,EW,EA,729,39.193548387096776
+BIC only,proxy5,EW,EW,901,48.44086021505376
+BIC only,proxy5,EW,LPV_SRV_AGB_C,2,0.10752688172043011
+BIC only,proxy5,EW,LPV_SRV_AGB_O,0,0.0
+BIC only,proxy5,EW,NonVar,52,2.795698924731183
+BIC only,proxy5,EW,RRL_d,0,0.0
+BIC only,proxy5,EW,RRL_e,6,0.3225806451612903
+BIC only,proxy5,EW,RRab,18,0.967741935483871
+BIC only,proxy5,EW,RRc,13,0.6989247311827957
+BIC only,proxy5,EW,T2CEPH,1,0.053763440860215055
+BIC only,proxy5,DSCT,CEPH_1O,0,0.0
+BIC only,proxy5,DSCT,CEPH_F,0,0.0
+BIC only,proxy5,DSCT,CEPH_Other,0,0.0
+BIC only,proxy5,DSCT,DSCT,62,88.57142857142857
+BIC only,proxy5,DSCT,EA,2,2.857142857142857
+BIC only,proxy5,DSCT,EW,0,0.0
+BIC only,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
+BIC only,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
+BIC only,proxy5,DSCT,NonVar,6,8.571428571428571
+BIC only,proxy5,DSCT,RRL_d,0,0.0
+BIC only,proxy5,DSCT,RRL_e,0,0.0
+BIC only,proxy5,DSCT,RRab,0,0.0
+BIC only,proxy5,DSCT,RRc,0,0.0
+BIC only,proxy5,DSCT,T2CEPH,0,0.0
+BIC only,raw,RRab,CEPH_1O,2,0.08952551477170993
+BIC only,raw,RRab,CEPH_F,163,7.2963294538943595
+BIC only,raw,RRab,CEPH_Other,27,1.2085944494180842
+BIC only,raw,RRab,DSCT,4,0.17905102954341987
+BIC only,raw,RRab,EB_EC,7,0.3133393017009848
+BIC only,raw,RRab,EB_ED,57,2.551477170993733
+BIC only,raw,RRab,EB_ESD,20,0.8952551477170994
+BIC only,raw,RRab,LPV_SRV_AGB_C,1,0.044762757385854966
+BIC only,raw,RRab,LPV_SRV_AGB_O,2,0.08952551477170993
+BIC only,raw,RRab,NonVar,25,1.1190689346463742
+BIC only,raw,RRab,RRL_ab,1740,77.88719785138764
+BIC only,raw,RRab,RRL_c,31,1.387645478961504
+BIC only,raw,RRab,RRL_d,15,0.6714413607878246
+BIC only,raw,RRab,RRL_e,4,0.17905102954341987
+BIC only,raw,RRab,T2CEPH,136,6.087735004476276
+BIC only,raw,RRc,CEPH_1O,3,0.40053404539385845
+BIC only,raw,RRc,CEPH_F,0,0.0
+BIC only,raw,RRc,CEPH_Other,26,3.4712950600801067
+BIC only,raw,RRc,DSCT,10,1.335113484646195
+BIC only,raw,RRc,EB_EC,51,6.809078771695594
+BIC only,raw,RRc,EB_ED,17,2.2696929238985315
+BIC only,raw,RRc,EB_ESD,11,1.4686248331108145
+BIC only,raw,RRc,LPV_SRV_AGB_C,0,0.0
+BIC only,raw,RRc,LPV_SRV_AGB_O,0,0.0
+BIC only,raw,RRc,NonVar,16,2.1361815754339117
+BIC only,raw,RRc,RRL_ab,42,5.607476635514018
+BIC only,raw,RRc,RRL_c,503,67.1562082777036
+BIC only,raw,RRc,RRL_d,47,6.275033377837116
+BIC only,raw,RRc,RRL_e,20,2.67022696929239
+BIC only,raw,RRc,T2CEPH,3,0.40053404539385845
+BIC only,raw,EA,CEPH_1O,1,0.3436426116838488
+BIC only,raw,EA,CEPH_F,0,0.0
+BIC only,raw,EA,CEPH_Other,0,0.0
+BIC only,raw,EA,DSCT,0,0.0
+BIC only,raw,EA,EB_EC,0,0.0
+BIC only,raw,EA,EB_ED,287,98.62542955326461
+BIC only,raw,EA,EB_ESD,2,0.6872852233676976
+BIC only,raw,EA,LPV_SRV_AGB_C,0,0.0
+BIC only,raw,EA,LPV_SRV_AGB_O,0,0.0
+BIC only,raw,EA,NonVar,1,0.3436426116838488
+BIC only,raw,EA,RRL_ab,0,0.0
+BIC only,raw,EA,RRL_c,0,0.0
+BIC only,raw,EA,RRL_d,0,0.0
+BIC only,raw,EA,RRL_e,0,0.0
+BIC only,raw,EA,T2CEPH,0,0.0
+BIC only,raw,EW,CEPH_1O,0,0.0
+BIC only,raw,EW,CEPH_F,0,0.0
+BIC only,raw,EW,CEPH_Other,1,0.053763440860215055
+BIC only,raw,EW,DSCT,137,7.365591397849462
+BIC only,raw,EW,EB_EC,901,48.44086021505376
+BIC only,raw,EW,EB_ED,345,18.548387096774192
+BIC only,raw,EW,EB_ESD,384,20.64516129032258
+BIC only,raw,EW,LPV_SRV_AGB_C,2,0.10752688172043011
+BIC only,raw,EW,LPV_SRV_AGB_O,0,0.0
+BIC only,raw,EW,NonVar,52,2.795698924731183
+BIC only,raw,EW,RRL_ab,18,0.967741935483871
+BIC only,raw,EW,RRL_c,13,0.6989247311827957
+BIC only,raw,EW,RRL_d,0,0.0
+BIC only,raw,EW,RRL_e,6,0.3225806451612903
+BIC only,raw,EW,T2CEPH,1,0.053763440860215055
+BIC only,raw,DSCT,CEPH_1O,0,0.0
+BIC only,raw,DSCT,CEPH_F,0,0.0
+BIC only,raw,DSCT,CEPH_Other,0,0.0
+BIC only,raw,DSCT,DSCT,62,88.57142857142857
+BIC only,raw,DSCT,EB_EC,0,0.0
+BIC only,raw,DSCT,EB_ED,2,2.857142857142857
+BIC only,raw,DSCT,EB_ESD,0,0.0
+BIC only,raw,DSCT,LPV_SRV_AGB_C,0,0.0
+BIC only,raw,DSCT,LPV_SRV_AGB_O,0,0.0
+BIC only,raw,DSCT,NonVar,6,8.571428571428571
+BIC only,raw,DSCT,RRL_ab,0,0.0
+BIC only,raw,DSCT,RRL_c,0,0.0
+BIC only,raw,DSCT,RRL_d,0,0.0
+BIC only,raw,DSCT,RRL_e,0,0.0
+BIC only,raw,DSCT,T2CEPH,0,0.0
+Linear-fixed,primary,RRab,CEPH_1O,2,0.08952551477170993
+Linear-fixed,primary,RRab,CEPH_F,52,2.3276633840644583
+Linear-fixed,primary,RRab,CEPH_Other,34,1.521933751119069
+Linear-fixed,primary,RRab,DSCT,4,0.17905102954341987
+Linear-fixed,primary,RRab,EB,55,2.4619516562220234
+Linear-fixed,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Linear-fixed,primary,RRab,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,primary,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Linear-fixed,primary,RRab,NonVar,23,1.0295434198746642
+Linear-fixed,primary,RRab,RRL_d,16,0.7162041181736795
+Linear-fixed,primary,RRab,RRL_e,4,0.17905102954341987
+Linear-fixed,primary,RRab,RRab,1909,85.45210384959714
+Linear-fixed,primary,RRab,RRc,32,1.432408236347359
+Linear-fixed,primary,RRab,T2CEPH,101,4.521038495971352
+Linear-fixed,primary,RRc,CEPH_1O,3,0.40053404539385845
+Linear-fixed,primary,RRc,CEPH_F,0,0.0
+Linear-fixed,primary,RRc,CEPH_Other,27,3.6048064085447264
+Linear-fixed,primary,RRc,DSCT,10,1.335113484646195
+Linear-fixed,primary,RRc,EB,81,10.814419225634179
+Linear-fixed,primary,RRc,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,primary,RRc,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,primary,RRc,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,primary,RRc,NonVar,13,1.7356475300400533
+Linear-fixed,primary,RRc,RRL_d,53,7.076101468624833
+Linear-fixed,primary,RRc,RRL_e,20,2.67022696929239
+Linear-fixed,primary,RRc,RRab,21,2.803738317757009
+Linear-fixed,primary,RRc,RRc,519,69.29238985313752
+Linear-fixed,primary,RRc,T2CEPH,2,0.26702269692923897
+Linear-fixed,primary,EB,CEPH_1O,1,0.046490004649000466
+Linear-fixed,primary,EB,CEPH_F,0,0.0
+Linear-fixed,primary,EB,CEPH_Other,1,0.046490004649000466
+Linear-fixed,primary,EB,DSCT,143,6.648070664807067
+Linear-fixed,primary,EB,EB,1930,89.7257089725709
+Linear-fixed,primary,EB,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,primary,EB,LPV_SRV_AGB_C,1,0.046490004649000466
+Linear-fixed,primary,EB,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,primary,EB,NonVar,43,1.99907019990702
+Linear-fixed,primary,EB,RRL_d,0,0.0
+Linear-fixed,primary,EB,RRL_e,5,0.23245002324500233
+Linear-fixed,primary,EB,RRab,13,0.604370060437006
+Linear-fixed,primary,EB,RRc,13,0.604370060437006
+Linear-fixed,primary,EB,T2CEPH,1,0.046490004649000466
+Linear-fixed,primary,DSCT,CEPH_1O,0,0.0
+Linear-fixed,primary,DSCT,CEPH_F,0,0.0
+Linear-fixed,primary,DSCT,CEPH_Other,0,0.0
+Linear-fixed,primary,DSCT,DSCT,62,88.57142857142857
+Linear-fixed,primary,DSCT,EB,2,2.857142857142857
+Linear-fixed,primary,DSCT,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,primary,DSCT,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,primary,DSCT,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,primary,DSCT,NonVar,6,8.571428571428571
+Linear-fixed,primary,DSCT,RRL_d,0,0.0
+Linear-fixed,primary,DSCT,RRL_e,0,0.0
+Linear-fixed,primary,DSCT,RRab,0,0.0
+Linear-fixed,primary,DSCT,RRc,0,0.0
+Linear-fixed,primary,DSCT,T2CEPH,0,0.0
+Linear-fixed,super,RRL,CEPH_1O,5,0.16761649346295676
+Linear-fixed,super,RRL,CEPH_F,52,1.7432115320147503
+Linear-fixed,super,RRL,CEPH_Other,61,2.044921220248072
+Linear-fixed,super,RRL,DSCT,14,0.46932618169627893
+Linear-fixed,super,RRL,EB,136,4.5591686221924235
+Linear-fixed,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
+Linear-fixed,super,RRL,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,super,RRL,LPV_SRV_AGB_O,1,0.03352329869259135
+Linear-fixed,super,RRL,NonVar,36,1.2068387529332887
+Linear-fixed,super,RRL,RRL,2574,86.28897083473014
+Linear-fixed,super,RRL,T2CEPH,103,3.4528997653369093
+Linear-fixed,super,EB,CEPH_1O,1,0.046490004649000466
+Linear-fixed,super,EB,CEPH_F,0,0.0
+Linear-fixed,super,EB,CEPH_Other,1,0.046490004649000466
+Linear-fixed,super,EB,DSCT,143,6.648070664807067
+Linear-fixed,super,EB,EB,1930,89.7257089725709
+Linear-fixed,super,EB,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,super,EB,LPV_SRV_AGB_C,1,0.046490004649000466
+Linear-fixed,super,EB,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,super,EB,NonVar,43,1.99907019990702
+Linear-fixed,super,EB,RRL,31,1.4411901441190145
+Linear-fixed,super,EB,T2CEPH,1,0.046490004649000466
+Linear-fixed,super,DSCT,CEPH_1O,0,0.0
+Linear-fixed,super,DSCT,CEPH_F,0,0.0
+Linear-fixed,super,DSCT,CEPH_Other,0,0.0
+Linear-fixed,super,DSCT,DSCT,62,88.57142857142857
+Linear-fixed,super,DSCT,EB,2,2.857142857142857
+Linear-fixed,super,DSCT,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,super,DSCT,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,super,DSCT,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,super,DSCT,NonVar,6,8.571428571428571
+Linear-fixed,super,DSCT,RRL,0,0.0
+Linear-fixed,super,DSCT,T2CEPH,0,0.0
+Linear-fixed,proxy5,RRab,CEPH_1O,2,0.08952551477170993
+Linear-fixed,proxy5,RRab,CEPH_F,52,2.3276633840644583
+Linear-fixed,proxy5,RRab,CEPH_Other,34,1.521933751119069
+Linear-fixed,proxy5,RRab,DSCT,4,0.17905102954341987
+Linear-fixed,proxy5,RRab,EA,47,2.1038495971351834
+Linear-fixed,proxy5,RRab,EW,8,0.35810205908683973
+Linear-fixed,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Linear-fixed,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,proxy5,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Linear-fixed,proxy5,RRab,NonVar,23,1.0295434198746642
+Linear-fixed,proxy5,RRab,RRL_d,16,0.7162041181736795
+Linear-fixed,proxy5,RRab,RRL_e,4,0.17905102954341987
+Linear-fixed,proxy5,RRab,RRab,1909,85.45210384959714
+Linear-fixed,proxy5,RRab,RRc,32,1.432408236347359
+Linear-fixed,proxy5,RRab,T2CEPH,101,4.521038495971352
+Linear-fixed,proxy5,RRc,CEPH_1O,3,0.40053404539385845
+Linear-fixed,proxy5,RRc,CEPH_F,0,0.0
+Linear-fixed,proxy5,RRc,CEPH_Other,27,3.6048064085447264
+Linear-fixed,proxy5,RRc,DSCT,10,1.335113484646195
+Linear-fixed,proxy5,RRc,EA,30,4.005340453938585
+Linear-fixed,proxy5,RRc,EW,51,6.809078771695594
+Linear-fixed,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,proxy5,RRc,NonVar,13,1.7356475300400533
+Linear-fixed,proxy5,RRc,RRL_d,53,7.076101468624833
+Linear-fixed,proxy5,RRc,RRL_e,20,2.67022696929239
+Linear-fixed,proxy5,RRc,RRab,21,2.803738317757009
+Linear-fixed,proxy5,RRc,RRc,519,69.29238985313752
+Linear-fixed,proxy5,RRc,T2CEPH,2,0.26702269692923897
+Linear-fixed,proxy5,EA,CEPH_1O,1,0.3436426116838488
+Linear-fixed,proxy5,EA,CEPH_F,0,0.0
+Linear-fixed,proxy5,EA,CEPH_Other,0,0.0
+Linear-fixed,proxy5,EA,DSCT,0,0.0
+Linear-fixed,proxy5,EA,EA,290,99.65635738831615
+Linear-fixed,proxy5,EA,EW,0,0.0
+Linear-fixed,proxy5,EA,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,proxy5,EA,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,proxy5,EA,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,proxy5,EA,NonVar,0,0.0
+Linear-fixed,proxy5,EA,RRL_d,0,0.0
+Linear-fixed,proxy5,EA,RRL_e,0,0.0
+Linear-fixed,proxy5,EA,RRab,0,0.0
+Linear-fixed,proxy5,EA,RRc,0,0.0
+Linear-fixed,proxy5,EA,T2CEPH,0,0.0
+Linear-fixed,proxy5,EW,CEPH_1O,0,0.0
+Linear-fixed,proxy5,EW,CEPH_F,0,0.0
+Linear-fixed,proxy5,EW,CEPH_Other,1,0.053763440860215055
+Linear-fixed,proxy5,EW,DSCT,143,7.688172043010753
+Linear-fixed,proxy5,EW,EA,701,37.68817204301075
+Linear-fixed,proxy5,EW,EW,939,50.483870967741936
+Linear-fixed,proxy5,EW,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,proxy5,EW,LPV_SRV_AGB_C,1,0.053763440860215055
+Linear-fixed,proxy5,EW,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,proxy5,EW,NonVar,43,2.3118279569892475
+Linear-fixed,proxy5,EW,RRL_d,0,0.0
+Linear-fixed,proxy5,EW,RRL_e,5,0.26881720430107525
+Linear-fixed,proxy5,EW,RRab,13,0.6989247311827957
+Linear-fixed,proxy5,EW,RRc,13,0.6989247311827957
+Linear-fixed,proxy5,EW,T2CEPH,1,0.053763440860215055
+Linear-fixed,proxy5,DSCT,CEPH_1O,0,0.0
+Linear-fixed,proxy5,DSCT,CEPH_F,0,0.0
+Linear-fixed,proxy5,DSCT,CEPH_Other,0,0.0
+Linear-fixed,proxy5,DSCT,DSCT,62,88.57142857142857
+Linear-fixed,proxy5,DSCT,EA,2,2.857142857142857
+Linear-fixed,proxy5,DSCT,EW,0,0.0
+Linear-fixed,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,proxy5,DSCT,NonVar,6,8.571428571428571
+Linear-fixed,proxy5,DSCT,RRL_d,0,0.0
+Linear-fixed,proxy5,DSCT,RRL_e,0,0.0
+Linear-fixed,proxy5,DSCT,RRab,0,0.0
+Linear-fixed,proxy5,DSCT,RRc,0,0.0
+Linear-fixed,proxy5,DSCT,T2CEPH,0,0.0
+Linear-fixed,raw,RRab,CEPH_1O,2,0.08952551477170993
+Linear-fixed,raw,RRab,CEPH_F,52,2.3276633840644583
+Linear-fixed,raw,RRab,CEPH_Other,34,1.521933751119069
+Linear-fixed,raw,RRab,DSCT,4,0.17905102954341987
+Linear-fixed,raw,RRab,EB_EC,8,0.35810205908683973
+Linear-fixed,raw,RRab,EB_ED,23,1.0295434198746642
+Linear-fixed,raw,RRab,EB_ESD,24,1.0743061772605194
+Linear-fixed,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Linear-fixed,raw,RRab,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,raw,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Linear-fixed,raw,RRab,NonVar,23,1.0295434198746642
+Linear-fixed,raw,RRab,RRL_ab,1909,85.45210384959714
+Linear-fixed,raw,RRab,RRL_c,32,1.432408236347359
+Linear-fixed,raw,RRab,RRL_d,16,0.7162041181736795
+Linear-fixed,raw,RRab,RRL_e,4,0.17905102954341987
+Linear-fixed,raw,RRab,T2CEPH,101,4.521038495971352
+Linear-fixed,raw,RRc,CEPH_1O,3,0.40053404539385845
+Linear-fixed,raw,RRc,CEPH_F,0,0.0
+Linear-fixed,raw,RRc,CEPH_Other,27,3.6048064085447264
+Linear-fixed,raw,RRc,DSCT,10,1.335113484646195
+Linear-fixed,raw,RRc,EB_EC,51,6.809078771695594
+Linear-fixed,raw,RRc,EB_ED,19,2.5367156208277706
+Linear-fixed,raw,RRc,EB_ESD,11,1.4686248331108145
+Linear-fixed,raw,RRc,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,raw,RRc,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,raw,RRc,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,raw,RRc,NonVar,13,1.7356475300400533
+Linear-fixed,raw,RRc,RRL_ab,21,2.803738317757009
+Linear-fixed,raw,RRc,RRL_c,519,69.29238985313752
+Linear-fixed,raw,RRc,RRL_d,53,7.076101468624833
+Linear-fixed,raw,RRc,RRL_e,20,2.67022696929239
+Linear-fixed,raw,RRc,T2CEPH,2,0.26702269692923897
+Linear-fixed,raw,EA,CEPH_1O,1,0.3436426116838488
+Linear-fixed,raw,EA,CEPH_F,0,0.0
+Linear-fixed,raw,EA,CEPH_Other,0,0.0
+Linear-fixed,raw,EA,DSCT,0,0.0
+Linear-fixed,raw,EA,EB_EC,0,0.0
+Linear-fixed,raw,EA,EB_ED,286,98.28178694158076
+Linear-fixed,raw,EA,EB_ESD,4,1.3745704467353952
+Linear-fixed,raw,EA,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,raw,EA,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,raw,EA,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,raw,EA,NonVar,0,0.0
+Linear-fixed,raw,EA,RRL_ab,0,0.0
+Linear-fixed,raw,EA,RRL_c,0,0.0
+Linear-fixed,raw,EA,RRL_d,0,0.0
+Linear-fixed,raw,EA,RRL_e,0,0.0
+Linear-fixed,raw,EA,T2CEPH,0,0.0
+Linear-fixed,raw,EW,CEPH_1O,0,0.0
+Linear-fixed,raw,EW,CEPH_F,0,0.0
+Linear-fixed,raw,EW,CEPH_Other,1,0.053763440860215055
+Linear-fixed,raw,EW,DSCT,143,7.688172043010753
+Linear-fixed,raw,EW,EB_EC,939,50.483870967741936
+Linear-fixed,raw,EW,EB_ED,347,18.655913978494624
+Linear-fixed,raw,EW,EB_ESD,354,19.032258064516128
+Linear-fixed,raw,EW,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,raw,EW,LPV_SRV_AGB_C,1,0.053763440860215055
+Linear-fixed,raw,EW,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,raw,EW,NonVar,43,2.3118279569892475
+Linear-fixed,raw,EW,RRL_ab,13,0.6989247311827957
+Linear-fixed,raw,EW,RRL_c,13,0.6989247311827957
+Linear-fixed,raw,EW,RRL_d,0,0.0
+Linear-fixed,raw,EW,RRL_e,5,0.26881720430107525
+Linear-fixed,raw,EW,T2CEPH,1,0.053763440860215055
+Linear-fixed,raw,DSCT,CEPH_1O,0,0.0
+Linear-fixed,raw,DSCT,CEPH_F,0,0.0
+Linear-fixed,raw,DSCT,CEPH_Other,0,0.0
+Linear-fixed,raw,DSCT,DSCT,62,88.57142857142857
+Linear-fixed,raw,DSCT,EB_EC,0,0.0
+Linear-fixed,raw,DSCT,EB_ED,2,2.857142857142857
+Linear-fixed,raw,DSCT,EB_ESD,0,0.0
+Linear-fixed,raw,DSCT,LPV_Mira_AGB_C,0,0.0
+Linear-fixed,raw,DSCT,LPV_SRV_AGB_C,0,0.0
+Linear-fixed,raw,DSCT,LPV_SRV_AGB_O,0,0.0
+Linear-fixed,raw,DSCT,NonVar,6,8.571428571428571
+Linear-fixed,raw,DSCT,RRL_ab,0,0.0
+Linear-fixed,raw,DSCT,RRL_c,0,0.0
+Linear-fixed,raw,DSCT,RRL_d,0,0.0
+Linear-fixed,raw,DSCT,RRL_e,0,0.0
+Linear-fixed,raw,DSCT,T2CEPH,0,0.0
+Linear-CV,primary,RRab,CEPH_1O,2,0.08952551477170993
+Linear-CV,primary,RRab,CEPH_F,21,0.9400179051029544
+Linear-CV,primary,RRab,CEPH_Other,34,1.521933751119069
+Linear-CV,primary,RRab,DSCT,4,0.17905102954341987
+Linear-CV,primary,RRab,EB,51,2.2829006266786034
+Linear-CV,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Linear-CV,primary,RRab,LPV_SRV_AGB_C,0,0.0
+Linear-CV,primary,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Linear-CV,primary,RRab,NonVar,23,1.0295434198746642
+Linear-CV,primary,RRab,RRL_d,16,0.7162041181736795
+Linear-CV,primary,RRab,RRL_e,4,0.17905102954341987
+Linear-CV,primary,RRab,RRab,1957,87.60071620411817
+Linear-CV,primary,RRab,RRc,32,1.432408236347359
+Linear-CV,primary,RRab,T2CEPH,88,3.9391226499552374
+Linear-CV,primary,RRc,CEPH_1O,3,0.40053404539385845
+Linear-CV,primary,RRc,CEPH_F,0,0.0
+Linear-CV,primary,RRc,CEPH_Other,27,3.6048064085447264
+Linear-CV,primary,RRc,DSCT,10,1.335113484646195
+Linear-CV,primary,RRc,EB,86,11.481975967957275
+Linear-CV,primary,RRc,LPV_Mira_AGB_C,0,0.0
+Linear-CV,primary,RRc,LPV_SRV_AGB_C,0,0.0
+Linear-CV,primary,RRc,LPV_SRV_AGB_O,0,0.0
+Linear-CV,primary,RRc,NonVar,14,1.8691588785046729
+Linear-CV,primary,RRc,RRL_d,53,7.076101468624833
+Linear-CV,primary,RRc,RRL_e,20,2.67022696929239
+Linear-CV,primary,RRc,RRab,48,6.408544726301735
+Linear-CV,primary,RRc,RRc,485,64.75300400534046
+Linear-CV,primary,RRc,T2CEPH,3,0.40053404539385845
+Linear-CV,primary,EB,CEPH_1O,1,0.046490004649000466
+Linear-CV,primary,EB,CEPH_F,0,0.0
+Linear-CV,primary,EB,CEPH_Other,1,0.046490004649000466
+Linear-CV,primary,EB,DSCT,139,6.462110646211064
+Linear-CV,primary,EB,EB,1944,90.3765690376569
+Linear-CV,primary,EB,LPV_Mira_AGB_C,0,0.0
+Linear-CV,primary,EB,LPV_SRV_AGB_C,2,0.09298000929800093
+Linear-CV,primary,EB,LPV_SRV_AGB_O,1,0.046490004649000466
+Linear-CV,primary,EB,NonVar,28,1.301720130172013
+Linear-CV,primary,EB,RRL_d,0,0.0
+Linear-CV,primary,EB,RRL_e,6,0.2789400278940028
+Linear-CV,primary,EB,RRab,15,0.697350069735007
+Linear-CV,primary,EB,RRc,13,0.604370060437006
+Linear-CV,primary,EB,T2CEPH,1,0.046490004649000466
+Linear-CV,primary,DSCT,CEPH_1O,0,0.0
+Linear-CV,primary,DSCT,CEPH_F,0,0.0
+Linear-CV,primary,DSCT,CEPH_Other,0,0.0
+Linear-CV,primary,DSCT,DSCT,62,88.57142857142857
+Linear-CV,primary,DSCT,EB,2,2.857142857142857
+Linear-CV,primary,DSCT,LPV_Mira_AGB_C,0,0.0
+Linear-CV,primary,DSCT,LPV_SRV_AGB_C,0,0.0
+Linear-CV,primary,DSCT,LPV_SRV_AGB_O,0,0.0
+Linear-CV,primary,DSCT,NonVar,6,8.571428571428571
+Linear-CV,primary,DSCT,RRL_d,0,0.0
+Linear-CV,primary,DSCT,RRL_e,0,0.0
+Linear-CV,primary,DSCT,RRab,0,0.0
+Linear-CV,primary,DSCT,RRc,0,0.0
+Linear-CV,primary,DSCT,T2CEPH,0,0.0
+Linear-CV,super,RRL,CEPH_1O,5,0.16761649346295676
+Linear-CV,super,RRL,CEPH_F,21,0.7039892725444183
+Linear-CV,super,RRL,CEPH_Other,61,2.044921220248072
+Linear-CV,super,RRL,DSCT,14,0.46932618169627893
+Linear-CV,super,RRL,EB,137,4.592691920885015
+Linear-CV,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
+Linear-CV,super,RRL,LPV_SRV_AGB_C,0,0.0
+Linear-CV,super,RRL,LPV_SRV_AGB_O,1,0.03352329869259135
+Linear-CV,super,RRL,NonVar,37,1.24036205162588
+Linear-CV,super,RRL,RRL,2615,87.66342608112639
+Linear-CV,super,RRL,T2CEPH,91,3.050620181025813
+Linear-CV,super,EB,CEPH_1O,1,0.046490004649000466
+Linear-CV,super,EB,CEPH_F,0,0.0
+Linear-CV,super,EB,CEPH_Other,1,0.046490004649000466
+Linear-CV,super,EB,DSCT,139,6.462110646211064
+Linear-CV,super,EB,EB,1944,90.3765690376569
+Linear-CV,super,EB,LPV_Mira_AGB_C,0,0.0
+Linear-CV,super,EB,LPV_SRV_AGB_C,2,0.09298000929800093
+Linear-CV,super,EB,LPV_SRV_AGB_O,1,0.046490004649000466
+Linear-CV,super,EB,NonVar,28,1.301720130172013
+Linear-CV,super,EB,RRL,34,1.5806601580660158
+Linear-CV,super,EB,T2CEPH,1,0.046490004649000466
+Linear-CV,super,DSCT,CEPH_1O,0,0.0
+Linear-CV,super,DSCT,CEPH_F,0,0.0
+Linear-CV,super,DSCT,CEPH_Other,0,0.0
+Linear-CV,super,DSCT,DSCT,62,88.57142857142857
+Linear-CV,super,DSCT,EB,2,2.857142857142857
+Linear-CV,super,DSCT,LPV_Mira_AGB_C,0,0.0
+Linear-CV,super,DSCT,LPV_SRV_AGB_C,0,0.0
+Linear-CV,super,DSCT,LPV_SRV_AGB_O,0,0.0
+Linear-CV,super,DSCT,NonVar,6,8.571428571428571
+Linear-CV,super,DSCT,RRL,0,0.0
+Linear-CV,super,DSCT,T2CEPH,0,0.0
+Linear-CV,proxy5,RRab,CEPH_1O,2,0.08952551477170993
+Linear-CV,proxy5,RRab,CEPH_F,21,0.9400179051029544
+Linear-CV,proxy5,RRab,CEPH_Other,34,1.521933751119069
+Linear-CV,proxy5,RRab,DSCT,4,0.17905102954341987
+Linear-CV,proxy5,RRab,EA,44,1.9695613249776187
+Linear-CV,proxy5,RRab,EW,7,0.3133393017009848
+Linear-CV,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Linear-CV,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
+Linear-CV,proxy5,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Linear-CV,proxy5,RRab,NonVar,23,1.0295434198746642
+Linear-CV,proxy5,RRab,RRL_d,16,0.7162041181736795
+Linear-CV,proxy5,RRab,RRL_e,4,0.17905102954341987
+Linear-CV,proxy5,RRab,RRab,1957,87.60071620411817
+Linear-CV,proxy5,RRab,RRc,32,1.432408236347359
+Linear-CV,proxy5,RRab,T2CEPH,88,3.9391226499552374
+Linear-CV,proxy5,RRc,CEPH_1O,3,0.40053404539385845
+Linear-CV,proxy5,RRc,CEPH_F,0,0.0
+Linear-CV,proxy5,RRc,CEPH_Other,27,3.6048064085447264
+Linear-CV,proxy5,RRc,DSCT,10,1.335113484646195
+Linear-CV,proxy5,RRc,EA,51,6.809078771695594
+Linear-CV,proxy5,RRc,EW,35,4.672897196261682
+Linear-CV,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
+Linear-CV,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
+Linear-CV,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
+Linear-CV,proxy5,RRc,NonVar,14,1.8691588785046729
+Linear-CV,proxy5,RRc,RRL_d,53,7.076101468624833
+Linear-CV,proxy5,RRc,RRL_e,20,2.67022696929239
+Linear-CV,proxy5,RRc,RRab,48,6.408544726301735
+Linear-CV,proxy5,RRc,RRc,485,64.75300400534046
+Linear-CV,proxy5,RRc,T2CEPH,3,0.40053404539385845
+Linear-CV,proxy5,EA,CEPH_1O,1,0.3436426116838488
+Linear-CV,proxy5,EA,CEPH_F,0,0.0
+Linear-CV,proxy5,EA,CEPH_Other,0,0.0
+Linear-CV,proxy5,EA,DSCT,0,0.0
+Linear-CV,proxy5,EA,EA,290,99.65635738831615
+Linear-CV,proxy5,EA,EW,0,0.0
+Linear-CV,proxy5,EA,LPV_Mira_AGB_C,0,0.0
+Linear-CV,proxy5,EA,LPV_SRV_AGB_C,0,0.0
+Linear-CV,proxy5,EA,LPV_SRV_AGB_O,0,0.0
+Linear-CV,proxy5,EA,NonVar,0,0.0
+Linear-CV,proxy5,EA,RRL_d,0,0.0
+Linear-CV,proxy5,EA,RRL_e,0,0.0
+Linear-CV,proxy5,EA,RRab,0,0.0
+Linear-CV,proxy5,EA,RRc,0,0.0
+Linear-CV,proxy5,EA,T2CEPH,0,0.0
+Linear-CV,proxy5,EW,CEPH_1O,0,0.0
+Linear-CV,proxy5,EW,CEPH_F,0,0.0
+Linear-CV,proxy5,EW,CEPH_Other,1,0.053763440860215055
+Linear-CV,proxy5,EW,DSCT,139,7.473118279569892
+Linear-CV,proxy5,EW,EA,1028,55.26881720430107
+Linear-CV,proxy5,EW,EW,626,33.655913978494624
+Linear-CV,proxy5,EW,LPV_Mira_AGB_C,0,0.0
+Linear-CV,proxy5,EW,LPV_SRV_AGB_C,2,0.10752688172043011
+Linear-CV,proxy5,EW,LPV_SRV_AGB_O,1,0.053763440860215055
+Linear-CV,proxy5,EW,NonVar,28,1.5053763440860215
+Linear-CV,proxy5,EW,RRL_d,0,0.0
+Linear-CV,proxy5,EW,RRL_e,6,0.3225806451612903
+Linear-CV,proxy5,EW,RRab,15,0.8064516129032258
+Linear-CV,proxy5,EW,RRc,13,0.6989247311827957
+Linear-CV,proxy5,EW,T2CEPH,1,0.053763440860215055
+Linear-CV,proxy5,DSCT,CEPH_1O,0,0.0
+Linear-CV,proxy5,DSCT,CEPH_F,0,0.0
+Linear-CV,proxy5,DSCT,CEPH_Other,0,0.0
+Linear-CV,proxy5,DSCT,DSCT,62,88.57142857142857
+Linear-CV,proxy5,DSCT,EA,2,2.857142857142857
+Linear-CV,proxy5,DSCT,EW,0,0.0
+Linear-CV,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
+Linear-CV,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
+Linear-CV,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
+Linear-CV,proxy5,DSCT,NonVar,6,8.571428571428571
+Linear-CV,proxy5,DSCT,RRL_d,0,0.0
+Linear-CV,proxy5,DSCT,RRL_e,0,0.0
+Linear-CV,proxy5,DSCT,RRab,0,0.0
+Linear-CV,proxy5,DSCT,RRc,0,0.0
+Linear-CV,proxy5,DSCT,T2CEPH,0,0.0
+Linear-CV,raw,RRab,CEPH_1O,2,0.08952551477170993
+Linear-CV,raw,RRab,CEPH_F,21,0.9400179051029544
+Linear-CV,raw,RRab,CEPH_Other,34,1.521933751119069
+Linear-CV,raw,RRab,DSCT,4,0.17905102954341987
+Linear-CV,raw,RRab,EB_EC,7,0.3133393017009848
+Linear-CV,raw,RRab,EB_ED,21,0.9400179051029544
+Linear-CV,raw,RRab,EB_ESD,23,1.0295434198746642
+Linear-CV,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Linear-CV,raw,RRab,LPV_SRV_AGB_C,0,0.0
+Linear-CV,raw,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Linear-CV,raw,RRab,NonVar,23,1.0295434198746642
+Linear-CV,raw,RRab,RRL_ab,1957,87.60071620411817
+Linear-CV,raw,RRab,RRL_c,32,1.432408236347359
+Linear-CV,raw,RRab,RRL_d,16,0.7162041181736795
+Linear-CV,raw,RRab,RRL_e,4,0.17905102954341987
+Linear-CV,raw,RRab,T2CEPH,88,3.9391226499552374
+Linear-CV,raw,RRc,CEPH_1O,3,0.40053404539385845
+Linear-CV,raw,RRc,CEPH_F,0,0.0
+Linear-CV,raw,RRc,CEPH_Other,27,3.6048064085447264
+Linear-CV,raw,RRc,DSCT,10,1.335113484646195
+Linear-CV,raw,RRc,EB_EC,35,4.672897196261682
+Linear-CV,raw,RRc,EB_ED,31,4.138851802403204
+Linear-CV,raw,RRc,EB_ESD,20,2.67022696929239
+Linear-CV,raw,RRc,LPV_Mira_AGB_C,0,0.0
+Linear-CV,raw,RRc,LPV_SRV_AGB_C,0,0.0
+Linear-CV,raw,RRc,LPV_SRV_AGB_O,0,0.0
+Linear-CV,raw,RRc,NonVar,14,1.8691588785046729
+Linear-CV,raw,RRc,RRL_ab,48,6.408544726301735
+Linear-CV,raw,RRc,RRL_c,485,64.75300400534046
+Linear-CV,raw,RRc,RRL_d,53,7.076101468624833
+Linear-CV,raw,RRc,RRL_e,20,2.67022696929239
+Linear-CV,raw,RRc,T2CEPH,3,0.40053404539385845
+Linear-CV,raw,EA,CEPH_1O,1,0.3436426116838488
+Linear-CV,raw,EA,CEPH_F,0,0.0
+Linear-CV,raw,EA,CEPH_Other,0,0.0
+Linear-CV,raw,EA,DSCT,0,0.0
+Linear-CV,raw,EA,EB_EC,0,0.0
+Linear-CV,raw,EA,EB_ED,287,98.62542955326461
+Linear-CV,raw,EA,EB_ESD,3,1.0309278350515463
+Linear-CV,raw,EA,LPV_Mira_AGB_C,0,0.0
+Linear-CV,raw,EA,LPV_SRV_AGB_C,0,0.0
+Linear-CV,raw,EA,LPV_SRV_AGB_O,0,0.0
+Linear-CV,raw,EA,NonVar,0,0.0
+Linear-CV,raw,EA,RRL_ab,0,0.0
+Linear-CV,raw,EA,RRL_c,0,0.0
+Linear-CV,raw,EA,RRL_d,0,0.0
+Linear-CV,raw,EA,RRL_e,0,0.0
+Linear-CV,raw,EA,T2CEPH,0,0.0
+Linear-CV,raw,EW,CEPH_1O,0,0.0
+Linear-CV,raw,EW,CEPH_F,0,0.0
+Linear-CV,raw,EW,CEPH_Other,1,0.053763440860215055
+Linear-CV,raw,EW,DSCT,139,7.473118279569892
+Linear-CV,raw,EW,EB_EC,626,33.655913978494624
+Linear-CV,raw,EW,EB_ED,511,27.473118279569892
+Linear-CV,raw,EW,EB_ESD,517,27.795698924731184
+Linear-CV,raw,EW,LPV_Mira_AGB_C,0,0.0
+Linear-CV,raw,EW,LPV_SRV_AGB_C,2,0.10752688172043011
+Linear-CV,raw,EW,LPV_SRV_AGB_O,1,0.053763440860215055
+Linear-CV,raw,EW,NonVar,28,1.5053763440860215
+Linear-CV,raw,EW,RRL_ab,15,0.8064516129032258
+Linear-CV,raw,EW,RRL_c,13,0.6989247311827957
+Linear-CV,raw,EW,RRL_d,0,0.0
+Linear-CV,raw,EW,RRL_e,6,0.3225806451612903
+Linear-CV,raw,EW,T2CEPH,1,0.053763440860215055
+Linear-CV,raw,DSCT,CEPH_1O,0,0.0
+Linear-CV,raw,DSCT,CEPH_F,0,0.0
+Linear-CV,raw,DSCT,CEPH_Other,0,0.0
+Linear-CV,raw,DSCT,DSCT,62,88.57142857142857
+Linear-CV,raw,DSCT,EB_EC,0,0.0
+Linear-CV,raw,DSCT,EB_ED,2,2.857142857142857
+Linear-CV,raw,DSCT,EB_ESD,0,0.0
+Linear-CV,raw,DSCT,LPV_Mira_AGB_C,0,0.0
+Linear-CV,raw,DSCT,LPV_SRV_AGB_C,0,0.0
+Linear-CV,raw,DSCT,LPV_SRV_AGB_O,0,0.0
+Linear-CV,raw,DSCT,NonVar,6,8.571428571428571
+Linear-CV,raw,DSCT,RRL_ab,0,0.0
+Linear-CV,raw,DSCT,RRL_c,0,0.0
+Linear-CV,raw,DSCT,RRL_d,0,0.0
+Linear-CV,raw,DSCT,RRL_e,0,0.0
+Linear-CV,raw,DSCT,T2CEPH,0,0.0
+Boost-full,primary,RRab,CEPH_1O,2,0.08952551477170993
+Boost-full,primary,RRab,CEPH_F,21,0.9400179051029544
+Boost-full,primary,RRab,CEPH_Other,34,1.521933751119069
+Boost-full,primary,RRab,DSCT,4,0.17905102954341987
+Boost-full,primary,RRab,EB,47,2.1038495971351834
+Boost-full,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Boost-full,primary,RRab,LPV_SRV_AGB_C,0,0.0
+Boost-full,primary,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Boost-full,primary,RRab,NonVar,26,1.1638316920322291
+Boost-full,primary,RRab,RRL_d,16,0.7162041181736795
+Boost-full,primary,RRab,RRL_e,4,0.17905102954341987
+Boost-full,primary,RRab,RRab,1961,87.77976723366159
+Boost-full,primary,RRab,RRc,32,1.432408236347359
+Boost-full,primary,RRab,T2CEPH,85,3.8048343777976723
+Boost-full,primary,RRc,CEPH_1O,3,0.40053404539385845
+Boost-full,primary,RRc,CEPH_F,0,0.0
+Boost-full,primary,RRc,CEPH_Other,27,3.6048064085447264
+Boost-full,primary,RRc,DSCT,10,1.335113484646195
+Boost-full,primary,RRc,EB,75,10.013351134846461
+Boost-full,primary,RRc,LPV_Mira_AGB_C,0,0.0
+Boost-full,primary,RRc,LPV_SRV_AGB_C,0,0.0
+Boost-full,primary,RRc,LPV_SRV_AGB_O,0,0.0
+Boost-full,primary,RRc,NonVar,17,2.2696929238985315
+Boost-full,primary,RRc,RRL_d,54,7.209612817089453
+Boost-full,primary,RRc,RRL_e,20,2.67022696929239
+Boost-full,primary,RRc,RRab,20,2.67022696929239
+Boost-full,primary,RRc,RRc,521,69.55941255006675
+Boost-full,primary,RRc,T2CEPH,2,0.26702269692923897
+Boost-full,primary,EB,CEPH_1O,1,0.046490004649000466
+Boost-full,primary,EB,CEPH_F,0,0.0
+Boost-full,primary,EB,CEPH_Other,1,0.046490004649000466
+Boost-full,primary,EB,DSCT,27,1.2552301255230125
+Boost-full,primary,EB,EB,1951,90.7019990701999
+Boost-full,primary,EB,LPV_Mira_AGB_C,0,0.0
+Boost-full,primary,EB,LPV_SRV_AGB_C,2,0.09298000929800093
+Boost-full,primary,EB,LPV_SRV_AGB_O,0,0.0
+Boost-full,primary,EB,NonVar,25,1.1622501162250116
+Boost-full,primary,EB,RRL_d,0,0.0
+Boost-full,primary,EB,RRL_e,31,1.4411901441190145
+Boost-full,primary,EB,RRab,93,4.323570432357044
+Boost-full,primary,EB,RRc,19,0.8833100883310089
+Boost-full,primary,EB,T2CEPH,1,0.046490004649000466
+Boost-full,primary,DSCT,CEPH_1O,0,0.0
+Boost-full,primary,DSCT,CEPH_F,0,0.0
+Boost-full,primary,DSCT,CEPH_Other,0,0.0
+Boost-full,primary,DSCT,DSCT,62,88.57142857142857
+Boost-full,primary,DSCT,EB,2,2.857142857142857
+Boost-full,primary,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-full,primary,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-full,primary,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-full,primary,DSCT,NonVar,6,8.571428571428571
+Boost-full,primary,DSCT,RRL_d,0,0.0
+Boost-full,primary,DSCT,RRL_e,0,0.0
+Boost-full,primary,DSCT,RRab,0,0.0
+Boost-full,primary,DSCT,RRc,0,0.0
+Boost-full,primary,DSCT,T2CEPH,0,0.0
+Boost-full,super,RRL,CEPH_1O,5,0.16761649346295676
+Boost-full,super,RRL,CEPH_F,21,0.7039892725444183
+Boost-full,super,RRL,CEPH_Other,61,2.044921220248072
+Boost-full,super,RRL,DSCT,14,0.46932618169627893
+Boost-full,super,RRL,EB,122,4.089842440496144
+Boost-full,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
+Boost-full,super,RRL,LPV_SRV_AGB_C,0,0.0
+Boost-full,super,RRL,LPV_SRV_AGB_O,1,0.03352329869259135
+Boost-full,super,RRL,NonVar,43,1.441501843781428
+Boost-full,super,RRL,RRL,2628,88.09922896413008
+Boost-full,super,RRL,T2CEPH,87,2.9165269862554477
+Boost-full,super,EB,CEPH_1O,1,0.046490004649000466
+Boost-full,super,EB,CEPH_F,0,0.0
+Boost-full,super,EB,CEPH_Other,1,0.046490004649000466
+Boost-full,super,EB,DSCT,27,1.2552301255230125
+Boost-full,super,EB,EB,1951,90.7019990701999
+Boost-full,super,EB,LPV_Mira_AGB_C,0,0.0
+Boost-full,super,EB,LPV_SRV_AGB_C,2,0.09298000929800093
+Boost-full,super,EB,LPV_SRV_AGB_O,0,0.0
+Boost-full,super,EB,NonVar,25,1.1622501162250116
+Boost-full,super,EB,RRL,143,6.648070664807067
+Boost-full,super,EB,T2CEPH,1,0.046490004649000466
+Boost-full,super,DSCT,CEPH_1O,0,0.0
+Boost-full,super,DSCT,CEPH_F,0,0.0
+Boost-full,super,DSCT,CEPH_Other,0,0.0
+Boost-full,super,DSCT,DSCT,62,88.57142857142857
+Boost-full,super,DSCT,EB,2,2.857142857142857
+Boost-full,super,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-full,super,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-full,super,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-full,super,DSCT,NonVar,6,8.571428571428571
+Boost-full,super,DSCT,RRL,0,0.0
+Boost-full,super,DSCT,T2CEPH,0,0.0
+Boost-full,proxy5,RRab,CEPH_1O,2,0.08952551477170993
+Boost-full,proxy5,RRab,CEPH_F,21,0.9400179051029544
+Boost-full,proxy5,RRab,CEPH_Other,34,1.521933751119069
+Boost-full,proxy5,RRab,DSCT,4,0.17905102954341987
+Boost-full,proxy5,RRab,EA,39,1.7457475380483438
+Boost-full,proxy5,RRab,EW,8,0.35810205908683973
+Boost-full,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Boost-full,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
+Boost-full,proxy5,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Boost-full,proxy5,RRab,NonVar,26,1.1638316920322291
+Boost-full,proxy5,RRab,RRL_d,16,0.7162041181736795
+Boost-full,proxy5,RRab,RRL_e,4,0.17905102954341987
+Boost-full,proxy5,RRab,RRab,1961,87.77976723366159
+Boost-full,proxy5,RRab,RRc,32,1.432408236347359
+Boost-full,proxy5,RRab,T2CEPH,85,3.8048343777976723
+Boost-full,proxy5,RRc,CEPH_1O,3,0.40053404539385845
+Boost-full,proxy5,RRc,CEPH_F,0,0.0
+Boost-full,proxy5,RRc,CEPH_Other,27,3.6048064085447264
+Boost-full,proxy5,RRc,DSCT,10,1.335113484646195
+Boost-full,proxy5,RRc,EA,24,3.2042723631508676
+Boost-full,proxy5,RRc,EW,51,6.809078771695594
+Boost-full,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
+Boost-full,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
+Boost-full,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
+Boost-full,proxy5,RRc,NonVar,17,2.2696929238985315
+Boost-full,proxy5,RRc,RRL_d,54,7.209612817089453
+Boost-full,proxy5,RRc,RRL_e,20,2.67022696929239
+Boost-full,proxy5,RRc,RRab,20,2.67022696929239
+Boost-full,proxy5,RRc,RRc,521,69.55941255006675
+Boost-full,proxy5,RRc,T2CEPH,2,0.26702269692923897
+Boost-full,proxy5,EA,CEPH_1O,1,0.3436426116838488
+Boost-full,proxy5,EA,CEPH_F,0,0.0
+Boost-full,proxy5,EA,CEPH_Other,0,0.0
+Boost-full,proxy5,EA,DSCT,0,0.0
+Boost-full,proxy5,EA,EA,289,99.3127147766323
+Boost-full,proxy5,EA,EW,0,0.0
+Boost-full,proxy5,EA,LPV_Mira_AGB_C,0,0.0
+Boost-full,proxy5,EA,LPV_SRV_AGB_C,0,0.0
+Boost-full,proxy5,EA,LPV_SRV_AGB_O,0,0.0
+Boost-full,proxy5,EA,NonVar,1,0.3436426116838488
+Boost-full,proxy5,EA,RRL_d,0,0.0
+Boost-full,proxy5,EA,RRL_e,0,0.0
+Boost-full,proxy5,EA,RRab,0,0.0
+Boost-full,proxy5,EA,RRc,0,0.0
+Boost-full,proxy5,EA,T2CEPH,0,0.0
+Boost-full,proxy5,EW,CEPH_1O,0,0.0
+Boost-full,proxy5,EW,CEPH_F,0,0.0
+Boost-full,proxy5,EW,CEPH_Other,1,0.053763440860215055
+Boost-full,proxy5,EW,DSCT,27,1.4516129032258065
+Boost-full,proxy5,EW,EA,1634,87.84946236559139
+Boost-full,proxy5,EW,EW,28,1.5053763440860215
+Boost-full,proxy5,EW,LPV_Mira_AGB_C,0,0.0
+Boost-full,proxy5,EW,LPV_SRV_AGB_C,2,0.10752688172043011
+Boost-full,proxy5,EW,LPV_SRV_AGB_O,0,0.0
+Boost-full,proxy5,EW,NonVar,24,1.2903225806451613
+Boost-full,proxy5,EW,RRL_d,0,0.0
+Boost-full,proxy5,EW,RRL_e,31,1.6666666666666667
+Boost-full,proxy5,EW,RRab,93,5.0
+Boost-full,proxy5,EW,RRc,19,1.021505376344086
+Boost-full,proxy5,EW,T2CEPH,1,0.053763440860215055
+Boost-full,proxy5,DSCT,CEPH_1O,0,0.0
+Boost-full,proxy5,DSCT,CEPH_F,0,0.0
+Boost-full,proxy5,DSCT,CEPH_Other,0,0.0
+Boost-full,proxy5,DSCT,DSCT,62,88.57142857142857
+Boost-full,proxy5,DSCT,EA,2,2.857142857142857
+Boost-full,proxy5,DSCT,EW,0,0.0
+Boost-full,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-full,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-full,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-full,proxy5,DSCT,NonVar,6,8.571428571428571
+Boost-full,proxy5,DSCT,RRL_d,0,0.0
+Boost-full,proxy5,DSCT,RRL_e,0,0.0
+Boost-full,proxy5,DSCT,RRab,0,0.0
+Boost-full,proxy5,DSCT,RRc,0,0.0
+Boost-full,proxy5,DSCT,T2CEPH,0,0.0
+Boost-full,raw,RRab,CEPH_1O,2,0.08952551477170993
+Boost-full,raw,RRab,CEPH_F,21,0.9400179051029544
+Boost-full,raw,RRab,CEPH_Other,34,1.521933751119069
+Boost-full,raw,RRab,DSCT,4,0.17905102954341987
+Boost-full,raw,RRab,EB_EC,8,0.35810205908683973
+Boost-full,raw,RRab,EB_ED,15,0.6714413607878246
+Boost-full,raw,RRab,EB_ESD,24,1.0743061772605194
+Boost-full,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Boost-full,raw,RRab,LPV_SRV_AGB_C,0,0.0
+Boost-full,raw,RRab,LPV_SRV_AGB_O,1,0.044762757385854966
+Boost-full,raw,RRab,NonVar,26,1.1638316920322291
+Boost-full,raw,RRab,RRL_ab,1961,87.77976723366159
+Boost-full,raw,RRab,RRL_c,32,1.432408236347359
+Boost-full,raw,RRab,RRL_d,16,0.7162041181736795
+Boost-full,raw,RRab,RRL_e,4,0.17905102954341987
+Boost-full,raw,RRab,T2CEPH,85,3.8048343777976723
+Boost-full,raw,RRc,CEPH_1O,3,0.40053404539385845
+Boost-full,raw,RRc,CEPH_F,0,0.0
+Boost-full,raw,RRc,CEPH_Other,27,3.6048064085447264
+Boost-full,raw,RRc,DSCT,10,1.335113484646195
+Boost-full,raw,RRc,EB_EC,51,6.809078771695594
+Boost-full,raw,RRc,EB_ED,13,1.7356475300400533
+Boost-full,raw,RRc,EB_ESD,11,1.4686248331108145
+Boost-full,raw,RRc,LPV_Mira_AGB_C,0,0.0
+Boost-full,raw,RRc,LPV_SRV_AGB_C,0,0.0
+Boost-full,raw,RRc,LPV_SRV_AGB_O,0,0.0
+Boost-full,raw,RRc,NonVar,17,2.2696929238985315
+Boost-full,raw,RRc,RRL_ab,20,2.67022696929239
+Boost-full,raw,RRc,RRL_c,521,69.55941255006675
+Boost-full,raw,RRc,RRL_d,54,7.209612817089453
+Boost-full,raw,RRc,RRL_e,20,2.67022696929239
+Boost-full,raw,RRc,T2CEPH,2,0.26702269692923897
+Boost-full,raw,EA,CEPH_1O,1,0.3436426116838488
+Boost-full,raw,EA,CEPH_F,0,0.0
+Boost-full,raw,EA,CEPH_Other,0,0.0
+Boost-full,raw,EA,DSCT,0,0.0
+Boost-full,raw,EA,EB_EC,0,0.0
+Boost-full,raw,EA,EB_ED,286,98.28178694158076
+Boost-full,raw,EA,EB_ESD,3,1.0309278350515463
+Boost-full,raw,EA,LPV_Mira_AGB_C,0,0.0
+Boost-full,raw,EA,LPV_SRV_AGB_C,0,0.0
+Boost-full,raw,EA,LPV_SRV_AGB_O,0,0.0
+Boost-full,raw,EA,NonVar,1,0.3436426116838488
+Boost-full,raw,EA,RRL_ab,0,0.0
+Boost-full,raw,EA,RRL_c,0,0.0
+Boost-full,raw,EA,RRL_d,0,0.0
+Boost-full,raw,EA,RRL_e,0,0.0
+Boost-full,raw,EA,T2CEPH,0,0.0
+Boost-full,raw,EW,CEPH_1O,0,0.0
+Boost-full,raw,EW,CEPH_F,0,0.0
+Boost-full,raw,EW,CEPH_Other,1,0.053763440860215055
+Boost-full,raw,EW,DSCT,27,1.4516129032258065
+Boost-full,raw,EW,EB_EC,28,1.5053763440860215
+Boost-full,raw,EW,EB_ED,699,37.58064516129032
+Boost-full,raw,EW,EB_ESD,935,50.26881720430107
+Boost-full,raw,EW,LPV_Mira_AGB_C,0,0.0
+Boost-full,raw,EW,LPV_SRV_AGB_C,2,0.10752688172043011
+Boost-full,raw,EW,LPV_SRV_AGB_O,0,0.0
+Boost-full,raw,EW,NonVar,24,1.2903225806451613
+Boost-full,raw,EW,RRL_ab,93,5.0
+Boost-full,raw,EW,RRL_c,19,1.021505376344086
+Boost-full,raw,EW,RRL_d,0,0.0
+Boost-full,raw,EW,RRL_e,31,1.6666666666666667
+Boost-full,raw,EW,T2CEPH,1,0.053763440860215055
+Boost-full,raw,DSCT,CEPH_1O,0,0.0
+Boost-full,raw,DSCT,CEPH_F,0,0.0
+Boost-full,raw,DSCT,CEPH_Other,0,0.0
+Boost-full,raw,DSCT,DSCT,62,88.57142857142857
+Boost-full,raw,DSCT,EB_EC,0,0.0
+Boost-full,raw,DSCT,EB_ED,2,2.857142857142857
+Boost-full,raw,DSCT,EB_ESD,0,0.0
+Boost-full,raw,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-full,raw,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-full,raw,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-full,raw,DSCT,NonVar,6,8.571428571428571
+Boost-full,raw,DSCT,RRL_ab,0,0.0
+Boost-full,raw,DSCT,RRL_c,0,0.0
+Boost-full,raw,DSCT,RRL_d,0,0.0
+Boost-full,raw,DSCT,RRL_e,0,0.0
+Boost-full,raw,DSCT,T2CEPH,0,0.0
+Boost-hybrid,primary,RRab,CEPH_1O,4,0.17905102954341987
+Boost-hybrid,primary,RRab,CEPH_F,47,2.1038495971351834
+Boost-hybrid,primary,RRab,CEPH_Other,40,1.7905102954341987
+Boost-hybrid,primary,RRab,DSCT,4,0.17905102954341987
+Boost-hybrid,primary,RRab,EB,51,2.2829006266786034
+Boost-hybrid,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Boost-hybrid,primary,RRab,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,primary,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
+Boost-hybrid,primary,RRab,NonVar,22,0.9847806624888094
+Boost-hybrid,primary,RRab,RRL_d,17,0.7609668755595345
+Boost-hybrid,primary,RRab,RRL_e,5,0.22381378692927484
+Boost-hybrid,primary,RRab,RRab,1952,87.3769024171889
+Boost-hybrid,primary,RRab,RRc,29,1.298119964189794
+Boost-hybrid,primary,RRab,T2CEPH,59,2.641002685765443
+Boost-hybrid,primary,RRc,CEPH_1O,6,0.8010680907877169
+Boost-hybrid,primary,RRc,CEPH_F,0,0.0
+Boost-hybrid,primary,RRc,CEPH_Other,29,3.871829105473965
+Boost-hybrid,primary,RRc,DSCT,10,1.335113484646195
+Boost-hybrid,primary,RRc,EB,76,10.146862483311082
+Boost-hybrid,primary,RRc,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,primary,RRc,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,primary,RRc,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,primary,RRc,NonVar,16,2.1361815754339117
+Boost-hybrid,primary,RRc,RRL_d,52,6.942590120160213
+Boost-hybrid,primary,RRc,RRL_e,16,2.1361815754339117
+Boost-hybrid,primary,RRc,RRab,22,2.937249666221629
+Boost-hybrid,primary,RRc,RRc,520,69.42590120160213
+Boost-hybrid,primary,RRc,T2CEPH,2,0.26702269692923897
+Boost-hybrid,primary,EB,CEPH_1O,1,0.046490004649000466
+Boost-hybrid,primary,EB,CEPH_F,0,0.0
+Boost-hybrid,primary,EB,CEPH_Other,0,0.0
+Boost-hybrid,primary,EB,DSCT,27,1.2552301255230125
+Boost-hybrid,primary,EB,EB,1960,91.12040911204092
+Boost-hybrid,primary,EB,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,primary,EB,LPV_SRV_AGB_C,1,0.046490004649000466
+Boost-hybrid,primary,EB,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,primary,EB,NonVar,18,0.8368200836820083
+Boost-hybrid,primary,EB,RRL_d,0,0.0
+Boost-hybrid,primary,EB,RRL_e,31,1.4411901441190145
+Boost-hybrid,primary,EB,RRab,93,4.323570432357044
+Boost-hybrid,primary,EB,RRc,19,0.8833100883310089
+Boost-hybrid,primary,EB,T2CEPH,1,0.046490004649000466
+Boost-hybrid,primary,DSCT,CEPH_1O,0,0.0
+Boost-hybrid,primary,DSCT,CEPH_F,0,0.0
+Boost-hybrid,primary,DSCT,CEPH_Other,0,0.0
+Boost-hybrid,primary,DSCT,DSCT,61,87.14285714285714
+Boost-hybrid,primary,DSCT,EB,3,4.285714285714286
+Boost-hybrid,primary,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,primary,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,primary,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,primary,DSCT,NonVar,6,8.571428571428571
+Boost-hybrid,primary,DSCT,RRL_d,0,0.0
+Boost-hybrid,primary,DSCT,RRL_e,0,0.0
+Boost-hybrid,primary,DSCT,RRab,0,0.0
+Boost-hybrid,primary,DSCT,RRc,0,0.0
+Boost-hybrid,primary,DSCT,T2CEPH,0,0.0
+Boost-hybrid,super,RRL,CEPH_1O,10,0.3352329869259135
+Boost-hybrid,super,RRL,CEPH_F,47,1.5755950385517934
+Boost-hybrid,super,RRL,CEPH_Other,69,2.313107609788803
+Boost-hybrid,super,RRL,DSCT,14,0.46932618169627893
+Boost-hybrid,super,RRL,EB,127,4.257458933959102
+Boost-hybrid,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
+Boost-hybrid,super,RRL,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,super,RRL,LPV_SRV_AGB_O,3,0.10056989607777406
+Boost-hybrid,super,RRL,NonVar,38,1.2738853503184713
+Boost-hybrid,super,RRL,RRL,2613,87.5963794837412
+Boost-hybrid,super,RRL,T2CEPH,61,2.044921220248072
+Boost-hybrid,super,EB,CEPH_1O,1,0.046490004649000466
+Boost-hybrid,super,EB,CEPH_F,0,0.0
+Boost-hybrid,super,EB,CEPH_Other,0,0.0
+Boost-hybrid,super,EB,DSCT,27,1.2552301255230125
+Boost-hybrid,super,EB,EB,1960,91.12040911204092
+Boost-hybrid,super,EB,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,super,EB,LPV_SRV_AGB_C,1,0.046490004649000466
+Boost-hybrid,super,EB,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,super,EB,NonVar,18,0.8368200836820083
+Boost-hybrid,super,EB,RRL,143,6.648070664807067
+Boost-hybrid,super,EB,T2CEPH,1,0.046490004649000466
+Boost-hybrid,super,DSCT,CEPH_1O,0,0.0
+Boost-hybrid,super,DSCT,CEPH_F,0,0.0
+Boost-hybrid,super,DSCT,CEPH_Other,0,0.0
+Boost-hybrid,super,DSCT,DSCT,61,87.14285714285714
+Boost-hybrid,super,DSCT,EB,3,4.285714285714286
+Boost-hybrid,super,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,super,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,super,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,super,DSCT,NonVar,6,8.571428571428571
+Boost-hybrid,super,DSCT,RRL,0,0.0
+Boost-hybrid,super,DSCT,T2CEPH,0,0.0
+Boost-hybrid,proxy5,RRab,CEPH_1O,4,0.17905102954341987
+Boost-hybrid,proxy5,RRab,CEPH_F,47,2.1038495971351834
+Boost-hybrid,proxy5,RRab,CEPH_Other,40,1.7905102954341987
+Boost-hybrid,proxy5,RRab,DSCT,4,0.17905102954341987
+Boost-hybrid,proxy5,RRab,EA,43,1.9247985675917636
+Boost-hybrid,proxy5,RRab,EW,8,0.35810205908683973
+Boost-hybrid,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Boost-hybrid,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,proxy5,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
+Boost-hybrid,proxy5,RRab,NonVar,22,0.9847806624888094
+Boost-hybrid,proxy5,RRab,RRL_d,17,0.7609668755595345
+Boost-hybrid,proxy5,RRab,RRL_e,5,0.22381378692927484
+Boost-hybrid,proxy5,RRab,RRab,1952,87.3769024171889
+Boost-hybrid,proxy5,RRab,RRc,29,1.298119964189794
+Boost-hybrid,proxy5,RRab,T2CEPH,59,2.641002685765443
+Boost-hybrid,proxy5,RRc,CEPH_1O,6,0.8010680907877169
+Boost-hybrid,proxy5,RRc,CEPH_F,0,0.0
+Boost-hybrid,proxy5,RRc,CEPH_Other,29,3.871829105473965
+Boost-hybrid,proxy5,RRc,DSCT,10,1.335113484646195
+Boost-hybrid,proxy5,RRc,EA,25,3.3377837116154874
+Boost-hybrid,proxy5,RRc,EW,51,6.809078771695594
+Boost-hybrid,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,proxy5,RRc,NonVar,16,2.1361815754339117
+Boost-hybrid,proxy5,RRc,RRL_d,52,6.942590120160213
+Boost-hybrid,proxy5,RRc,RRL_e,16,2.1361815754339117
+Boost-hybrid,proxy5,RRc,RRab,22,2.937249666221629
+Boost-hybrid,proxy5,RRc,RRc,520,69.42590120160213
+Boost-hybrid,proxy5,RRc,T2CEPH,2,0.26702269692923897
+Boost-hybrid,proxy5,EA,CEPH_1O,1,0.3436426116838488
+Boost-hybrid,proxy5,EA,CEPH_F,0,0.0
+Boost-hybrid,proxy5,EA,CEPH_Other,0,0.0
+Boost-hybrid,proxy5,EA,DSCT,0,0.0
+Boost-hybrid,proxy5,EA,EA,290,99.65635738831615
+Boost-hybrid,proxy5,EA,EW,0,0.0
+Boost-hybrid,proxy5,EA,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,proxy5,EA,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,proxy5,EA,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,proxy5,EA,NonVar,0,0.0
+Boost-hybrid,proxy5,EA,RRL_d,0,0.0
+Boost-hybrid,proxy5,EA,RRL_e,0,0.0
+Boost-hybrid,proxy5,EA,RRab,0,0.0
+Boost-hybrid,proxy5,EA,RRc,0,0.0
+Boost-hybrid,proxy5,EA,T2CEPH,0,0.0
+Boost-hybrid,proxy5,EW,CEPH_1O,0,0.0
+Boost-hybrid,proxy5,EW,CEPH_F,0,0.0
+Boost-hybrid,proxy5,EW,CEPH_Other,0,0.0
+Boost-hybrid,proxy5,EW,DSCT,27,1.4516129032258065
+Boost-hybrid,proxy5,EW,EA,1640,88.17204301075269
+Boost-hybrid,proxy5,EW,EW,30,1.6129032258064515
+Boost-hybrid,proxy5,EW,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,proxy5,EW,LPV_SRV_AGB_C,1,0.053763440860215055
+Boost-hybrid,proxy5,EW,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,proxy5,EW,NonVar,18,0.967741935483871
+Boost-hybrid,proxy5,EW,RRL_d,0,0.0
+Boost-hybrid,proxy5,EW,RRL_e,31,1.6666666666666667
+Boost-hybrid,proxy5,EW,RRab,93,5.0
+Boost-hybrid,proxy5,EW,RRc,19,1.021505376344086
+Boost-hybrid,proxy5,EW,T2CEPH,1,0.053763440860215055
+Boost-hybrid,proxy5,DSCT,CEPH_1O,0,0.0
+Boost-hybrid,proxy5,DSCT,CEPH_F,0,0.0
+Boost-hybrid,proxy5,DSCT,CEPH_Other,0,0.0
+Boost-hybrid,proxy5,DSCT,DSCT,61,87.14285714285714
+Boost-hybrid,proxy5,DSCT,EA,3,4.285714285714286
+Boost-hybrid,proxy5,DSCT,EW,0,0.0
+Boost-hybrid,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,proxy5,DSCT,NonVar,6,8.571428571428571
+Boost-hybrid,proxy5,DSCT,RRL_d,0,0.0
+Boost-hybrid,proxy5,DSCT,RRL_e,0,0.0
+Boost-hybrid,proxy5,DSCT,RRab,0,0.0
+Boost-hybrid,proxy5,DSCT,RRc,0,0.0
+Boost-hybrid,proxy5,DSCT,T2CEPH,0,0.0
+Boost-hybrid,raw,RRab,CEPH_1O,4,0.17905102954341987
+Boost-hybrid,raw,RRab,CEPH_F,47,2.1038495971351834
+Boost-hybrid,raw,RRab,CEPH_Other,40,1.7905102954341987
+Boost-hybrid,raw,RRab,DSCT,4,0.17905102954341987
+Boost-hybrid,raw,RRab,EB_EC,8,0.35810205908683973
+Boost-hybrid,raw,RRab,EB_ED,18,0.8057296329453895
+Boost-hybrid,raw,RRab,EB_ESD,25,1.1190689346463742
+Boost-hybrid,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Boost-hybrid,raw,RRab,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,raw,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
+Boost-hybrid,raw,RRab,NonVar,22,0.9847806624888094
+Boost-hybrid,raw,RRab,RRL_ab,1952,87.3769024171889
+Boost-hybrid,raw,RRab,RRL_c,29,1.298119964189794
+Boost-hybrid,raw,RRab,RRL_d,17,0.7609668755595345
+Boost-hybrid,raw,RRab,RRL_e,5,0.22381378692927484
+Boost-hybrid,raw,RRab,T2CEPH,59,2.641002685765443
+Boost-hybrid,raw,RRc,CEPH_1O,6,0.8010680907877169
+Boost-hybrid,raw,RRc,CEPH_F,0,0.0
+Boost-hybrid,raw,RRc,CEPH_Other,29,3.871829105473965
+Boost-hybrid,raw,RRc,DSCT,10,1.335113484646195
+Boost-hybrid,raw,RRc,EB_EC,51,6.809078771695594
+Boost-hybrid,raw,RRc,EB_ED,15,2.0026702269692924
+Boost-hybrid,raw,RRc,EB_ESD,10,1.335113484646195
+Boost-hybrid,raw,RRc,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,raw,RRc,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,raw,RRc,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,raw,RRc,NonVar,16,2.1361815754339117
+Boost-hybrid,raw,RRc,RRL_ab,22,2.937249666221629
+Boost-hybrid,raw,RRc,RRL_c,520,69.42590120160213
+Boost-hybrid,raw,RRc,RRL_d,52,6.942590120160213
+Boost-hybrid,raw,RRc,RRL_e,16,2.1361815754339117
+Boost-hybrid,raw,RRc,T2CEPH,2,0.26702269692923897
+Boost-hybrid,raw,EA,CEPH_1O,1,0.3436426116838488
+Boost-hybrid,raw,EA,CEPH_F,0,0.0
+Boost-hybrid,raw,EA,CEPH_Other,0,0.0
+Boost-hybrid,raw,EA,DSCT,0,0.0
+Boost-hybrid,raw,EA,EB_EC,0,0.0
+Boost-hybrid,raw,EA,EB_ED,283,97.2508591065292
+Boost-hybrid,raw,EA,EB_ESD,7,2.4054982817869415
+Boost-hybrid,raw,EA,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,raw,EA,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,raw,EA,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,raw,EA,NonVar,0,0.0
+Boost-hybrid,raw,EA,RRL_ab,0,0.0
+Boost-hybrid,raw,EA,RRL_c,0,0.0
+Boost-hybrid,raw,EA,RRL_d,0,0.0
+Boost-hybrid,raw,EA,RRL_e,0,0.0
+Boost-hybrid,raw,EA,T2CEPH,0,0.0
+Boost-hybrid,raw,EW,CEPH_1O,0,0.0
+Boost-hybrid,raw,EW,CEPH_F,0,0.0
+Boost-hybrid,raw,EW,CEPH_Other,0,0.0
+Boost-hybrid,raw,EW,DSCT,27,1.4516129032258065
+Boost-hybrid,raw,EW,EB_EC,30,1.6129032258064515
+Boost-hybrid,raw,EW,EB_ED,704,37.8494623655914
+Boost-hybrid,raw,EW,EB_ESD,936,50.32258064516129
+Boost-hybrid,raw,EW,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,raw,EW,LPV_SRV_AGB_C,1,0.053763440860215055
+Boost-hybrid,raw,EW,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,raw,EW,NonVar,18,0.967741935483871
+Boost-hybrid,raw,EW,RRL_ab,93,5.0
+Boost-hybrid,raw,EW,RRL_c,19,1.021505376344086
+Boost-hybrid,raw,EW,RRL_d,0,0.0
+Boost-hybrid,raw,EW,RRL_e,31,1.6666666666666667
+Boost-hybrid,raw,EW,T2CEPH,1,0.053763440860215055
+Boost-hybrid,raw,DSCT,CEPH_1O,0,0.0
+Boost-hybrid,raw,DSCT,CEPH_F,0,0.0
+Boost-hybrid,raw,DSCT,CEPH_Other,0,0.0
+Boost-hybrid,raw,DSCT,DSCT,61,87.14285714285714
+Boost-hybrid,raw,DSCT,EB_EC,0,0.0
+Boost-hybrid,raw,DSCT,EB_ED,3,4.285714285714286
+Boost-hybrid,raw,DSCT,EB_ESD,0,0.0
+Boost-hybrid,raw,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-hybrid,raw,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-hybrid,raw,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-hybrid,raw,DSCT,NonVar,6,8.571428571428571
+Boost-hybrid,raw,DSCT,RRL_ab,0,0.0
+Boost-hybrid,raw,DSCT,RRL_c,0,0.0
+Boost-hybrid,raw,DSCT,RRL_d,0,0.0
+Boost-hybrid,raw,DSCT,RRL_e,0,0.0
+Boost-hybrid,raw,DSCT,T2CEPH,0,0.0
+Boost-gated,primary,RRab,CEPH_1O,4,0.17905102954341987
+Boost-gated,primary,RRab,CEPH_F,47,2.1038495971351834
+Boost-gated,primary,RRab,CEPH_Other,40,1.7905102954341987
+Boost-gated,primary,RRab,DSCT,4,0.17905102954341987
+Boost-gated,primary,RRab,EB,51,2.2829006266786034
+Boost-gated,primary,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Boost-gated,primary,RRab,LPV_SRV_AGB_C,0,0.0
+Boost-gated,primary,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
+Boost-gated,primary,RRab,NonVar,22,0.9847806624888094
+Boost-gated,primary,RRab,RRL_d,17,0.7609668755595345
+Boost-gated,primary,RRab,RRL_e,5,0.22381378692927484
+Boost-gated,primary,RRab,RRab,1952,87.3769024171889
+Boost-gated,primary,RRab,RRc,29,1.298119964189794
+Boost-gated,primary,RRab,T2CEPH,59,2.641002685765443
+Boost-gated,primary,RRc,CEPH_1O,6,0.8010680907877169
+Boost-gated,primary,RRc,CEPH_F,0,0.0
+Boost-gated,primary,RRc,CEPH_Other,29,3.871829105473965
+Boost-gated,primary,RRc,DSCT,10,1.335113484646195
+Boost-gated,primary,RRc,EB,76,10.146862483311082
+Boost-gated,primary,RRc,LPV_Mira_AGB_C,0,0.0
+Boost-gated,primary,RRc,LPV_SRV_AGB_C,0,0.0
+Boost-gated,primary,RRc,LPV_SRV_AGB_O,0,0.0
+Boost-gated,primary,RRc,NonVar,16,2.1361815754339117
+Boost-gated,primary,RRc,RRL_d,52,6.942590120160213
+Boost-gated,primary,RRc,RRL_e,16,2.1361815754339117
+Boost-gated,primary,RRc,RRab,18,2.403204272363151
+Boost-gated,primary,RRc,RRc,524,69.95994659546061
+Boost-gated,primary,RRc,T2CEPH,2,0.26702269692923897
+Boost-gated,primary,EB,CEPH_1O,1,0.046490004649000466
+Boost-gated,primary,EB,CEPH_F,0,0.0
+Boost-gated,primary,EB,CEPH_Other,0,0.0
+Boost-gated,primary,EB,DSCT,111,5.160390516039052
+Boost-gated,primary,EB,EB,1986,92.32914923291493
+Boost-gated,primary,EB,LPV_Mira_AGB_C,0,0.0
+Boost-gated,primary,EB,LPV_SRV_AGB_C,1,0.046490004649000466
+Boost-gated,primary,EB,LPV_SRV_AGB_O,0,0.0
+Boost-gated,primary,EB,NonVar,34,1.5806601580660158
+Boost-gated,primary,EB,RRL_d,0,0.0
+Boost-gated,primary,EB,RRL_e,4,0.18596001859600186
+Boost-gated,primary,EB,RRab,1,0.046490004649000466
+Boost-gated,primary,EB,RRc,12,0.5578800557880056
+Boost-gated,primary,EB,T2CEPH,1,0.046490004649000466
+Boost-gated,primary,DSCT,CEPH_1O,0,0.0
+Boost-gated,primary,DSCT,CEPH_F,0,0.0
+Boost-gated,primary,DSCT,CEPH_Other,0,0.0
+Boost-gated,primary,DSCT,DSCT,61,87.14285714285714
+Boost-gated,primary,DSCT,EB,3,4.285714285714286
+Boost-gated,primary,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-gated,primary,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-gated,primary,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-gated,primary,DSCT,NonVar,6,8.571428571428571
+Boost-gated,primary,DSCT,RRL_d,0,0.0
+Boost-gated,primary,DSCT,RRL_e,0,0.0
+Boost-gated,primary,DSCT,RRab,0,0.0
+Boost-gated,primary,DSCT,RRc,0,0.0
+Boost-gated,primary,DSCT,T2CEPH,0,0.0
+Boost-gated,super,RRL,CEPH_1O,10,0.3352329869259135
+Boost-gated,super,RRL,CEPH_F,47,1.5755950385517934
+Boost-gated,super,RRL,CEPH_Other,69,2.313107609788803
+Boost-gated,super,RRL,DSCT,14,0.46932618169627893
+Boost-gated,super,RRL,EB,127,4.257458933959102
+Boost-gated,super,RRL,LPV_Mira_AGB_C,1,0.03352329869259135
+Boost-gated,super,RRL,LPV_SRV_AGB_C,0,0.0
+Boost-gated,super,RRL,LPV_SRV_AGB_O,3,0.10056989607777406
+Boost-gated,super,RRL,NonVar,38,1.2738853503184713
+Boost-gated,super,RRL,RRL,2613,87.5963794837412
+Boost-gated,super,RRL,T2CEPH,61,2.044921220248072
+Boost-gated,super,EB,CEPH_1O,1,0.046490004649000466
+Boost-gated,super,EB,CEPH_F,0,0.0
+Boost-gated,super,EB,CEPH_Other,0,0.0
+Boost-gated,super,EB,DSCT,111,5.160390516039052
+Boost-gated,super,EB,EB,1986,92.32914923291493
+Boost-gated,super,EB,LPV_Mira_AGB_C,0,0.0
+Boost-gated,super,EB,LPV_SRV_AGB_C,1,0.046490004649000466
+Boost-gated,super,EB,LPV_SRV_AGB_O,0,0.0
+Boost-gated,super,EB,NonVar,34,1.5806601580660158
+Boost-gated,super,EB,RRL,17,0.7903300790330079
+Boost-gated,super,EB,T2CEPH,1,0.046490004649000466
+Boost-gated,super,DSCT,CEPH_1O,0,0.0
+Boost-gated,super,DSCT,CEPH_F,0,0.0
+Boost-gated,super,DSCT,CEPH_Other,0,0.0
+Boost-gated,super,DSCT,DSCT,61,87.14285714285714
+Boost-gated,super,DSCT,EB,3,4.285714285714286
+Boost-gated,super,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-gated,super,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-gated,super,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-gated,super,DSCT,NonVar,6,8.571428571428571
+Boost-gated,super,DSCT,RRL,0,0.0
+Boost-gated,super,DSCT,T2CEPH,0,0.0
+Boost-gated,proxy5,RRab,CEPH_1O,4,0.17905102954341987
+Boost-gated,proxy5,RRab,CEPH_F,47,2.1038495971351834
+Boost-gated,proxy5,RRab,CEPH_Other,40,1.7905102954341987
+Boost-gated,proxy5,RRab,DSCT,4,0.17905102954341987
+Boost-gated,proxy5,RRab,EA,43,1.9247985675917636
+Boost-gated,proxy5,RRab,EW,8,0.35810205908683973
+Boost-gated,proxy5,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Boost-gated,proxy5,RRab,LPV_SRV_AGB_C,0,0.0
+Boost-gated,proxy5,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
+Boost-gated,proxy5,RRab,NonVar,22,0.9847806624888094
+Boost-gated,proxy5,RRab,RRL_d,17,0.7609668755595345
+Boost-gated,proxy5,RRab,RRL_e,5,0.22381378692927484
+Boost-gated,proxy5,RRab,RRab,1952,87.3769024171889
+Boost-gated,proxy5,RRab,RRc,29,1.298119964189794
+Boost-gated,proxy5,RRab,T2CEPH,59,2.641002685765443
+Boost-gated,proxy5,RRc,CEPH_1O,6,0.8010680907877169
+Boost-gated,proxy5,RRc,CEPH_F,0,0.0
+Boost-gated,proxy5,RRc,CEPH_Other,29,3.871829105473965
+Boost-gated,proxy5,RRc,DSCT,10,1.335113484646195
+Boost-gated,proxy5,RRc,EA,24,3.2042723631508676
+Boost-gated,proxy5,RRc,EW,52,6.942590120160213
+Boost-gated,proxy5,RRc,LPV_Mira_AGB_C,0,0.0
+Boost-gated,proxy5,RRc,LPV_SRV_AGB_C,0,0.0
+Boost-gated,proxy5,RRc,LPV_SRV_AGB_O,0,0.0
+Boost-gated,proxy5,RRc,NonVar,16,2.1361815754339117
+Boost-gated,proxy5,RRc,RRL_d,52,6.942590120160213
+Boost-gated,proxy5,RRc,RRL_e,16,2.1361815754339117
+Boost-gated,proxy5,RRc,RRab,18,2.403204272363151
+Boost-gated,proxy5,RRc,RRc,524,69.95994659546061
+Boost-gated,proxy5,RRc,T2CEPH,2,0.26702269692923897
+Boost-gated,proxy5,EA,CEPH_1O,1,0.3436426116838488
+Boost-gated,proxy5,EA,CEPH_F,0,0.0
+Boost-gated,proxy5,EA,CEPH_Other,0,0.0
+Boost-gated,proxy5,EA,DSCT,0,0.0
+Boost-gated,proxy5,EA,EA,290,99.65635738831615
+Boost-gated,proxy5,EA,EW,0,0.0
+Boost-gated,proxy5,EA,LPV_Mira_AGB_C,0,0.0
+Boost-gated,proxy5,EA,LPV_SRV_AGB_C,0,0.0
+Boost-gated,proxy5,EA,LPV_SRV_AGB_O,0,0.0
+Boost-gated,proxy5,EA,NonVar,0,0.0
+Boost-gated,proxy5,EA,RRL_d,0,0.0
+Boost-gated,proxy5,EA,RRL_e,0,0.0
+Boost-gated,proxy5,EA,RRab,0,0.0
+Boost-gated,proxy5,EA,RRc,0,0.0
+Boost-gated,proxy5,EA,T2CEPH,0,0.0
+Boost-gated,proxy5,EW,CEPH_1O,0,0.0
+Boost-gated,proxy5,EW,CEPH_F,0,0.0
+Boost-gated,proxy5,EW,CEPH_Other,0,0.0
+Boost-gated,proxy5,EW,DSCT,111,5.967741935483871
+Boost-gated,proxy5,EW,EA,439,23.602150537634408
+Boost-gated,proxy5,EW,EW,1257,67.58064516129032
+Boost-gated,proxy5,EW,LPV_Mira_AGB_C,0,0.0
+Boost-gated,proxy5,EW,LPV_SRV_AGB_C,1,0.053763440860215055
+Boost-gated,proxy5,EW,LPV_SRV_AGB_O,0,0.0
+Boost-gated,proxy5,EW,NonVar,34,1.8279569892473118
+Boost-gated,proxy5,EW,RRL_d,0,0.0
+Boost-gated,proxy5,EW,RRL_e,4,0.21505376344086022
+Boost-gated,proxy5,EW,RRab,1,0.053763440860215055
+Boost-gated,proxy5,EW,RRc,12,0.6451612903225806
+Boost-gated,proxy5,EW,T2CEPH,1,0.053763440860215055
+Boost-gated,proxy5,DSCT,CEPH_1O,0,0.0
+Boost-gated,proxy5,DSCT,CEPH_F,0,0.0
+Boost-gated,proxy5,DSCT,CEPH_Other,0,0.0
+Boost-gated,proxy5,DSCT,DSCT,61,87.14285714285714
+Boost-gated,proxy5,DSCT,EA,3,4.285714285714286
+Boost-gated,proxy5,DSCT,EW,0,0.0
+Boost-gated,proxy5,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-gated,proxy5,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-gated,proxy5,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-gated,proxy5,DSCT,NonVar,6,8.571428571428571
+Boost-gated,proxy5,DSCT,RRL_d,0,0.0
+Boost-gated,proxy5,DSCT,RRL_e,0,0.0
+Boost-gated,proxy5,DSCT,RRab,0,0.0
+Boost-gated,proxy5,DSCT,RRc,0,0.0
+Boost-gated,proxy5,DSCT,T2CEPH,0,0.0
+Boost-gated,raw,RRab,CEPH_1O,4,0.17905102954341987
+Boost-gated,raw,RRab,CEPH_F,47,2.1038495971351834
+Boost-gated,raw,RRab,CEPH_Other,40,1.7905102954341987
+Boost-gated,raw,RRab,DSCT,4,0.17905102954341987
+Boost-gated,raw,RRab,EB_EC,8,0.35810205908683973
+Boost-gated,raw,RRab,EB_ED,18,0.8057296329453895
+Boost-gated,raw,RRab,EB_ESD,25,1.1190689346463742
+Boost-gated,raw,RRab,LPV_Mira_AGB_C,1,0.044762757385854966
+Boost-gated,raw,RRab,LPV_SRV_AGB_C,0,0.0
+Boost-gated,raw,RRab,LPV_SRV_AGB_O,3,0.13428827215756492
+Boost-gated,raw,RRab,NonVar,22,0.9847806624888094
+Boost-gated,raw,RRab,RRL_ab,1952,87.3769024171889
+Boost-gated,raw,RRab,RRL_c,29,1.298119964189794
+Boost-gated,raw,RRab,RRL_d,17,0.7609668755595345
+Boost-gated,raw,RRab,RRL_e,5,0.22381378692927484
+Boost-gated,raw,RRab,T2CEPH,59,2.641002685765443
+Boost-gated,raw,RRc,CEPH_1O,6,0.8010680907877169
+Boost-gated,raw,RRc,CEPH_F,0,0.0
+Boost-gated,raw,RRc,CEPH_Other,29,3.871829105473965
+Boost-gated,raw,RRc,DSCT,10,1.335113484646195
+Boost-gated,raw,RRc,EB_EC,52,6.942590120160213
+Boost-gated,raw,RRc,EB_ED,14,1.8691588785046729
+Boost-gated,raw,RRc,EB_ESD,10,1.335113484646195
+Boost-gated,raw,RRc,LPV_Mira_AGB_C,0,0.0
+Boost-gated,raw,RRc,LPV_SRV_AGB_C,0,0.0
+Boost-gated,raw,RRc,LPV_SRV_AGB_O,0,0.0
+Boost-gated,raw,RRc,NonVar,16,2.1361815754339117
+Boost-gated,raw,RRc,RRL_ab,18,2.403204272363151
+Boost-gated,raw,RRc,RRL_c,524,69.95994659546061
+Boost-gated,raw,RRc,RRL_d,52,6.942590120160213
+Boost-gated,raw,RRc,RRL_e,16,2.1361815754339117
+Boost-gated,raw,RRc,T2CEPH,2,0.26702269692923897
+Boost-gated,raw,EA,CEPH_1O,1,0.3436426116838488
+Boost-gated,raw,EA,CEPH_F,0,0.0
+Boost-gated,raw,EA,CEPH_Other,0,0.0
+Boost-gated,raw,EA,DSCT,0,0.0
+Boost-gated,raw,EA,EB_EC,0,0.0
+Boost-gated,raw,EA,EB_ED,277,95.18900343642612
+Boost-gated,raw,EA,EB_ESD,13,4.4673539518900345
+Boost-gated,raw,EA,LPV_Mira_AGB_C,0,0.0
+Boost-gated,raw,EA,LPV_SRV_AGB_C,0,0.0
+Boost-gated,raw,EA,LPV_SRV_AGB_O,0,0.0
+Boost-gated,raw,EA,NonVar,0,0.0
+Boost-gated,raw,EA,RRL_ab,0,0.0
+Boost-gated,raw,EA,RRL_c,0,0.0
+Boost-gated,raw,EA,RRL_d,0,0.0
+Boost-gated,raw,EA,RRL_e,0,0.0
+Boost-gated,raw,EA,T2CEPH,0,0.0
+Boost-gated,raw,EW,CEPH_1O,0,0.0
+Boost-gated,raw,EW,CEPH_F,0,0.0
+Boost-gated,raw,EW,CEPH_Other,0,0.0
+Boost-gated,raw,EW,DSCT,111,5.967741935483871
+Boost-gated,raw,EW,EB_EC,1257,67.58064516129032
+Boost-gated,raw,EW,EB_ED,166,8.924731182795698
+Boost-gated,raw,EW,EB_ESD,273,14.67741935483871
+Boost-gated,raw,EW,LPV_Mira_AGB_C,0,0.0
+Boost-gated,raw,EW,LPV_SRV_AGB_C,1,0.053763440860215055
+Boost-gated,raw,EW,LPV_SRV_AGB_O,0,0.0
+Boost-gated,raw,EW,NonVar,34,1.8279569892473118
+Boost-gated,raw,EW,RRL_ab,1,0.053763440860215055
+Boost-gated,raw,EW,RRL_c,12,0.6451612903225806
+Boost-gated,raw,EW,RRL_d,0,0.0
+Boost-gated,raw,EW,RRL_e,4,0.21505376344086022
+Boost-gated,raw,EW,T2CEPH,1,0.053763440860215055
+Boost-gated,raw,DSCT,CEPH_1O,0,0.0
+Boost-gated,raw,DSCT,CEPH_F,0,0.0
+Boost-gated,raw,DSCT,CEPH_Other,0,0.0
+Boost-gated,raw,DSCT,DSCT,61,87.14285714285714
+Boost-gated,raw,DSCT,EB_EC,0,0.0
+Boost-gated,raw,DSCT,EB_ED,3,4.285714285714286
+Boost-gated,raw,DSCT,EB_ESD,0,0.0
+Boost-gated,raw,DSCT,LPV_Mira_AGB_C,0,0.0
+Boost-gated,raw,DSCT,LPV_SRV_AGB_C,0,0.0
+Boost-gated,raw,DSCT,LPV_SRV_AGB_O,0,0.0
+Boost-gated,raw,DSCT,NonVar,6,8.571428571428571
+Boost-gated,raw,DSCT,RRL_ab,0,0.0
+Boost-gated,raw,DSCT,RRL_c,0,0.0
+Boost-gated,raw,DSCT,RRL_d,0,0.0
+Boost-gated,raw,DSCT,RRL_e,0,0.0
+Boost-gated,raw,DSCT,T2CEPH,0,0.0
