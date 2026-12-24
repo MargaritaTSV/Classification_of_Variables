@@ -14,7 +14,8 @@ We compare rules for choosing between `P` and `2P`, keeping the Random Forest un
 
 - A linear rule on ΔBIC, odd-harmonic fraction at `2P` and shape features raises the share of correct periods from 51.5% to 68.9%, but still leaves 139 EBs classified as δ Scuti.
 - A gradient-boosting rule with a weighted Fourier fit raises the share of correct periods to 86.2% and leaves 27 EBs among δ Scuti candidates. The δ Scuti F1 score rises from 0.43 to 0.72.
-- Overall accuracy does not change (86.34% vs 86.38%): most of the former "δ Scuti" binaries are reassigned to RR Lyrae instead. A better period is not enough, and the classifier has to be retrained on the corrected features.
+- Overall accuracy does not change (86.34% vs 86.38%): most of the former "δ Scuti" binaries are reassigned to RR Lyrae instead. A better period alone is not enough. Retraining the classifier on the corrected features is the next step to test.
+- A reference that needs no new training, doubling the period of every star that UPSILoN itself classifies as a binary, already gives 82.9% correct periods. It does not change the classes, so it cannot reduce the δ Scuti contamination.
 
 ### Results on 5,204 LINEAR stars
 
@@ -23,6 +24,7 @@ Share of correct periods, %:
 | Method | RR ab | RR c | EA | EW | DSCT | All |
 |---|---:|---:|---:|---:|---:|---:|
 | original UPSILoN | 86.35 | 91.05 | 2.41 | 0.22 | 84.29 | 51.52 |
+| doubling after classification (`posthoc_EB`) | 85.18 | 83.58 | 64.95 | 82.80 | 82.86 | 82.94 |
 | BIC rule | 75.16 | 87.18 | 43.30 | 27.63 | 84.29 | 58.24 |
 | linear rule (`final-fixes`) | 83.53 | 89.59 | 48.45 | 25.27 | 81.43 | 61.59 |
 | linear rule, grouped CV (`grouped_CV`) | 85.90 | 82.51 | 47.77 | 45.65 | 84.29 | 68.87 |
@@ -32,6 +34,7 @@ False doubling among periods that were already correct, %:
 
 | Method | RR ab | RR c | EA | EW | DSCT | All |
 |---|---:|---:|---:|---:|---:|---:|
+| doubling after classification (`posthoc_EB`) | 1.35 | 8.21 | 85.71 | 75.00 | 1.69 | 3.43 |
 | BIC rule | 13.01 | 4.25 | 28.57 | 25.00 | 0.00 | 10.56 |
 | `final-fixes` | 3.27 | 1.61 | 14.29 | 0.00 | 3.39 | 2.87 |
 | `grouped_CV` | 0.52 | 9.38 | 42.86 | 25.00 | 0.00 | 2.91 |
@@ -39,17 +42,21 @@ False doubling among periods that were already correct, %:
 
 The pulsator false-doubling rate of the boosting rule is very low (5 of 2,670 correct pulsator periods). Among eclipsing binaries, however, it also doubled 6 of the 11 periods that were already correct (3 of 7 EA, 3 of 4 EW). That group is small, so the estimate is imprecise.
 
-The full tables are in [`results/report.md`](results/report.md) (in Russian) and `results/latex/`.
+EA are Algol-type binaries. EW is the combined catalog type of β Lyrae and W UMa binaries. DSCT are δ Scuti and SX Phoenicis stars.
+
+The full tables are in [`results/report.md`](results/report.md) (in Russian, with an English note at the top), `results/latex/` and the CSV files in `results/`.
 
 ## What is in the installable package and what is not
 
-The `upsilon/` package in this repository contains **only the linear rule** (`upsilon/extract_features/period_doubling.py`, the `final-fixes` row above) with fixed coefficients. It runs automatically inside `ExtractFeatures`, so the returned `period` is already corrected, and the public API is unchanged.
+The `upsilon/` package in this repository contains **only the linear rule** (`upsilon/extract_features/period_doubling.py`, the `final-fixes` row above) with fixed coefficients. It runs automatically inside `ExtractFeatures`, so the returned `period` may already be doubled, and the public API is unchanged. The uncorrected period is kept in `ls_raw_period`.
+
+**This default rule is not recommended for classification with the original forest.** On LINEAR it raised the share of correct periods from 51.52% to 61.59%, but it lowered classification accuracy from 86.34% to 84.93% and left 143 binaries among the δ Scuti stars instead of 141.
 
 The **boosting rules** (`weighted_CV`, `gated_CV`) and all cross-validation experiments exist only as research scripts in this repository. They are not part of the installed package.
 
 ## Install this fork
 
-The commands in [README_upsilon.md](README_upsilon.md) (`pip install upsilon`) install the original package, without the fix. To get this fork:
+The commands in [README_upsilon.md](README_upsilon.md) (`pip install upsilon`) install the original package, without the fix. To get this fork (it installs under the same package name, `upsilon`, and replaces the original, so use a separate environment):
 
 ```bash
 git clone https://github.com/MargaritaTSV/Classification_of_Variables
@@ -70,9 +77,9 @@ python -m upsilon.test.period_doubling_demo
 
 Step-by-step instructions are in [`SCIENCE.md`](SCIENCE.md) (in English and Russian). In short:
 
-1. Create an environment and install the pinned versions: `pip install -r requirements-science.txt`. The study was run on CPython 3.13.2 on Windows. Other versions or systems may give slightly different numbers.
+1. Create an environment and install the pinned versions: `pip install -r requirements-science.txt`. The study was run on CPython 3.13.2 on Windows. A second full run on Linux with CPython 3.13.18 and the same package versions reproduced all accuracy, period and error counts.
 2. Download the LINEAR data separately (they are not included in this repository): [`allLINEARfinal_dat.tar.gz`](https://github.com/astroML/astroML-data/raw/main/datasets/allLINEARfinal_dat.tar.gz) and [`LINEARattributesFinalApr2013.dat.gz`](https://github.com/astroML/astroML-data/raw/main/datasets/LINEARattributesFinalApr2013.dat.gz). File hashes are checked before the run.
-3. Run `python run_science.py <data directory> <number of LS processes>`.
+3. Run `python run_science.py <data directory> <number of LS processes>`. The last stage, `followup.py`, writes the reference and sensitivity checks.
 
 The full run takes a long time and a lot of memory. If memory runs out, reduce the number of processes to 2. The period-correction module can be reused on its own light curves for feature extraction, but see the known limitation above for classification.
 

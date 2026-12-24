@@ -23,7 +23,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe run_science.py "$HOME\Downloads" 6
 ```
 
-Linux or macOS equivalent (the documented run was made on Windows only):
+Linux or macOS equivalent (the documented run was made on Windows; a repeat run on Linux gave the same metrics):
 
 ```sh
 python3.13 -m venv .venv
@@ -52,6 +52,9 @@ In the same environment, run `python linear_phase.py DATA_DIRECTORY`. The figure
 7. `diagnose.py`: analysis of the mechanisms
 8. `figures.py`: figures
 9. `validate.py`: checks table sizes, IDs, metrics, flags and resolution, and saves the configuration
+10. `followup.py`: doubling after classification (`posthoc_baseline.csv`), the boosting rule as a filter on δ Scuti candidates (`dsct_veto.csv`) and the effect of extreme SNR_odd values (`snr_sensitivity.csv`)
+
+Stage 10 was added after the documented Windows run. Its tables come from a full Linux run with CPython 3.13.18 and the same package versions, which reproduced all accuracy, period and error counts of the documented run. The log and configuration files in `results/` describe the Windows run.
 
 The description and interpretation in the [report](results/report.md) (in Russian) were written for one specific run and are not regenerated automatically.
 
@@ -59,7 +62,7 @@ The description and interpretation in the [report](results/report.md) (in Russia
 
 The `cache` directory is created locally and is not published. To continue an interrupted run, use the same command with the same versions and inputs. For an independent recalculation, or after changing feature extraction, start in a clean directory without an old `cache`. Do not use intermediate pickle files from other people.
 
-If results and `cache` already exist, you can repeat only the analysis by running `python extension.py`, `python diagnose.py`, `python figures.py` and `python validate.py` in that order in the same environment.
+If results and `cache` already exist, you can repeat only the analysis by running `python extension.py`, `python diagnose.py`, `python figures.py`, `python validate.py` and `python followup.py` in that order in the same environment.
 
 ## What is stored in Git
 
@@ -69,7 +72,7 @@ Git contains the code, summary tables, the log of the verified run and illustrat
 
 # Как воспроизвести исследование LINEAR
 
-Запуск из корня ветки scientific-experiments. Использован CPython 3.13.2 x64 на Windows с версиями из requirements-science.txt. Встроенный pickle читает forest.py, исходный пакет не нужно устанавливать. Пример для PowerShell при активном Python 3.13.2.
+Запуск из корня репозитория. Использован CPython 3.13.2 x64 на Windows с версиями из requirements-science.txt. Встроенный pickle читает forest.py, исходный пакет не нужно устанавливать. Пример для PowerShell при активном Python 3.13.2.
 
 ```powershell
 python -m venv .venv
@@ -79,8 +82,8 @@ python -m venv .venv
 
 Первый аргумент указывает на каталог с LINEARattributesFinalApr2013.dat.gz и allLINEARfinal_dat.tar.gz. Хеши сверяются до запуска. Положите рядом приложенный classification_comparison.csv для независимой сверки 201 объекта. Без этого файла пропускается только дополнительная проверка. Последний аргумент задаёт число процессов LS. При нехватке памяти уменьшите его до 2. Не включайте опцию Python -O, она отключает диагностические проверки.
 
-Порядок запуска задаёт run_science.py. После тестов идут extract.py (контрольные точки по ID), calibrate.py (сценарии, коэффициенты и разбиения), audit.py (полный FFT), baseline.py (лес и сверка), metrics.py (пять вариантов), extension.py (дополнительные эксперименты и итоговые метрики), diagnose.py (разбор механизмов), figures.py и validate.py. Последний скрипт проверяет размеры таблиц, ID, метрики, флаги, разрешение и сохраняет конфигурацию. Описание и интерпретация в [отчёте](results/report.md) подготовлены по конкретному прогону и автоматически не перезаписываются.
+Порядок запуска задаёт run_science.py. После тестов идут extract.py (контрольные точки по ID), calibrate.py (сценарии, коэффициенты и разбиения), audit.py (полный FFT), baseline.py (лес и сверка), metrics.py (пять вариантов), extension.py (дополнительные эксперименты и итоговые метрики), diagnose.py (разбор механизмов), figures.py и validate.py. validate.py проверяет размеры таблиц, ID, метрики, флаги, разрешение и сохраняет конфигурацию. Последним идёт followup.py (удвоение после классификации, фильтр кандидатов в δ Щита и проверка выбросов SNR_odd). Он добавлен после описанного запуска на Windows, его таблицы получены при полном повторном запуске на Linux. Описание и интерпретация в [отчёте](results/report.md) подготовлены по конкретному прогону и автоматически не перезаписываются.
 
-Каталог cache создаётся локально и не публикуется. Для продолжения прерванного запуска используйте ту же команду с теми же версиями и входами. Для независимого пересчёта или после изменения извлечения признаков запускайте в чистом каталоге без старого cache. Не используйте чужие промежуточные pickle. При наличии готовых результатов и cache можно повторить только анализ командой `python extension.py`, затем запустить `python diagnose.py`, `python figures.py` и `python validate.py` в той же среде.
+Каталог cache создаётся локально и не публикуется. Для продолжения прерванного запуска используйте ту же команду с теми же версиями и входами. Для независимого пересчёта или после изменения извлечения признаков запускайте в чистом каталоге без старого cache. Не используйте чужие промежуточные pickle. При наличии готовых результатов и cache можно повторить только анализ командой `python extension.py`, затем запустить `python diagnose.py`, `python figures.py`, `python validate.py` и `python followup.py` в той же среде.
 
 В Git сохранены код, сводные таблицы, журнал проверенного прогона и иллюстрации. Большие таблицы по ID и контрольные точки генерируются локально. Полный комплект результатов приложен к исследованию отдельно. Для сравнения прогонов используйте логические значения полей. Метаданные PDF, сжатые файлы и время журнала могут различаться.

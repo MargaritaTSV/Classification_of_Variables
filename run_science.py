@@ -20,3 +20,4 @@ if __name__=='__main__':
     run('diagnose.py')
     run('figures.py')
     run('validate.py')
+    run('followup.py')
