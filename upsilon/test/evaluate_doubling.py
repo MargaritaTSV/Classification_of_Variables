@@ -1,9 +1,10 @@
 """
 Evaluate and tune the P-vs-2P period-doubling decision on real LINEAR data.
 
-The repo ships ~7010 LINEAR light curves (``allLINEARfinal_dat.tar.gz``) and a
+Uses ~7010 LINEAR light curves (``allLINEARfinal_dat.tar.gz``) and a
 catalog with visual classifications and periods
-(``LINEARattributesFinalApr2013.dat``). LCtype legend: 1=RRab, 2=RRc, 4=EA
+(``LINEARattributesFinalApr2013.dat``). Neither file is included in the
+repository; place both in its root. LCtype legend: 1=RRab, 2=RRc, 4=EA
 (Algol EB), 5=EW (contact EB), 6=delta Sct. Types 1, 2, 6 are pulsators whose
 period must never be doubled; 4, 5 are eclipsing binaries, the case the
 doubling check must catch.
