@@ -19,26 +19,28 @@ We compare rules for choosing between `P` and `2P`, keeping the Random Forest un
 
 ### Results on 5,204 LINEAR stars
 
+The method names are the same as in the paper.
+
 Share of correct periods, %:
 
 | Method | RR ab | RR c | EA | EW | DSCT | All |
 |---|---:|---:|---:|---:|---:|---:|
-| original UPSILoN | 86.35 | 91.05 | 2.41 | 0.22 | 84.29 | 51.52 |
-| doubling after classification (`posthoc_EB`) | 85.18 | 83.58 | 64.95 | 82.80 | 82.86 | 82.94 |
-| BIC rule | 75.16 | 87.18 | 43.30 | 27.63 | 84.29 | 58.24 |
-| linear rule (`final-fixes`) | 83.53 | 89.59 | 48.45 | 25.27 | 81.43 | 61.59 |
-| linear rule, grouped CV (`grouped_CV`) | 85.90 | 82.51 | 47.77 | 45.65 | 84.29 | 68.87 |
-| boosting rule (`weighted_CV`, `gated_CV`) | 86.35 | 90.39 | 62.20 | 88.01 | 84.29 | 86.15 |
+| UPSILoN (original package) | 86.35 | 91.05 | 2.41 | 0.22 | 84.29 | 51.52 |
+| Post-hoc doubling (after classification) | 85.18 | 83.58 | 64.95 | 82.80 | 82.86 | 82.94 |
+| BIC only | 75.16 | 87.18 | 43.30 | 27.63 | 84.29 | 58.24 |
+| Linear-fixed (linear rule, fixed coefficients) | 83.53 | 89.59 | 48.45 | 25.27 | 81.43 | 61.59 |
+| Linear-CV (linear rule, cross-validated) | 85.90 | 82.51 | 47.77 | 45.65 | 84.29 | 68.87 |
+| Boost-full, Boost-hybrid, Boost-gated (boosting rule) | 86.35 | 90.39 | 62.20 | 88.01 | 84.29 | 86.15 |
 
 False doubling among periods that were already correct, %:
 
 | Method | RR ab | RR c | EA | EW | DSCT | All |
 |---|---:|---:|---:|---:|---:|---:|
-| doubling after classification (`posthoc_EB`) | 1.35 | 8.21 | 85.71 | 75.00 | 1.69 | 3.43 |
-| BIC rule | 13.01 | 4.25 | 28.57 | 25.00 | 0.00 | 10.56 |
-| `final-fixes` | 3.27 | 1.61 | 14.29 | 0.00 | 3.39 | 2.87 |
-| `grouped_CV` | 0.52 | 9.38 | 42.86 | 25.00 | 0.00 | 2.91 |
-| `weighted_CV` / `gated_CV` | 0.00 | 0.73 | 42.86 | 75.00 | 0.00 | 0.41 |
+| Post-hoc doubling (after classification) | 1.35 | 8.21 | 85.71 | 75.00 | 1.69 | 3.43 |
+| BIC only | 13.01 | 4.25 | 28.57 | 25.00 | 0.00 | 10.56 |
+| Linear-fixed | 3.27 | 1.61 | 14.29 | 0.00 | 3.39 | 2.87 |
+| Linear-CV | 0.52 | 9.38 | 42.86 | 25.00 | 0.00 | 2.91 |
+| Boost-full, Boost-hybrid, Boost-gated | 0.00 | 0.73 | 42.86 | 75.00 | 0.00 | 0.41 |
 
 The pulsator false-doubling rate of the boosting rule is very low (5 of 2,670 correct pulsator periods). Among eclipsing binaries, however, it also doubled 6 of the 11 periods that were already correct (3 of 7 EA, 3 of 4 EW). That group is small, so the estimate is imprecise.
 
@@ -48,11 +50,11 @@ The full tables are in [`results/report.md`](results/report.md) (in Russian, wit
 
 ## What is in the installable package and what is not
 
-The `upsilon/` package in this repository contains **only the linear rule** (`upsilon/extract_features/period_doubling.py`, the `final-fixes` row above) with fixed coefficients. It runs automatically inside `ExtractFeatures`, so the returned `period` may already be doubled, and the public API is unchanged. The uncorrected period is kept in `ls_raw_period`.
+The `upsilon/` package in this repository contains **only the linear rule** (`upsilon/extract_features/period_doubling.py`, the Linear-fixed row above) with fixed coefficients. It runs automatically inside `ExtractFeatures`, so the returned `period` may already be doubled, and the public API is unchanged. The uncorrected period is kept in `ls_raw_period`.
 
 **This default rule is not recommended for classification with the original forest.** On LINEAR it raised the share of correct periods from 51.52% to 61.59%, but it lowered classification accuracy from 86.34% to 84.93% and left 143 binaries among the δ Scuti stars instead of 141.
 
-The **boosting rules** (`weighted_CV`, `gated_CV`) and all cross-validation experiments exist only as research scripts in this repository. They are not part of the installed package.
+The **boosting rules** (Boost-full, Boost-hybrid, Boost-gated) and all cross-validation experiments exist only as research scripts in this repository. They are not part of the installed package.
 
 ## Install this fork
 

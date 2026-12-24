@@ -37,7 +37,7 @@ def audit(d,p,src):
     log('NumPy full FFT matched',len(ref),'max SNR diff',abs(ref.period_SNR-ref.numpy_snr).max())
     ref[['star_id','numpy_ls','raw_ls_period','numpy_snr','period_SNR']].to_csv(R/'fft_check.csv',index=False)
     ref=read(src)
-    ref['method']=ref['mode'].replace({'shipped_tuned':'final-fixes','bic':'BIC'})
+    ref['method']=ref['mode'].replace({'original':'UPSILoN','raw_Pfold':'Folding at P','bic':'BIC only','shipped_tuned':'Linear-fixed'})
     comp=ref.merge(p,on=['star_id','method'],suffixes=('_ref',''),validate='1:1')
     assert len(comp)==804
     for v in ['raw_ls_period','final_period','predicted_label','flag','probability']:
@@ -61,9 +61,9 @@ def run_baseline(d,folder):
         d.loc[te,'fold']=f
         d.loc[te,'cv_score']=c.intercept+d.loc[te,list(pdbl._TUNED_FEATURES)].values@c[list(pdbl._TUNED_FEATURES)].values
     assert np.isfinite(d.cv_score).all()
-    p=pd.concat([variant(d,'original',np.zeros(len(d),bool),True),
-        variant(d,'raw_Pfold',np.zeros(len(d),bool)),variant(d,'BIC',d.delta_bic>0),
-        variant(d,'final-fixes',d.shipped_score>0),variant(d,'grouped_CV',d.cv_score>0)],ignore_index=True)
+    p=pd.concat([variant(d,'UPSILoN',np.zeros(len(d),bool),True),
+        variant(d,'Folding at P',np.zeros(len(d),bool)),variant(d,'BIC only',d.delta_bic>0),
+        variant(d,'Linear-fixed',d.shipped_score>0),variant(d,'Linear-CV',d.cv_score>0)],ignore_index=True)
     source=Path(folder)/'classification_comparison.csv'
     if source.exists(): audit(d,p,source)
     else: log('No optional comparison CSV, skipped external check')

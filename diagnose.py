@@ -2,7 +2,7 @@ from metrics import *
 from extension import design
 import pickle
 def contrast(d,p):
-    g=p[p.method=='original'].reset_index(drop=True)
+    g=p[p.method=='UPSILoN'].reset_index(drop=True)
     mask=(g.true_class=='EB')&(g.raw_group=='half')
     rows=[]
     for method,a in p.groupby('method',sort=False):
@@ -29,7 +29,7 @@ def contrast(d,p):
     a.to_csv(R/'rf_ablation.csv',index=False)
     q=d.loc[mask].groupby('type')[[k+'_'+v for k in 'OD' for v in ['amplitude','r21','r31','phi21','phi31']]].quantile([.25,.5,.75])
     q.to_csv(R/'fourier_quantiles.csv')
-    w=p[p.method=='weighted_CV'].reset_index(drop=True)
+    w=p[p.method=='Boost-full'].reset_index(drop=True)
     pd.crosstab(g.pred_class[g.true_class=='EB'],w.pred_class[g.true_class=='EB']).to_csv(R/'eb_transitions.csv')
 def comparators(d):
     # Candidate selection only. No global PDM period search.

@@ -125,8 +125,8 @@ if __name__=='__main__':
     d=read(R/'diagnostics.csv.gz')
     pm=read(R/'period_metrics.csv')
     with PdfPages(R/'figures.pdf') as pdf:
-        matrix(p,['original','grouped_CV'],pdf,'confusion_baseline')
-        matrix(p,['original','weighted_CV','gated_CV'],pdf,'confusion_extension')
+        matrix(p,['UPSILoN','Linear-CV'],pdf,'confusion_baseline')
+        matrix(p,['UPSILoN','Boost-full','Boost-gated'],pdf,'confusion_extension')
         charts(p,pm,pdf)
         shift(d,pdf)
         examples(d,pdf)

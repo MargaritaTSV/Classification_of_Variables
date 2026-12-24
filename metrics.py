@@ -77,7 +77,7 @@ def summarize(z,n,raw_ok):
         (tp/n).mean(1),f.mean(1),f@n/n.sum(),tp[:,3]/n[3],f[:,3]])
 def intervals(p):
     groups={m:g.sort_values('star_id') for m,g in p.groupby('method',sort=False)}
-    orig=groups['original']
+    orig=groups['UPSILoN']
     arr={m:stats(g) for m,g in groups.items()}
     for g in groups.values(): assert np.array_equal(g.star_id,orig.star_id)
     rng=np.random.default_rng(SEED)
@@ -105,7 +105,7 @@ def intervals(p):
             dl,dh=np.quantile(delta[1:],[.025,.975])
             row=dict(method=m,metric=k,value=v[0],lo95=lo,hi95=hi,delta=delta[0],delta_lo95=dl,delta_hi95=dh)
             if j<4:
-                change=arr[m][:,j]-arr['original'][:,j]
+                change=arr[m][:,j]-arr['UPSILoN'][:,j]
                 plus=int((change>0).sum())
                 minus=int((change<0).sum())
                 row.update(added=plus,removed=minus,p_exact=binomtest(plus,plus+minus).pvalue if plus+minus else 1.)

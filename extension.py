@@ -63,10 +63,10 @@ def extension(d):
       rule='score > max(0.5, per pulsator type validation threshold at 1% actions)',frequency_offsets='j/(12*baseline), j=-4..4',weights='1/err^2',
       gate='Original unless doubled, original label DSCT, and D label starts with EB_'),indent=2))
     double=d.score>d.cut
-    direct=variant(d,'weighted_CV',double)
-    preserve=variant(d,'hybrid_CV',double,True)
+    direct=variant(d,'Boost-full',double)
+    preserve=variant(d,'Boost-hybrid',double,True)
     switch=double & (d.O_label=='DSCT') & d.D_label.str.startswith('EB_')
-    gate=variant(d,'gated_CV',switch,True)
+    gate=variant(d,'Boost-gated',switch,True)
     gate['doubled']=double.astype(int)
     gate['final_period']=direct.final_period
     # The flag in this branch refers to the period actually input to the RF.
@@ -74,10 +74,10 @@ def extension(d):
     d['double']=double
     d.to_csv(R/'diagnostics.csv.gz',index=False)
     ab=[]
-    for name,q in [('LS',d.raw_ls_period),('refined',d.refined),('BIC',d.raw_ls_period*(1+(d.delta_bic>0).astype(int))),
-         ('WLS_BIC',d.raw_ls_period*(1+(d.w0_bic>0).astype(int))),
-         ('refined_WLS_BIC',d.refined*(1+(d.w_bic>0).astype(int))),
-         ('weighted_CV',direct.final_period),('refined_CV',d.refined*(1+double.astype(int)))]:
+    for name,q in [('LS',d.raw_ls_period),('LS refined',d.refined),('BIC only',d.raw_ls_period*(1+(d.delta_bic>0).astype(int))),
+         ('Weighted BIC',d.raw_ls_period*(1+(d.w0_bic>0).astype(int))),
+         ('Weighted BIC refined',d.refined*(1+(d.w_bic>0).astype(int))),
+         ('Boost-full',direct.final_period),('Boost-full refined',d.refined*(1+double.astype(int)))]:
         for t in TYPES+['all']:
             mask=d.type==t if t!='all' else d.type.notna()
             rel=abs(q[mask]/d.catalog_period[mask]-1)

@@ -56,6 +56,8 @@ In the same environment, run `python linear_phase.py DATA_DIRECTORY`. The figure
 
 Stage 10 was added after the documented Windows run. Its tables come from a full Linux run with CPython 3.13.18 and the same package versions, which reproduced all accuracy, period and error counts of the documented run. The log and configuration files in `results/` describe the Windows run.
 
+On 24 December 2026 the methods were renamed in the scripts and tables to match the paper. No numbers changed. The log keeps the names used during the run: `original` (UPSILoN), `raw_Pfold` (Folding at P), `BIC` (BIC only), `final-fixes` (Linear-fixed), `grouped_CV` (Linear-CV), `weighted_CV` (Boost-full), `hybrid_CV` (Boost-hybrid) and `gated_CV` (Boost-gated). The script hashes in `experiment_config.json` also refer to the versions used in that run. `figures.pdf` was redrawn with the new names from the Linux run.
+
 The description and interpretation in the [report](results/report.md) (in Russian) were written for one specific run and are not regenerated automatically.
 
 ## Cache and repeated runs
