@@ -276,8 +276,8 @@ _TUNED_FEATURES = ('delta_bic', 'snr_odd', 'r_odd', 'amp',
 #   python -m upsilon.test.evaluate_doubling
 # The score is dominated by delta_bic (evidence for a second feature per cycle)
 # with morphology corrections: eclipse-like curves (positive skew, large
-# hl_amp_ratio) double at a lower delta_bic, while low-amplitude and
-# high-r_odd-but-weak pulsator shapes are suppressed. r21/r31/phi21 are left at
+# hl_amp_ratio) double at a lower delta_bic, while a large amplitude and a
+# large r_odd lower the score. r21/r31/phi21 are left at
 # zero: they conflate near-sinusoidal RRc pulsators with contact binaries and
 # backfire if used here.
 _TUNED_COEF = {
